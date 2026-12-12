@@ -1,0 +1,3349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>몽림당 · 고전 문헌으로 읽는 꿈해몽</title>
+<meta name="description" content="고전 몽서와 한의학 문헌의 원문을 근거로, 꿈의 뜻을 요즘 말로 쉽게 풀어 드립니다. 길흉 등급·꿈 지수·기운이 미치는 시기, 돈·일·사람·건강 네 칸 직설, 잡을 때와 피할 때까지 한 장으로.">
+<meta name="theme-color" content="#0a0f1e">
+<!-- Google tag (gtag.js) — GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2BRCRZWTDY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2BRCRZWTDY');
+</script>
+<style>
+  :root{
+    --bg:#080c18; --bg2:#0d1326; --bg3:#121a30;
+    --card:rgba(255,255,255,.045); --card2:rgba(255,255,255,.03);
+    --line:rgba(214,180,118,.22); --line2:rgba(214,180,118,.4);
+    --gold:#d6b476; --gold2:#f0dcaa; --golddim:#c9ad72;
+    --ink:#f5f7fc; --ink2:#dee3ed; --muted:#bcc3d1; --dim:#b8bfcd;
+    --gil:#8fd3b0; --juui:#e2b678; --simsin:#c3d0ea;
+    --r:20px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{margin:0;padding:0;background-color:#080c18}
+  body{margin:0;padding:0;
+    /* 모바일에서 background-attachment:fixed가 깨지면 아래가 흰 종이처럼 남는다 → 색은 html·body에 단단히 깔고, 빛무리는 고정 레이어(.sky)가 맡는다 */
+    background-color:#080c18;
+    background-image:linear-gradient(180deg,#080c18 0%, #0a1120 34%, #0a1120 72%, #080c18 100%);
+    background-repeat:no-repeat;
+    background-size:100% 100%;
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","NanumGothic","NanumMyeongjo","NanumSquare","Noto Sans CJK KR","Noto Sans KR",sans-serif;
+    font-size:16.5px; line-height:1.72; letter-spacing:-.01em;
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  /* 밤하늘 */
+  .sky{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;
+    background:
+      radial-gradient(1200px 700px at 78% -12%, rgba(214,180,118,.16), transparent 62%),
+      radial-gradient(900px 600px at 8% 4%, rgba(96,124,190,.16), transparent 60%)}
+  .sky::before{
+    content:"";position:absolute;inset:-10%;
+    background-image:
+      radial-gradient(1.4px 1.4px at 12% 18%, rgba(255,255,255,.55), transparent),
+      radial-gradient(1.2px 1.2px at 68% 9%, rgba(255,255,255,.45), transparent),
+      radial-gradient(1.6px 1.6px at 38% 33%, rgba(255,255,255,.4), transparent),
+      radial-gradient(1.1px 1.1px at 84% 44%, rgba(255,255,255,.35), transparent),
+      radial-gradient(1.5px 1.5px at 22% 62%, rgba(255,255,255,.32), transparent),
+      radial-gradient(1.2px 1.2px at 58% 76%, rgba(255,255,255,.3), transparent),
+      radial-gradient(1.3px 1.3px at 90% 88%, rgba(255,255,255,.28), transparent),
+      radial-gradient(1.1px 1.1px at 6% 82%, rgba(255,255,255,.26), transparent);
+    opacity:.9;
+  }
+  .sky::after{
+    content:"";position:absolute;top:-140px;right:-120px;width:380px;height:380px;border-radius:50%;
+    background:radial-gradient(circle, rgba(240,220,170,.20), rgba(240,220,170,.05) 45%, transparent 68%);
+    filter:blur(2px);
+  }
+  .wrap{position:relative;z-index:1;max-width:600px;margin:0 auto;padding:0 16px 150px}
+  header.top{padding:22px 2px 6px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .brand{font-size:16px;letter-spacing:.14em;color:var(--gold2);font-weight:700}
+  .brand small{display:block;font-size:12px;letter-spacing:.22em;color:var(--dim);font-weight:500;margin-top:2px}
+  .top .back{background:none;border:0;color:var(--muted);font-size:14px;padding:6px 2px;cursor:pointer}
+  .top .back[hidden]{display:none}
+
+  /* hero */
+  .hero{padding:16px 4px 6px}
+  .han{font-family:"NanumMyeongjo","Noto Serif CJK KR","Noto Serif KR","NanumGothic",serif;letter-spacing:0;font-style:normal}
+  .dline{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;letter-spacing:.1em;color:#e9d9b4;
+    background:rgba(214,180,118,.09);border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 5px}
+  .dline .seal{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:5px;
+    background:linear-gradient(180deg,#a8432f,#8d3225);color:#f8e8d4;font-family:"NanumMyeongjo","Noto Serif KR",serif;
+    font-size:11.5px;line-height:1;letter-spacing:0;box-shadow:0 2px 6px -3px rgba(0,0,0,.9)}
+  h1{font-family:"NanumMyeongjo","AppleMyungjo","Noto Serif KR","NanumGothic",serif;font-size:31px;line-height:1.42;margin:15px 0 10px;letter-spacing:-.03em;font-weight:700;
+     background:linear-gradient(180deg,#fff8e8,#e3c993 62%,#c2a068);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:#c9d0de;font-size:14px;line-height:1.72;margin:0 0 6px;letter-spacing:-.015em;word-break:keep-all}
+  .lead b{color:#f4e3b8;font-weight:700}
+  .hint{font-size:13px;color:var(--dim);margin:8px 0 0}
+
+  .card{background-color:#111829;
+    background-image:linear-gradient(180deg,rgba(255,255,255,.062),rgba(255,255,255,.022));
+    border:1px solid var(--line);border-radius:var(--r);padding:18px 16px;margin:14px 0;
+    box-shadow:0 10px 30px -18px rgba(0,0,0,.9)}
+  .stephead{display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap;row-gap:4px}
+  .stephead .num{font-family:"NanumMyeongjo","NanumGothic",serif;font-size:14px;color:var(--gold);border:1px solid var(--line2);border-radius:8px;padding:1px 7px;letter-spacing:.06em;flex:0 0 auto}
+  .stephead h2{font-size:16px;margin:0;font-weight:700;letter-spacing:-.01em;min-width:0;word-break:keep-all}
+  .stephead .sub{font-size:12.5px;color:var(--dim);margin-left:auto;white-space:nowrap}
+
+  .search{position:relative;margin:2px 0 12px}
+  .search input{width:100%;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.09);color:var(--ink);
+    border-radius:12px;padding:11px 40px 11px 13px;font-size:16px;font-family:inherit;outline:none}
+  .search input::placeholder{color:#9aa2b2}
+  .search input:focus{border-color:var(--line2);background:rgba(0,0,0,.36)}
+  .search button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--dim);font-size:16px;padding:8px;cursor:pointer;display:none}
+  .search.on button{display:block}
+
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 10px;margin:0 -2px}
+  .tab{flex:0 0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--ink2);
+    font-size:13.5px;font-family:inherit;border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+  .tab[aria-selected="true"]{background:rgba(214,180,118,.15);border-color:var(--line2);color:var(--gold2);font-weight:700}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+  .sym{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+    background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.075);border-radius:14px;
+    padding:11px 3px 9px;color:var(--ink2);font-size:13px;font-family:inherit;cursor:pointer;
+    transition:transform .12s, background .15s, border-color .15s;min-height:74px;text-align:center;line-height:1.25}
+  .sym .em{font-size:21px;line-height:1}
+  .sym:active{transform:scale(.96)}
+  .sym[aria-pressed="true"]{background:rgba(214,180,118,.16);border-color:var(--gold);color:var(--gold2);font-weight:700;
+    box-shadow:0 0 0 1px rgba(214,180,118,.25), 0 6px 18px -10px rgba(214,180,118,.6)}
+  .empty{font-size:14px;color:var(--dim);margin:8px 2px}
+
+  .group{margin:0 0 16px}
+  .group:last-child{margin-bottom:2px}
+  .glabel{display:flex;align-items:center;gap:7px;font-size:14px;color:#e4e8f2;margin:0 0 8px;font-weight:700}
+  .glabel em{font-style:normal;color:var(--dim);font-weight:400;font-size:12.5px}
+  .opts{display:flex;flex-wrap:wrap;gap:7px}
+  .opt{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);color:var(--ink2);
+    border-radius:11px;padding:8px 12px;font-size:14px;font-family:inherit;cursor:pointer;line-height:1.3}
+  .opt[aria-pressed="true"]{background:rgba(214,180,118,.15);border-color:var(--gold);color:var(--gold2);font-weight:700}
+  .opt .k{display:block;font-size:11.5px;color:var(--dim);font-weight:400;margin-top:2px}
+  .opt[aria-pressed="true"] .k{color:#e0cb9f}
+
+  .srcnote{font-size:13px;color:var(--dim);line-height:1.8;font-family:"NanumMyeongjo","Noto Serif CJK KR","NanumGothic",serif}
+  .srcnote b{color:#dbe0ea;font-weight:600}
+  .srcnote.fold{padding:0;border-radius:14px}
+  .srcnote.fold summary{list-style:none;cursor:pointer;padding:12px 15px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    font-size:12.5px;color:#c8cfdb;display:flex;align-items:center;gap:7px;line-height:1.4}
+  .srcnote.fold summary::-webkit-details-marker{display:none}
+  .srcnote.fold summary::before{content:"▸";color:var(--golddim);font-size:11px}
+  .srcnote.fold[open] summary::before{content:"▾"}
+  .srcnote.fold[open] summary{border-bottom:1px dashed rgba(255,255,255,.08);color:#e4e8f2}
+  .srcnote.fold .foldbody{padding:11px 15px 13px;font-size:12.5px;line-height:1.78}
+
+  /* sticky cta */
+  .cta{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:14px 16px calc(14px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg,rgba(8,12,24,0),rgba(8,12,24,.86) 34%,rgba(8,12,24,.97));display:none}
+  .cta.show{display:block}
+  .cta .inner{max-width:600px;margin:0 auto;display:flex;align-items:center;gap:10px}
+  .picked{font-size:13.5px;color:var(--muted);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(8,12,24,.72);border-radius:10px;padding:7px 11px;line-height:1.45}
+  .picked b{color:var(--gold2)}
+  .btn{border:0;border-radius:14px;font-family:inherit;font-size:16px;font-weight:700;padding:14px 20px;cursor:pointer;
+    background:linear-gradient(180deg,#f2e0b4,#d6b476 58%,#b6955a);color:#20180a;
+    box-shadow:0 12px 26px -12px rgba(214,180,118,.75);white-space:nowrap}
+  .btn:disabled{opacity:.42;box-shadow:none;cursor:default}
+  .btn.ghost{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--gold2);box-shadow:none;font-weight:600}
+  .btn.small{font-size:14px;padding:11px 14px;border-radius:12px}
+
+  /* ===== result ===== */
+  #result{display:none}
+  #result.show{display:block;animation:rise .45s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  .verdict{position:relative;border-radius:22px;padding:20px 18px 18px;overflow:hidden;
+    border:1px solid var(--line2);background:linear-gradient(165deg,rgba(214,180,118,.14),rgba(255,255,255,.03) 52%,rgba(96,124,190,.10))}
+  .verdict::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 88% -20%,rgba(240,220,170,.22),transparent 70%);pointer-events:none}
+  .vtop{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+  .badge{font-size:13px;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:5px 11px;border:1px solid}
+  .badge.gil{color:var(--gil);border-color:rgba(143,211,176,.45);background:rgba(143,211,176,.1)}
+  .badge.juui{color:var(--juui);border-color:rgba(226,182,120,.45);background:rgba(226,182,120,.1)}
+  .badge.simsin{color:var(--simsin);border-color:rgba(168,184,217,.45);background:rgba(168,184,217,.1)}
+  .vsym{margin-left:auto;font-size:14px;color:var(--gold2);font-weight:700}
+  .verdict h2{word-break:keep-all;font-family:"NanumMyeongjo","AppleMyeongjo","Noto Serif CJK KR","Noto Serif KR",serif;font-size:22px;line-height:1.5;margin:8px 0 10px;letter-spacing:-.02em;color:#fdf6e6;position:relative}
+  .verdict p{margin:0;font-size:15.5px;color:#e8ebf3;position:relative;word-break:keep-all}
+  .verdict .bigem{position:absolute;right:14px;bottom:-6px;font-size:64px;opacity:.14;pointer-events:none}
+
+  .chipsrow{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+  .vcap{font-size:12.5px;color:var(--golddim);margin:14px 0 -6px;letter-spacing:.01em}
+  .vsrc{margin:15px 0 0;padding:11px 12px;border-radius:12px;line-height:1.75;
+    background:rgba(214,180,118,.075);border:1px solid rgba(214,180,118,.26);font-size:12.5px;color:#e6dabd}
+  .vsrc .vsk{display:block;color:var(--gold2);font-weight:800;letter-spacing:.03em;margin-bottom:2px}
+  .vsrc .vsl{display:block;color:#c9cfdb;font-size:12px;margin-top:2px}
+  .h3rd{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;color:var(--golddim);margin-left:6px;letter-spacing:0}
+  .quote .py{font-size:12.5px;color:#d9c9a4;margin-top:5px;line-height:1.65;letter-spacing:.015em;
+    font-family:"NanumMyeongjo","Noto Serif CJK KR","NanumGothic",serif}
+  .quote .caprd{display:block;font-size:11px;color:#9ba3b2;margin-top:2px;letter-spacing:0}
+  .tag{font-size:12.5px;color:#e6dabd;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:8px;padding:3px 8px}
+
+  /* ===== 몽점 감정서(상단 임팩트 박스) ===== */
+  .mgseo{position:relative;border-radius:22px;padding:15px 14px 14px;margin:2px 0 13px;overflow:hidden;
+    border:1px solid rgba(214,180,118,.5);
+    background-color:#0b1120;
+    background-image:linear-gradient(168deg,rgba(214,180,118,.15),rgba(11,17,32,.9) 46%,rgba(96,124,190,.14));
+    box-shadow:0 20px 44px -26px rgba(0,0,0,.95),inset 0 0 0 1px rgba(255,255,255,.035)}
+  .mgseo::before{content:"";position:absolute;inset:6px;border:1px solid rgba(214,180,118,.17);border-radius:17px;pointer-events:none}
+  .mgseo::after{content:"";position:absolute;right:-46px;top:-70px;width:210px;height:210px;border-radius:50%;
+    background:radial-gradient(circle,rgba(240,220,170,.2),transparent 70%);pointer-events:none}
+  .mghead{position:relative;display:flex;align-items:flex-start;gap:10px}
+  .mgt{font-family:"NanumMyeongjo","AppleMyungjo","Noto Serif KR",serif;font-size:12.5px;letter-spacing:.26em;color:var(--gold2);font-weight:700;line-height:1.3}
+  .mgs{display:block;font-size:11.5px;letter-spacing:.03em;color:#b3bac8;margin-top:3px;font-weight:500}
+  .mgseal{margin-left:auto;flex:0 0 auto;width:37px;height:37px;border-radius:6px;display:flex;align-items:center;justify-content:center;
+    font-family:"NanumMyeongjo","Noto Serif KR",serif;font-size:17px;font-weight:700;color:#f9e9d6;
+    background:linear-gradient(165deg,#a8432f,#8a3124);border:1px solid rgba(246,206,186,.34);
+    transform:rotate(-5deg);box-shadow:0 4px 12px -6px rgba(0,0,0,.85);letter-spacing:0}
+  .g3{position:relative;display:grid;grid-template-columns:1.02fr .96fr 1.18fr;margin:13px 0 0;
+    border-top:1px solid rgba(214,180,118,.26);border-bottom:1px solid rgba(214,180,118,.26)}
+  .gcell{padding:11px 6px 12px;text-align:center;min-width:0}
+  .gcell+.gcell{border-left:1px solid rgba(214,180,118,.2)}
+  .gk{display:flex;align-items:flex-end;justify-content:center;min-height:26px;font-size:10.5px;line-height:1.34;letter-spacing:.02em;color:#c6b48e;margin-bottom:6px;word-break:keep-all}
+  .gv{display:block;font-family:"NanumMyeongjo","AppleMyeongjo","Noto Serif KR",serif;font-size:25px;line-height:1.16;font-weight:700;color:#fdf4e0;letter-spacing:-.02em}
+  .gv .han{font-size:11.5px;color:#dcc69c;margin-left:1px;font-weight:600;letter-spacing:0}
+  .gv.num{font-size:33px;font-weight:700;line-height:1.02;letter-spacing:-.03em;
+    background:linear-gradient(180deg,#fff8e8,#e8cd93 58%,#c8a166);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .gv.num .u{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    font-size:11.5px;margin-left:2px;font-weight:700;-webkit-text-fill-color:#d9c39a;color:#d9c39a}
+  .gv.when{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:14.5px;line-height:2.02;font-weight:800;color:#f4e7c9;letter-spacing:-.02em;word-break:keep-all}
+  .gv.g1{color:#f6e2b0;text-shadow:0 0 18px rgba(240,220,170,.28)}
+  .gv.g2{color:#efd9b2}
+  .gv.g3{color:#dfe4ef}
+  .gv.g4{color:#c9d6ef}
+  .mgrow{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 8px;margin:11px 0 0;font-size:13px;color:#eef1f7;line-height:1.5}
+  .mgrow .symi{font-weight:800;color:#fdf2da}
+  .mgrow .plus{color:var(--golddim);font-size:11.5px;font-style:normal;padding:0 1px}
+  .mgrow .mgcond{font-size:11.5px;color:#aeb6c4;letter-spacing:.01em}
+  .edict{position:relative;margin:11px 0 0;padding:12px 12px 11px;border-radius:12px;
+    background:linear-gradient(180deg,rgba(6,10,20,.66),rgba(6,10,20,.4));
+    border:1px solid rgba(214,180,118,.32);border-left:2px solid rgba(214,180,118,.72)}
+  .edict .eh{font-size:10px;letter-spacing:.18em;color:#bda781;margin-bottom:7px}
+  .edict .zh{font-family:"NanumMyeongjo","AppleMyeongjo","Noto Serif KR",serif;font-size:16.5px;line-height:1.85;color:#f8eeda;word-break:keep-all;letter-spacing:.01em}
+  .edict .py{font-family:"NanumMyeongjo","Noto Serif KR","NanumGothic",serif;font-size:12px;color:#d3bf93;margin-top:5px;line-height:1.6;letter-spacing:.02em}
+  .edict .ko{font-size:12.5px;color:#c6ccd9;margin-top:6px;line-height:1.66;word-break:keep-all}
+  .edict .src{font-size:11px;color:#a99a7c;margin-top:8px;text-align:right;letter-spacing:.02em;line-height:1.5}
+  .edict .src .caprd{display:block;font-size:10.5px;color:#93866c;margin-top:1px}
+
+  /* ===== 이번 주 처방전 ===== */
+  .rx{margin:4px 0 14px;padding:14px 13px 12px;border-radius:18px;border:1px solid rgba(143,211,176,.32);
+    background-color:#0d1822;
+    background-image:linear-gradient(170deg,rgba(143,211,176,.09),rgba(255,255,255,.018) 62%)}
+  .rxhead{display:flex;align-items:center;gap:8px;margin-bottom:11px}
+  .rxseal{flex:0 0 auto;font-family:"NanumMyeongjo","Noto Serif KR",serif;font-size:11px;font-weight:700;color:#0d1a15;
+    background:linear-gradient(180deg,#c6ead7,#8fd3b0);border-radius:5px;padding:2px 6px;letter-spacing:.02em}
+  .rxhead h3{font-size:15px;margin:0;font-weight:800;color:#eef6f1;letter-spacing:-.01em}
+  .rxhead .rxsub{margin-left:auto;font-size:10.5px;color:#9db3a8;letter-spacing:.02em}
+  .rxg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .rxc{padding:10px 10px 11px;border-radius:12px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.03);min-width:0}
+  .rxc.keep{border-color:rgba(143,211,176,.42);background:rgba(143,211,176,.08)}
+  .rxc.avoid{border-color:rgba(226,182,120,.42);background:rgba(226,182,120,.075)}
+  .rck{display:block;font-size:10.5px;font-weight:800;line-height:1.45;margin-bottom:6px;letter-spacing:-.02em;word-break:keep-all}
+  .rxc.keep .rck{color:#a9e3c4}
+  .rxc.avoid .rck{color:#f0cb96}
+  .rcv{font-size:13px;line-height:1.62;color:#f4f7fc;font-weight:600;word-break:keep-all;letter-spacing:-.01em}
+  .rxfoot{font-size:11px;color:#98a1b0;margin:10px 0 0;line-height:1.6;word-break:keep-all}
+
+  .timeline{display:flex;align-items:stretch;gap:0;margin:16px 0 4px}
+  .tl{flex:1;text-align:center;position:relative;padding:0 2px}
+  .tl .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);margin:0 auto 6px;box-shadow:0 0 12px rgba(214,180,118,.75)}
+  .tl .bar{position:absolute;top:4px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+  .tl .yr{font-size:11.5px;color:var(--golddim);letter-spacing:.02em}
+  .tl .nm{font-size:12.5px;color:var(--ink2);margin-top:1px}
+
+  .doc{margin:14px 0;padding:16px 15px;border-radius:18px;background-color:#111829;
+    background-image:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--line)}
+  .dhead{display:flex;align-items:center;gap:9px;margin-bottom:4px}
+  .dhead .ic{font-size:19px;line-height:1}
+  .dhead h3{font-size:16px;margin:0;font-weight:700;color:#f4ecd8}
+  .dhead .ttl{font-size:12px;color:var(--dim);margin-left:auto;text-align:right;line-height:1.4}
+  .dbody{font-size:15.5px;color:var(--ink2);margin:10px 0 0;word-break:keep-all}
+  .quote{margin:10px 0 0;padding:12px 13px;border-radius:12px;background:rgba(214,180,118,.055);border:1px dashed rgba(214,180,118,.28)}
+  .quote .zh{font-family:"NanumMyeongjo","AppleMyeongjo","Noto Serif CJK KR","Noto Serif KR",serif;font-size:15px;color:#f3e8cf;line-height:1.95;letter-spacing:.01em;word-break:keep-all}
+  .quote .ko{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.7}
+  .quote .cap{font-size:12px;color:var(--golddim);margin-top:7px;letter-spacing:.02em;font-family:"NanumMyeongjo","Noto Serif CJK KR","NanumGothic",serif}
+  .organline{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:14px;color:#eef1f7}
+  .organline .pill{font-size:12.5px;font-weight:800;color:#20180a;background:linear-gradient(180deg,#f0dcaa,#d6b476);border-radius:8px;padding:2px 9px}
+
+  /* organ chart */
+  .chartwrap{display:flex;gap:14px;align-items:center;margin-top:12px}
+  .chartwrap svg{flex:0 0 150px;width:150px;height:150px}
+  .bars{flex:1;display:flex;flex-direction:column;gap:7px}
+  .barrow{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--ink2)}
+  .barrow .lb{width:34px;flex:0 0 34px;color:#e2e6f0}
+  .barrow .track{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden}
+  .barrow .fill{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,rgba(214,180,118,.5),var(--gold))}
+  .barrow.hot .lb{color:var(--gold2);font-weight:800}
+  .barrow.hot .fill{background:linear-gradient(90deg,#d6b476,#f4e3b8)}
+
+  /* tips */
+  .tips{list-style:none;margin:10px 0 0;padding:0}
+  .tips li{display:flex;gap:9px;font-size:14.5px;color:var(--ink2);padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.07);word-break:keep-all}
+  .tips li:last-child{border-bottom:0}
+  .tips li .n{flex:0 0 18px;height:18px;border-radius:50%;border:1px solid var(--line2);color:var(--gold);font-size:11.5px;
+    display:flex;align-items:center;justify-content:center;margin-top:2px;font-weight:700}
+
+  .guard{font-size:12.5px;color:var(--dim);background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+    border-radius:12px;padding:11px 12px;margin-top:12px;line-height:1.75}
+
+  .share{margin-top:6px}
+  .canvasbox{margin:12px 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#070a14}
+  #cardCanvas{display:block;width:100%;height:auto;background:#070a14}
+  .sharebtns{display:flex;gap:8px}
+  .sharebtns .btn{flex:1;text-align:center}
+
+  .actions{display:flex;gap:8px;margin:18px 0 6px}
+  .actions .btn{flex:1;text-align:center}
+
+  .nowcard{border-color:rgba(214,180,118,.36);background-color:#111829;
+    background-image:linear-gradient(170deg,rgba(214,180,118,.11),rgba(255,255,255,.025) 62%)}
+  .nowlead{font-size:14.5px;color:#dee3ed;margin:0 0 4px;line-height:1.7;word-break:keep-all}
+  .nrow{display:flex;gap:10px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.08);align-items:flex-start}
+  .nrow:last-of-type{border-bottom:0}
+  .nk{flex:0 0 74px;font-size:12px;font-weight:800;color:#f0dcaa;letter-spacing:.01em;padding-top:2px;line-height:1.4}
+  .nv{flex:1;min-width:0;font-size:14.5px;color:var(--ink2);line-height:1.68;word-break:keep-all}
+  .nv b{color:#fdf6e6;font-weight:700}
+  .nowfoot{font-size:12px;color:#a9b0bf;margin:10px 0 0;line-height:1.65}
+  .nrow strong,.nowlead strong,.sit strong,.dbody strong,.verdict p strong{color:#ffffff;font-weight:700}
+  .sit{margin:16px 0 0;padding:13px 13px 6px;border-radius:14px;background-color:#101a2e;
+    border:1px solid rgba(150,170,220,.26)}
+  .sittitle{font-size:13px;font-weight:800;color:#dfe6f6;letter-spacing:-.01em;margin-bottom:6px}
+  .sitnote{font-size:12.5px;color:#c6ccda;line-height:1.72;margin:0 0 8px;word-break:keep-all}
+  .sitrow{display:flex;gap:9px;padding:8px 0;border-top:1px dashed rgba(255,255,255,.09);align-items:flex-start}
+  .sk{flex:0 0 82px;font-size:11.5px;font-weight:800;color:#b9c6e6;line-height:1.45;padding-top:1px}
+  .sv{flex:1;min-width:0;font-size:13px;color:#d7dce8;line-height:1.65;word-break:keep-all}
+  footer{margin:26px 0 0;padding:18px 2px 0;border-top:1px solid rgba(255,255,255,.07);font-size:12.5px;color:var(--dim);line-height:1.85;font-family:"NanumMyeongjo","Noto Serif CJK KR","NanumGothic",serif}
+  footer b{color:#ccd2de;font-weight:600;display:block;margin-bottom:4px;font-size:12.5px;letter-spacing:.04em}
+  footer ul{margin:0 0 12px;padding-left:15px}
+  footer li{margin:0 0 3px}
+  .fnote{color:#b0b7c5}
+
+  /* ===== 2모드 입력 ===== */
+  .modeswitch{display:flex;flex-wrap:wrap;gap:6px;padding:5px;margin:16px 0 6px;border-radius:16px;
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+  .mode{flex:1 1 132px;background:none;border:1px solid transparent;border-radius:12px;color:var(--ink2);
+    font-family:inherit;font-size:13.5px;padding:10px 8px;cursor:pointer;line-height:1.32;letter-spacing:-.01em}
+  .mode[aria-selected="true"]{background:linear-gradient(180deg,rgba(214,180,118,.22),rgba(214,180,118,.1));
+    border-color:var(--line2);color:var(--gold2);font-weight:800;box-shadow:0 6px 16px -12px rgba(214,180,118,.8)}
+  #textMode[hidden],#pickMode[hidden]{display:none}
+  textarea#dreamText{display:block;width:100%;min-height:132px;resize:vertical;background:rgba(0,0,0,.28);
+    border:1px solid rgba(255,255,255,.09);border-radius:14px;color:var(--ink);padding:13px 14px;
+    font-family:inherit;font-size:16px;line-height:1.75;outline:none}
+  textarea#dreamText::placeholder{color:#9aa2b2}
+  textarea#dreamText:focus{border-color:var(--line2);background:rgba(0,0,0,.36)}
+  .exchips{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 0}
+  .ex{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);color:#e4e8f2;border-radius:999px;
+    padding:7px 11px;font-family:inherit;font-size:13px;line-height:1.35;cursor:pointer;text-align:left}
+  .ex:active{transform:scale(.98)}
+  .ex b{color:var(--gold2);font-weight:700}
+  .counter{font-size:12.5px;color:var(--dim);margin:8px 2px 0;text-align:right}
+  .livetok{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}
+  .livetok .tag.rd,.chipsrow .tag.rd{color:#f0dcaa;border-color:rgba(214,180,118,.42);background:rgba(214,180,118,.12)}
+  .livetip{font-size:12.5px;color:#abb2c2;line-height:1.6}
+  .modehint{font-size:12.5px;color:var(--dim);margin:12px 0 0;line-height:1.75}
+  .readcard .rrow{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:14.5px;align-items:flex-start}
+  .readcard .rrow:last-child{border-bottom:0}
+  .readcard .rk{flex:0 0 72px;color:var(--golddim);font-size:12.5px;letter-spacing:.02em;padding-top:1px}
+  .readcard .rv{flex:1;min-width:0;color:var(--ink2);line-height:1.65}
+  .readcard .rv em{font-style:normal;color:#c6ccd8;font-size:13px}
+  .readquote{margin:0 0 6px;padding:11px 12px;border-radius:12px;background:rgba(255,255,255,.035);
+    border:1px solid rgba(255,255,255,.07);font-size:14px;color:#e8ebf3;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+  .sugg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 0}
+  .sug{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);
+    border-radius:12px;padding:10px 11px;color:var(--ink2);font-family:inherit;font-size:13.5px;cursor:pointer;text-align:left;line-height:1.3}
+  .sug .em{font-size:17px;line-height:1}
+  .subdoc .dhead h3{font-size:15px}
+
+
+  /* ===== 쉬운 말 해석 · 현실 풀이 ===== */
+  .easy{margin:0 0 14px;padding:13px 13px 12px;border-radius:16px;
+    background-color:#16182a;
+    background-image:linear-gradient(168deg,rgba(240,220,170,.18),rgba(214,180,118,.07) 70%);
+    border:1px solid rgba(240,220,170,.52);box-shadow:0 8px 22px -16px rgba(0,0,0,.9)}
+  .easy .ek{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;color:#f4e3b8;margin-bottom:5px}
+  .easy .ev{margin:0;font-size:16.5px;line-height:1.66;font-weight:700;color:#fffaf0;word-break:keep-all;letter-spacing:-.015em}
+  .easy .ev2{margin:5px 0 0;font-size:13.5px;line-height:1.62;font-weight:500;color:#e8dcbd;word-break:keep-all}
+  .pcard .plead{margin:2px 0 0;font-size:16px;line-height:1.7;color:#f4f6fb;word-break:keep-all;letter-spacing:-.012em}
+  .pcard .pnote{margin:8px 0 0;font-size:13.5px;color:#b6bdcc;line-height:1.66;word-break:keep-all}
+  .four{margin:2px -2px 0}
+  .fr{display:flex;gap:10px;padding:11px 2px;border-bottom:1px dashed rgba(255,255,255,.08);align-items:flex-start}
+  .fr:last-child{border-bottom:0}
+  .fk{flex:0 0 72px;font-size:12.5px;font-weight:800;color:#f0dcaa;line-height:1.5;padding-top:2px;letter-spacing:-.01em}
+  .fv{flex:1;min-width:0;font-size:15px;line-height:1.66;color:#eef1f7;word-break:keep-all}
+  .pfoot{margin:10px 0 0;font-size:12.5px;color:#a7aebc;line-height:1.65;word-break:keep-all}
+  .tm{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+  .tmr{padding:11px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.03)}
+  .tmr.good{border-color:rgba(143,211,176,.4);background:rgba(143,211,176,.07)}
+  .tmr.bad{border-color:rgba(226,182,120,.4);background:rgba(226,182,120,.07)}
+  .tmr .tk{display:block;font-size:10.5px;font-weight:800;letter-spacing:.05em;margin-bottom:4px}
+  .tmr.good .tk{color:#a9e3c4}
+  .tmr.bad .tk{color:#f0cb96}
+  .tmr.who .tk{color:#c3cee8}
+  .tmr .td{display:block;font-size:13px;font-weight:800;color:#fdf6e6;margin-bottom:2px;letter-spacing:-.01em}
+  .tmr .tv{font-size:14px;line-height:1.6;color:#e6eaf3;word-break:keep-all}
+  details.evi{background-color:#111829;background-image:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));padding:0;border-radius:18px}
+  details.evi summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:15px 16px;
+    font-size:13.5px;font-weight:700;color:#e4e8f2;line-height:1.4}
+  details.evi summary::-webkit-details-marker{display:none}
+  details.evi summary::before{content:"▸";color:var(--golddim);font-size:12px}
+  details.evi[open] summary::before{content:"▾"}
+  details.evi[open] summary{border-bottom:1px dashed rgba(255,255,255,.09)}
+  details.evi .evibody{padding:0 12px 6px}
+  details.evi .doc{margin:10px 0;background:rgba(255,255,255,.025)}
+  details.evi .card{margin:10px 0;background:rgba(255,255,255,.025)}
+
+  /* ===== 결과 2탭 (쉬운 말 / 고전 원문) ===== */
+  .rtwrap{margin:14px 0 4px}
+  .rtlead{font-size:12.5px;color:#c9d0de;margin:0 0 7px;line-height:1.5;letter-spacing:-.01em;word-break:keep-all}
+  .rtlead b{color:#f0dcaa;font-weight:800}
+  .rtabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:18px;
+    background-color:#0c1324;border:1px solid rgba(214,180,118,.34);
+    box-shadow:0 12px 30px -22px #000,inset 0 0 0 1px rgba(255,255,255,.03)}
+  .rtab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);border-radius:14px;
+    padding:10px 6px 11px;color:#dee3ed;font-family:inherit;cursor:pointer;line-height:1.28;
+    transition:background .16s,border-color .16s,transform .12s}
+  .rtab .rtem{font-size:19px;line-height:1.1}
+  .rtab .rtl{font-size:13px;font-weight:800;letter-spacing:-.02em;word-break:keep-all;text-align:center}
+  .rtab .rts{font-size:10.5px;font-weight:600;color:#a9b1c1;letter-spacing:-.02em;word-break:keep-all;text-align:center}
+  .rtab:active{transform:scale(.985)}
+  .rtab[aria-selected="true"]{background-color:#f0dcaa;border-color:#f8ecc8;
+    background-image:linear-gradient(180deg,#f2e0b4,#d6b476 58%,#b6955a);color:#20180a;
+    box-shadow:0 10px 22px -14px rgba(240,220,170,.95),0 0 0 1px rgba(248,236,200,.5)}
+  .rtab[aria-selected="true"] .rtl{color:#20180a}
+  .rtab[aria-selected="true"] .rts{color:#5d4720}
+  .rpanel{padding:12px 0 0}
+  .rpanel[hidden]{display:none}
+  .rpanel .card:first-child,.rpanel .doc:first-child,.rpanel .rx:first-child{margin-top:0}
+  .rpanel > .card:first-child{margin-top:0}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">몽림당 · <span class="han">夢林堂</span><small>고전 문헌 꿈해몽</small></div>
+    <button class="back" id="backBtn" hidden>← 처음으로</button>
+  </header>
+
+  <div id="form">
+    <section class="hero">
+      <div class="dline"><span class="seal">鑑</span>고전 원문 근거 · 쉬운 말 풀이</div>
+      <h1>꿈을, 쉽게<br>읽어 드립니다</h1>
+      <p class="lead">고전 몽서와 한의학 문헌의 <b>원문을 근거로</b> 두고, 뜻은 <b>요즘 말로 쉽게</b> 풀어 드립니다. 돈·일·사람·건강 네 칸으로 직설까지.</p>
+    </section>
+
+    <div class="modeswitch" role="tablist" aria-label="풀이 방식">
+      <button class="mode" type="button" role="tab" data-mode="text" aria-selected="true">✍️ 문장으로 적어서</button>
+      <button class="mode" type="button" role="tab" data-mode="pick" aria-selected="false">🧩 조각으로 골라서</button>
+    </div>
+
+    <div id="textMode">
+      <section class="card">
+        <div class="stephead"><span class="num">01</span><h2>꿈을 문장으로</h2><span class="sub">기억나는 대로</span></div>
+        <textarea id="dreamText" rows="4" autocomplete="off" spellcheck="false" placeholder="예: 맑은 물 위에 큰 거북이 두 마리가 떠다니고 있어서 기분이 묘하고 평온했다"></textarea>
+        <div class="exchips" id="exChips"></div>
+        <p class="counter" id="counter">0자 · 4자부터 풀이합니다</p>
+        <div class="livetok" id="liveTok" aria-live="polite"></div>
+      </section>
+      <details class="card srcnote fold">
+        <summary>이 감정서가 기대는 문헌 · 서버 저장 없음</summary>
+        <div class="foldbody">
+        고전 몽서와 한의학 문헌의 원문 조항을 상징마다 대조해, 원문 한자와 음독·뜻을 함께 적어 둡니다.<br><br>
+        적으신 문장은 브라우저 밖으로 나가지 않습니다. 같은 문장이면 언제나 같은 감정이 나옵니다.
+        </div>
+      </details>
+    </div>
+
+    <div id="pickMode" hidden>
+    <section class="card" id="s1">
+      <div class="stephead"><span class="num">01</span><h2>꿈의 소재</h2><span class="sub">하나만 고르세요</span></div>
+      <div class="search" id="searchWrap">
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="예: 뱀, 이빨, 물, 쫓김, 돈">
+        <button id="qClear" type="button" aria-label="검색어 지우기">✕</button>
+      </div>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="grid" id="syms" role="group" aria-label="꿈의 소재"></div>
+      <p class="empty" id="symsEmpty" hidden>해당하는 소재가 없습니다. 다른 말로 찾아보시겠어요?</p>
+    </section>
+
+    <section class="card" id="s2">
+      <div class="stephead"><span class="num">02</span><h2>꿈속 상황</h2><span class="sub">안 골라도 됩니다</span></div>
+      <div class="group" data-group="light">
+        <div class="glabel">빛과 공기 <em>맑았는지 흐렸는지</em></div>
+        <div class="opts">
+          <button class="opt" type="button" data-v="clear">맑고 밝았다</button>
+          <button class="opt" type="button" data-v="hazy">안개처럼 흐렸다</button>
+          <button class="opt" type="button" data-v="dark">어두웠다</button>
+        </div>
+      </div>
+      <div class="group" data-group="outcome">
+        <div class="glabel">결말 <em>잡았는지 놓쳤는지</em></div>
+        <div class="opts">
+          <button class="opt" type="button" data-v="got">잡았다 · 이겼다</button>
+          <button class="opt" type="button" data-v="lost">놓쳤다 · 도망갔다</button>
+          <button class="opt" type="button" data-v="pass">그냥 지나갔다</button>
+        </div>
+      </div>
+      <div class="group" data-group="place">
+        <div class="glabel">자리 <em>어디였는지</em></div>
+        <div class="opts">
+          <button class="opt" type="button" data-v="home">집 · 아는 곳</button>
+          <button class="opt" type="button" data-v="strange">낯선 곳</button>
+          <button class="opt" type="button" data-v="water">물가 · 길</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="s3">
+      <div class="stephead"><span class="num">03</span><h2>깨어난 뒤의 마음과 몸</h2><span class="sub">한의학 축이 쓰는 값</span></div>
+      <div class="group" data-group="emotion">
+        <div class="glabel">깨어났을 때 기분 <em>꿈속이 아니라 지금</em></div>
+        <div class="opts">
+          <button class="opt" type="button" data-v="joy">기분이 좋았다</button>
+          <button class="opt" type="button" data-v="fear">무서웠다</button>
+          <button class="opt" type="button" data-v="heavy">답답했다</button>
+          <button class="opt" type="button" data-v="sad">슬펐다</button>
+          <button class="opt" type="button" data-v="calm">평온했다</button>
+        </div>
+      </div>
+      <div class="group" data-group="body">
+        <div class="glabel">잠들기 전 몸 상태 <em>음사발몽(淫邪發夢)이 보는 값</em></div>
+        <div class="opts">
+          <button class="opt" type="button" data-v="rested">푹 잤다 · 개운했다</button>
+          <button class="opt" type="button" data-v="tired">피곤했다 · 몸살기</button>
+          <button class="opt" type="button" data-v="full">배부른 채 잤다</button>
+          <button class="opt" type="button" data-v="hungry">배고픈 채 잤다</button>
+          <button class="opt" type="button" data-v="booze">술기운이 있었다</button>
+        </div>
+      </div>
+    </section>
+
+    <details class="card srcnote fold">
+      <summary>이 감정서가 기대는 문헌 · 서버 저장 없음</summary>
+      <div class="foldbody">
+      고전 몽서와 한의학 문헌의 원문 조항을 소재마다 대조해, 원문 한자와 음독까지 함께 적어 둡니다. 같은 소재면 언제나 같은 감정이 나옵니다.
+      </div>
+    </details>
+    </div>
+  </div>
+
+  <div id="result" aria-live="polite"></div>
+
+  <footer>
+    <b>문헌</b>
+    <p class="fnote">고전 몽서와 한의학 문헌의 원문 조항을 대조해 읽습니다. 풀이마다 인용한 조항의 출처를 함께 적어 두었습니다.</p>
+    <b>고지</b>
+    <p class="fnote">꿈 풀이는 고전 문헌이 상징을 읽은 방식이고, 의학적 진단이 아닙니다. 잠과 몸의 불편이 이어지면 의료기관에서 상담하시고, 꿈으로 앞일을 단정하지 않습니다. 결정은 보는 분의 몫으로 남겨 둡니다.<br><br>몽림당 · 7초 연구소</p>
+  </footer>
+</div>
+
+<div class="cta" id="cta">
+  <div class="inner">
+    <div class="picked" id="picked">소재를 고르면 풀이할 수 있습니다</div>
+    <button class="btn" id="goBtn" disabled>꿈 풀이 보기</button>
+  </div>
+</div>
+
+<script>
+/* ==== DATA ==== */
+const CATS = [
+  {id:'all', n:'전체'},
+  {id:'nat', n:'자연'},
+  {id:'ani', n:'동물'},
+  {id:'body', n:'신체'},
+  {id:'per', n:'인물·조상'},
+  {id:'home', n:'재물·집'},
+  {id:'act', n:'행동·감정'}
+];
+
+/* z:[원문, 번역, 장, 한줄뜻]  m:[부, 원문, 번역, 맥락뜻]  o:오장 가중치  t:기본결 */
+const S = [
+ /* ---------- 자연 ---------- */
+ {i:'water',n:'물',e:'💧',c:'nat',a:'물,큰물,홍수,강물,물이넘침,물바다',link:'물은 신(腎)의 자리로 묶여, 「淫邪發夢」의 涉大水·臨淵 조항과 나란히 놓입니다.',
+  z:['夢見水者，大吉利。夢見大水者，主婚姻。','물을 보면 크게 길하고, 큰물은 혼사로 읽었습니다.','水火盜賊章','물은 재물과 맺음이 흐르는 자리로 적혔습니다.'],
+  m:['地理部 山水·河江湖海','大水澄清，大吉。','큰물이 맑으면 크게 길하다.','맑은 물은 형편이 트이는 쪽, 흐리거나 넘치면 일이 몰리는 쪽으로 갈립니다.'],
+  o:{sin:5,pye:1},t:2},
+ {i:'sea',n:'바다',e:'🌊',c:'nat',a:'바다,바닷물,해변,파도',
+  z:['夢見江湖海水，大昌。','강호와 바닷물을 보면 크게 번창한다.','水火盜賊章','넓은 물은 창성으로 적혔습니다.'],
+  m:['地理部 湖海','泛海張帆，大吉。','돛을 펴고 바다를 건너면 크게 길하다.','판이 넓은 일, 먼 곳으로 뻗는 일에 붙여 읽습니다.'],
+  o:{sin:4,pye:1},t:2},
+ {i:'river',n:'강·냇물',e:'🏞️',c:'nat',a:'강,냇물,개울,시냇물,흐르는물',
+  z:['夢見流水者，主訴訟。','흐르는 물을 보면 송사가 생긴다.','水火盜賊章','흐르는 물은 다툼의 조항으로 적혔습니다.'],
+  m:['地理部 河江','見流水有波，聽流水有聲。','흐르는 물에 물결이 보이고 소리가 들린다.','물결과 소리는 일이 움직이기 시작한 표시로 읽습니다.'],
+  o:{sin:3,gan:2},t:1},
+ {i:'fire',n:'불',e:'🔥',c:'nat',a:'불,불꽃,횃불,모닥불',
+  z:['夢見燃火者，主大吉。夢見把火行，大通。','불을 때면 크게 길하고, 불을 들고 가면 크게 통한다.','水火盜賊章','불은 크게 트이는 쪽으로 적혔습니다.'],
+  m:['政事部 火','','','불은 政事部에 따로 묶일 만큼 비중 있게 다룬 상징입니다. 밝게 타면 일이 드러나고, 꺼지거나 번지면 사그라지는 쪽으로 봅니다.'],
+  o:{sim:4,gan:1},t:2},
+ {i:'firehouse',n:'불난 집',e:'🏠',c:'nat',a:'불난집,집에불,화재,불이번짐',
+  z:['夢見火燒屋者，父母病。','집에 불이 붙는 꿈은 부모의 병으로 읽었습니다.','莊園田宅章','집에 붙은 불은 가족의 몸으로 옮겨 읽혔습니다.'],
+  m:['政事部 火·棟宇部 第宅','','','집은 몸과 가족의 자리이고, 거기 붙은 불은 열이 오른 상태로 봅니다.'],
+  o:{sim:4,bi:1},t:-1},
+ {i:'mountain',n:'산',e:'⛰️',c:'nat',a:'산,등산,산길,봉우리,고개',
+  z:['夢見登山壟者，主高貴。夢見山林中行者，大吉。','산등성이에 오르면 높은 자리, 산림을 걸으면 크게 길하다.','舟車橋市章·山林草木章','산을 오르는 일은 높은 자리로 읽혔습니다.'],
+  m:['地理部 山水','山行，大吉。山林中行，吉。登岩上石，大吉。','산에 오르면 크게 길하고, 숲길과 바위 위도 길하다.','오르는 방향이면 길하고, 산에서 길을 잃으면 같은 산도 무게가 달라집니다.'],
+  o:{gan:4,bi:1},t:2},
+ {i:'tree',n:'나무',e:'🌳',c:'nat',a:'나무,숲,큰나무,가지,나무가자람',
+  z:['夢見樹木者，有大吉。夢見樹木生者，大吉。夢見樹折，損兄弟。','나무를 보면 크게 길하고, 자라는 나무도 길하며, 꺾이면 형제를 다친다.','山林草木章','나무는 자라남과 뿌리의 상징입니다.'],
+  m:['蕃彙部 樹木','','','새순은 시작, 꺾임은 관계의 손상으로 나눠 읽습니다.'],
+  o:{gan:5},t:2},
+ {i:'flower',n:'꽃',e:'🌸',c:'nat',a:'꽃,꽃이핌,꽃잎,꽃다발',
+  z:['夢見花發者，身大貴。夢見花落者，妻拜亡。','꽃이 피면 몸이 크게 귀해지고, 꽃이 지면 아내의 상으로 읽었습니다.','山林草木章','피는 꽃은 드러남, 지는 꽃은 기운이 빠지는 쪽입니다.'],
+  m:['蕃彙部 草花','','','꽃이 피는 자리는 이름이 드러나는 쪽으로 봅니다.'],
+  o:{gan:4,sim:1},t:1},
+ {i:'sun',n:'해',e:'☀️',c:'nat',a:'해,태양,햇빛,해가뜸',
+  z:['夢見日月照身，大貴。夢見日月者，主大赦。','해와 달이 몸을 비추면 크게 귀하고, 해와 달을 보면 사면이 있다.','天文章','해는 귀함과 풀림으로 적혔습니다.'],
+  m:['天象部 天類·日月','日月同宮，大吉。','해와 달이 함께 있으면 크게 길하다.','해가 환하면 일이 드러나는 쪽, 해가 지면 기운이 빠지는 쪽으로 봅니다.'],
+  o:{sim:4,pye:1},t:2},
+ {i:'moon',n:'달',e:'🌙',c:'nat',a:'달,보름달,달빛,초승달',
+  z:['夢見拜日月者，大吉。夢見日月沒者，大凶。','해와 달에 절하면 크게 길하고, 해와 달이 지면 크게 흉하다.','天文章','달은 절과 어둠이 갈리는 자리입니다.'],
+  m:['天象部 月','月入懷，大吉。','달이 품에 들어오면 크게 길하다.','달이 품에 드는 것은 드문 일이 가까이 오는 쪽으로 읽습니다.'],
+  o:{sim:3,sin:2},t:1},
+ {i:'star',n:'별',e:'✨',c:'nat',a:'별,별이떨어짐,유성,별빛',
+  z:['夢見星者，主官事。夢見流星者，宅不安。','별을 보면 관가 일이 있고, 별이 떨어지면 집이 불안하다.','天文章','별은 관가 일, 떨어지는 별은 불안으로 적혔습니다.'],
+  m:['天象部 星斗','流星墮地，凶。星墮臥內，吉。','별이 땅에 떨어지면 흉하고, 잠자리에 떨어지면 길하다.','떨어지는 자리에 따라 길흉이 갈립니다.'],
+  o:{sim:3,sin:2},t:0},
+ {i:'sky',n:'하늘',e:'🌌',c:'nat',a:'하늘,하늘이열림,하늘을봄,천장',
+  z:['夢見看天者，主長命。夢見天明者，合大喜。','하늘을 보면 장수하고, 하늘이 밝으면 큰 기쁨이 있다.','天文章','하늘은 장수와 기쁨으로 적혔습니다.'],
+  m:['天象部 天類','天開，大吉。','하늘이 열리면 크게 길하다.','하늘이 열리는 장면은 막힌 것이 뚫리는 쪽으로 봅니다.'],
+  o:{pye:3,sim:2},t:2},
+ {i:'earth',n:'땅·흙',e:'🟤',c:'nat',a:'땅,흙,땅이꺼짐,땅이빛남,진흙',
+  z:['夢見地光者，主大富。夢見地陷者，宅不安。夢見運土入宅，大吉。','땅이 빛나면 큰 부, 땅이 꺼지면 집안이 불안, 흙을 집으로 옮기면 크게 길하다.','地理章','땅은 재물과 집안의 바탕으로 적혔습니다.'],
+  m:['地理部 地土','地動，吉。地開裂，大凶。','땅이 움직이면 길하고, 갈라지면 크게 흉하다.','땅이 움직이는 것은 자리를 옮기는 일로 읽습니다.'],
+  o:{bi:5},t:1},
+ {i:'frost',n:'서리·이슬',e:'🌫️',c:'nat',a:'서리,이슬,안개,새벽안개',
+  z:['夢見霜露者，得酒肉。','서리와 이슬을 보면 술과 고기를 얻는다.','天文章','서리와 이슬은 먹고 마시는 자리로 적혔습니다.'],
+  m:['天象部 霜雪','','','밤에 내려앉는 기운이라, 차분히 가라앉는 쪽으로 봅니다.'],
+  o:{pye:3,bi:2},t:1},
+ {i:'snow',n:'눈',e:'❄️',c:'nat',a:'눈,눈이내림,함박눈,눈밭',
+  z:['夢見雪下者，得官。','눈이 내리면 벼슬을 얻는다.','天文章','눈은 벼슬로 적혔습니다.'],
+  m:['天象部 霜雪','','','하얗게 덮는 기운이라, 드러나지 않던 일이 정리되는 쪽으로 봅니다.'],
+  o:{pye:4},t:1},
+ {i:'well',n:'우물',e:'🪣',c:'nat',a:'우물,샘,우물물,물을긷음',
+  z:['夢見穿井者，得遠信。夢見身井中臥者，大凶。','우물을 파면 먼 소식이 오고, 우물 안에 누우면 크게 흉하다.','水火盜賊章','우물은 먼 소식, 우물에 빠지면 흉으로 적혔습니다.'],
+  m:['地理部 山水·棟宇部 井','穿井，貞吉。井水溷濁，凶。','우물을 파면 바르게 길하고, 물이 흐리면 흉하다.','파는 일은 길하고, 물이 흐려지면 흉하게 봅니다.'],
+  o:{sin:5},t:1},
+ {i:'light',n:'빛',e:'🕯️',c:'nat',a:'빛,밝음,불빛,환함,광명',
+  z:['夢見光明入宅，大貴。','집에 밝은 빛이 들어오면 크게 귀하다.','莊園田宅章','빛이 집에 드는 것은 귀함으로 적혔습니다.'],
+  m:['天象部 天類','宮中光燭天，大吉。','궁중에 빛이 하늘에 이르면 크게 길하다.','빛은 드러남과 이름이 나는 쪽으로 읽습니다.'],
+  o:{sim:4,pye:1},t:2},
+
+ /* ---------- 동물 ---------- */
+ {i:'snake',n:'뱀',e:'🐍',c:'ani',a:'뱀,구렁이,독사,뱀이감김',link:'뱀은 나무·바람의 결로 묶여 간(肝)과 함께 읽히고, 놀란 마음은 신(腎)으로 갑니다.',
+  z:['夢見蛇當道者，大吉。夢見蛇入床下，重病。夢見打殺蛇者，大吉。','길에 뱀이 있으면 크게 길하고, 침상 아래로 들어가면 중병, 때려 죽이면 크게 길하다.','龍蛇章','뱀은 자리에 따라 뜻이 크게 갈립니다.'],
+  m:['飛走部 昆蟲','虺蛇，吉。蛇繞于身，吉。蛇生足，凶。','뱀은 길하고, 몸을 감으면 길하며, 발이 생기면 흉하다.','감기는 쪽은 길하고, 변형되는 쪽은 흉하게 봅니다.'],
+  o:{gan:4,sin:1},t:1},
+ {i:'dragon',n:'용',e:'🐉',c:'ani',a:'용,청룡,황룡,용이날음',
+  z:['夢見龍飛者，身合貴。夢見龍鬥者，主口舌。','용이 날면 몸이 귀해지고, 용이 싸우면 말다툼이 있다.','龍蛇章','용은 귀함과 다툼으로 갈립니다.'],
+  m:['飛走部 四靈','蒼龍，大吉。乘龍上升。龍無首，凶。','푸른 용은 크게 길하고, 용을 타고 오르면 귀하며, 머리 없는 용은 흉하다.','오르는 용은 길하고, 머리가 없으면 방향을 잃은 것으로 봅니다.'],
+  o:{gan:3,sim:2},t:2},
+ {i:'tiger',n:'호랑이',e:'🐯',c:'ani',a:'호랑이,범,산군,호환',
+  z:['夢見大蟲者，加官祿。夢見蛇虎者，主富，吉。','호랑이를 보면 벼슬이 오르고, 뱀과 호랑이를 함께 보면 부가 있다.','六畜禽獸章·龍蛇章','호랑이는 벼슬과 부로 적혔습니다.'],
+  m:['飛走部 百獸','猛虎出深林，吉。人騎虎入城，凶。','숲에서 나온 호랑이는 길하고, 호랑이를 타고 성에 들어가면 흉하다.','白虎는 西方之神으로 刑獄·凶喪의 兆로도 적혔습니다. 힘은 세지만 사나운 쪽으로 기울면 흉이 됩니다.'],
+  o:{pye:4,gan:1},t:1},
+ {i:'dog',n:'개',e:'🐕',c:'ani',a:'개,강아지,진돗개,개가물음,반려견',
+  z:['夢見犬咬人，貴客來。','개가 사람을 물면 귀한 손님이 온다.','六畜禽獸章','개는 손님과 말다툼으로 갈립니다.'],
+  m:['飛走部 六畜','白犬은 口舌，黃犬·黑犬은 貞吉，犬噬人은 凶。','흰 개는 말다툼, 누런·검은 개는 바르게 길하고, 개에게 물리면 흉하다.','개는 五行으로 火, 肺中之火로도 적혔습니다. 색과 물림 여부로 갈립니다.'],
+  o:{pye:4,bi:1},t:1},
+ {i:'horse',n:'말',e:'🐎',c:'ani',a:'말,망아지,말을탐,경주마',
+  z:['夢見騎馬者，遠信來。夢見馬者，主大王。','말을 타면 먼 소식이 오고, 말을 보면 큰 임자와 같다.','六畜禽獸章','말은 소식과 큰 자리로 적혔습니다.'],
+  m:['飛走部 六畜','馬嘶，貞吉。','말이 우는 꿈은 바르게 길하다.','달리는 말은 일이 빨라지는 쪽으로 봅니다.'],
+  o:{sim:4,gan:1},t:2},
+ {i:'cow',n:'소',e:'🐂',c:'ani',a:'소,황소,한우,소가끌림',
+  z:['夢見牛馬者，有大吉。夢見牛牽人，求事吉。夢見殺牛馬者，家破。','소와 말을 보면 크게 길하고, 소가 사람을 이끌면 구하는 일이 이뤄지며, 죽이면 집이 깨진다.','六畜禽獸章','소는 집안의 바탕으로 적혔습니다.'],
+  m:['飛走部 六畜','','','소는 재산이자 일의 바탕으로, 끌림은 이끌림, 죽임은 상실로 읽습니다.'],
+  o:{bi:5},t:1},
+ {i:'pig',n:'돼지',e:'🐖',c:'ani',a:'돼지,돼지새끼,멧돼지',
+  z:['夢見豬者，憂見官府。','돼지를 보면 관가 걱정이 있다.','六畜禽獸章','돼지는 관가 걱정으로 적혔습니다.'],
+  m:['飛走部 六畜','豬圈，凶。','돼지우리 꿈은 흉하다.','먹고 쌓는 쪽에 치우치면 무거워지는 자리로 봅니다.'],
+  o:{sin:4,bi:1},t:-1},
+ {i:'chicken',n:'닭',e:'🐓',c:'ani',a:'닭,병아리,암탉,수탉,닭울음',
+  z:['夢見雞鵝者，主大慶。','닭과 거위를 보면 큰 경사가 있다.','六畜禽獸章','닭은 경사로 적혔습니다.'],
+  m:['飛走部 六畜','雞，貞吉。雌雞啼，貞吉。鬥雞，凶。','닭은 바르게 길하고, 암탉이 울어도 길하며, 닭싸움은 흉하다.','울음은 길하고 싸움은 흉하게 갈립니다.'],
+  o:{pye:3,bi:2},t:1},
+ {i:'bird',n:'새',e:'🐦',c:'ani',a:'새,참새,까마귀,새가날음,조류',
+  z:['夢見飛鳥入屋，凶死。夢見雜死鳥，遠信至。','새가 집에 들어오면 흉한 죽음, 죽은 새를 보면 먼 소식이 온다.','龍蛇章','새는 방향에 따라 갈립니다.'],
+  m:['飛走部 羽族','','','날아오르는 새는 기운이 위로 뜬 자리, 방에 갇힌 새는 방향이 막힌 자리로 봅니다.'],
+  o:{pye:5},t:0},
+ {i:'lion',n:'사자',e:'🦁',c:'ani',a:'사자,맹수,사자가나타남',
+  z:['夢見獅子者，主大貴。','사자를 보면 크게 귀해진다.','六畜禽獸章','사자는 귀함으로 적혔습니다.'],
+  m:['飛走部 百獸','騎獅而行，吉。','사자를 타고 가면 길하다.','힘을 빌리는 쪽으로 읽습니다.'],
+  o:{pye:3,sim:2},t:2},
+ {i:'sheep',n:'양',e:'🐑',c:'ani',a:'양,염소,산양,양떼',
+  z:['夢見羊者，主得好妻。','양을 보면 좋은 배필을 얻는다.','六畜禽獸章','양은 배필로 적혔습니다.'],
+  m:['飛走部 六畜','','','羊은 六畜의 하나로, 「夢林玄解」는 六畜을 집안 살림의 자리로 묶어 읽습니다. 온순한 짐승이 마당에 드는 것은 사람이 드는 쪽으로 봅니다.'],
+  o:{bi:3,sin:2},t:1},
+ {i:'turtle',n:'거북',e:'🐢',c:'ani',a:'거북,거북이,자라,남생이,바다거북,육지거북,등껍질,귀갑',link:'거북은 四靈 가운데 오래된 것의 자리이고, 물은 신(腎)의 자리로 묶여 「淫邪發夢」의 涉大水와 나란히 놓입니다.',
+  z:['夢見龜者，口舌。夢見鱉者，主百吉。','거북을 보면 말다툼, 자라를 보면 두루 길하다.','龍蛇章','「周公解夢」은 같은 章에서 거북은 口舌, 자라(鱉)는 主百吉으로 갈랐습니다. 거북으로 적었는지 자라·남생이로 적었는지에 따라 무게가 달라집니다.'],
+  m:['飛走部 四靈','黃龜，吉。主生子之兆。','누런 거북은 길하고 아이를 얻는 조짐이다.','「夢林玄解」 飛走部 四靈은 龜를 龍·鳳·麟과 함께 四靈으로 묶었습니다. 오래된 것이 새로 이어지는 쪽으로 봅니다.'],
+  o:{sin:4,sim:1},t:1},
+ {i:'fish',n:'물고기',e:'🐟',c:'ani',a:'물고기,붕어,잉어,물고기가뛰어오름',
+  z:['夢見魚者，盡不詳。','물고기를 보면 좋지 않다.','龍蛇章','물고기는 좋지 않은 쪽으로 적혔습니다.'],
+  m:['飛走部 水族','','','물고기는 물의 기운을 타고, 크게 뛰어오르면 드문 일이 생기는 쪽으로 봅니다.'],
+  o:{sin:4},t:-1},
+ {i:'spider',n:'거미',e:'🕷️',c:'ani',a:'거미,거미줄,거미가벌레를잡음',
+  z:['夢見蜘蛛達蟲子，口舌。','거미가 벌레를 잡으면 말다툼이 있다.','龍蛇章','거미는 말다툼으로 적혔습니다.'],
+  m:['飛走部 昆蟲','蟢蛛','(거미)','거미줄은 얽힘, 거미가 잡는 장면은 걸리는 일로 읽습니다.'],
+  o:{gan:3,sin:2},t:-1},
+
+ /* ---------- 신체 ---------- */
+ {i:'toothfall',n:'이빨 빠짐',e:'🦷',c:'body',a:'이빨,치아,이가빠짐,이빨부러짐',link:'치아는 뼈의 나머지라 신(腎)과 이어진다고 봤습니다.',
+  z:['夢見牙齒落者，大衰。','이가 빠지면 크게 쇠한다.','人身梳鏡章','이는 쇠함으로 적혔습니다.'],
+  m:['形貌部 口齒','齒落更生，大吉。牙落無血，…擊落齒牙血出，凶。','이가 빠졌다 다시 나면 크게 길하고, 피가 나면 흉하다.','빠진 뒤 다시 나는지, 피가 났는지로 갈립니다.'],
+  o:{sin:5},t:-1},
+ {i:'toothnew',n:'이빨 새로 남',e:'😬',c:'body',a:'이가남,새이,이갈이,이빨이나옴',link:'치아는 뼈의 나머지라 신(腎)과 이어진다고 봤습니다.',
+  z:['夢見牙齒生者，大凶。','이가 새로 나면 크게 흉하다.','人身梳鏡章','새 이는 흉으로 적혔습니다.'],
+  m:['形貌部 口齒','齒長，大吉。換齒，貞吉。','이가 길면 크게 길하고, 이를 갈면 바르게 길하다.','자라는 쪽은 길하고, 흉한 조항과 정면으로 갈리는 대목입니다.'],
+  o:{sin:4,gan:1},t:0},
+ {i:'hairfall',n:'머리카락 빠짐',e:'🪮',c:'body',a:'머리카락,탈모,머리가빠짐,대머리',link:'머리카락은 피의 나머지라 간(肝)과 이어진다고 봤습니다.',
+  z:['夢見髮落，憂愁。','머리카락이 빠지면 근심이 있다.','人身梳鏡章','머리카락 빠짐은 근심으로 적혔습니다.'],
+  m:['形貌部 髮','','','머리카락은 피의 남은 기운으로 보고, 빠짐은 기운이 새는 쪽으로 읽습니다.'],
+  o:{gan:4,sin:1},t:-1},
+ {i:'hairlong',n:'머리카락 길어짐',e:'💇',c:'body',a:'긴머리,머리카락자람,새치,흰머리',link:'머리카락은 피의 나머지라 간(肝)과 이어진다고 봤습니다.',
+  z:['夢見頭髮長，長命。夢見發白者，主長命。','머리카락이 길면 장수하고, 희면 장수한다.','人身梳鏡章','길고 흰 머리는 장수로 적혔습니다.'],
+  m:['形貌部 髮','','','오래 쌓인 기운으로, 시간이 붙는 쪽으로 읽습니다.'],
+  o:{sin:3,gan:2},t:1},
+ {i:'mirror',n:'거울',e:'🪞',c:'body',a:'거울,거울이깨짐,거울을봄,비침',
+  z:['夢見鏡明者，吉；暗，兇。夢見鏡破者，主分散。','거울이 밝으면 길하고 어두우면 흉하며, 깨지면 흩어진다.','人身梳鏡章','거울은 밝음과 깨짐으로 갈립니다.'],
+  m:['什物部·甘德圖 鏡','','','거울은 나를 비추는 자리, 깨짐은 관계가 흩어지는 쪽으로 봅니다.'],
+  o:{sim:4,pye:1},t:0},
+ {i:'bugs',n:'몸에서 벌레',e:'🐛',c:'body',a:'벌레,몸에벌레,벌레가나옴,기생충',
+  z:['夢見身上蟲出，大吉。','몸에서 벌레가 나오면 크게 길하다.','人身梳鏡章','벌레가 나오는 것은 길함으로 적혔습니다.'],
+  m:['飛走部 昆蟲','','','몸에서 빠져나가는 벌레는 쌓인 것이 빠져나가는 쪽으로 읽습니다.'],
+  o:{bi:3,gan:2},t:2},
+ {i:'sick',n:'병든 몸',e:'🤒',c:'body',a:'아픔,병,몸살,앓음,열',
+  z:['夢見身病者，憂事。夢見病人者，吉利。','내가 앓으면 근심, 남이 앓는 것을 보면 길하다.','人身梳鏡章','내 병은 근심, 남의 병은 길함으로 갈립니다.'],
+  m:['政事部 疾疫','','','병은 몸이 보내는 신호로, 남의 병을 보는 꿈은 반대로 읽혔습니다.'],
+  o:{sim:3,bi:2},t:-1},
+
+ /* ---------- 인물·조상 ---------- */
+ {i:'deadfamily',n:'돌아가신 가족',e:'🕯️',c:'per',a:'죽은가족,돌아가신분,고인,죽은사람',
+  z:['夢見死人卻活，主貴。夢見與死人同食，吉。','죽은 이가 살아나면 귀해지고, 죽은 이와 함께 먹으면 길하다.','生死疾病章','고인은 길함으로 적혔습니다.'],
+  m:['人物部 神鬼·彝倫','夢原 反極：夢死者反生','죽은 이를 보는 꿈은 뒤집혀 읽힌다.','그리움이 남긴 자리로 봅니다.'],
+  o:{sim:3,sin:2},t:1},
+ {i:'ancestor',n:'조상·제사',e:'🪦',c:'per',a:'조상,제사,신당,사당,차례',
+  z:['夢見神廟者，先人求食。','신당을 보면 조상이 제사를 바란다.','佛道音樂章','신당은 조상의 청으로 적혔습니다.'],
+  m:['人物部 神鬼·棟宇部 神宇','城隍廟，貞吉。','성황당 꿈은 바르게 길하다.','집안의 뿌리와 예를 다시 보는 자리로 읽습니다.'],
+  o:{sim:3,bi:2},t:0},
+ {i:'family',n:'부모·형제',e:'👪',c:'per',a:'부모님,형제,가족,아버지,어머니',
+  z:['夢見父子相見，大吉。夢見兄弟分散，口舌。夢見兄弟相打，和合。','부자 상봉은 크게 길하고, 형제가 흩어지면 말다툼, 싸우면 도리어 화합한다.','官祿兄弟章','가족은 만남과 흩어짐으로 갈립니다.'],
+  m:['人物部 彝倫','','','가까운 관계의 온도로 읽습니다.'],
+  o:{sim:3,gan:2},t:1},
+ {i:'monk',n:'스님·절',e:'🛕',c:'per',a:'절,스님,사찰,불상,예불,법당',
+  z:['夢見禮佛，得貴人力。夢見入寺行，主喜事。夢見僧侶，百事不和。','예불하면 귀인의 힘을 얻고, 절에 들어가면 경사, 승려를 보면 두루 어긋난다.','佛道音樂章','절은 도움과 어긋남으로 갈립니다.'],
+  m:['棟宇部 神宇·釋家','觀音堂，貞吉。關帝廟，大吉。','관음당은 바르게, 관제묘는 크게 길하다.','절에 드는 것은 마음을 낮추는 쪽으로 읽습니다.'],
+  o:{sim:4,pye:1},t:1},
+ {i:'noble',n:'귀인·윗사람',e:'🤝',c:'per',a:'귀인,윗사람,어른,높은사람,선배',
+  z:['夢見與貴人交往，吉。夢見拜尊長者，大吉。','귀인과 사귀면 길하고, 어른께 절하면 크게 길하다.','官祿兄弟章','귀인은 길함으로 적혔습니다.'],
+  m:['人物部 帝王·聖賢·將相','','','윗사람은 도움의 자리로, 만남은 힘을 얻는 쪽으로 봅니다.'],
+  o:{sim:4,bi:1},t:2},
+ {i:'baby',n:'아이·아기',e:'👶',c:'per',a:'아기,아이,애기,신생아,자식',
+  z:['夢見雜果者，有孕。','여러 과일을 보면 잉태가 있다.','山林草木章','과일은 잉태로 적혔습니다.'],
+  m:['政事部 姤孕','月入懷，大吉。','달이 품에 들면 크게 길하다.','새로 드는 것은 자리 하나가 늘어나는 쪽으로 읽습니다.'],
+  o:{sin:5},t:2},
+ {i:'pregnant',n:'임신',e:'🤰',c:'per',a:'임신,잉태,아이를가짐,태몽',
+  z:['夢見雜果者，有孕。夢見食馬肉，妻有娠。','과일을 보면 잉태, 말고기를 먹으면 아내가 잉태한다.','山林草木章·飲食章','잉태는 음식과 과일로 적혔습니다.'],
+  m:['政事部 姤孕','黃龜，吉。主生子之兆。','누런 거북은 아이를 얻는 조짐이다.','기다리던 것이 자리를 잡는 쪽으로 봅니다.'],
+  o:{sin:5,bi:1},t:2},
+ {i:'marriage',n:'결혼·혼례',e:'💍',c:'per',a:'결혼,혼례,장가,시집,신부,신랑',
+  z:['夢見娶妻，主改動。夢見夫妻執手，大吉。','장가들면 바뀌는 일이 있고, 부부가 손을 잡으면 크게 길하다.','夫妻花粉章','혼사는 바뀜과 길함으로 갈립니다.'],
+  m:['政事部 嘉禮','群鵲聚成橋，大吉。','까치가 모여 다리를 놓으면 크게 길하다(혼사).','맺어 주는 자리로 읽습니다.'],
+  o:{sim:3,sin:2},t:1},
+
+ /* ---------- 재물·집 ---------- */
+ {i:'money',n:'돈·동전',e:'🪙',c:'home',a:'돈,동전,현금,지폐,돈을줌,돈을꿈',
+  z:['夢見金銀者，有論訟。夢見穿錢者，主口舌。夢見將錢與人者，大吉。','금은을 보면 송사, 돈을 꿰면 말다툼, 남에게 주면 크게 길하다.','樓閣家具錢帛章','돈은 주는 쪽이 길하게 적혔습니다.'],
+  m:['珍玩部 金銀·錢鐵','','','돈은 오가는 자리로, 주는 쪽이 길하고 다투는 쪽이 흉합니다.'],
+  o:{gan:3,pye:2},t:0},
+ {i:'gold',n:'금·보석',e:'💎',c:'home',a:'금,보석,다이아,귀금속,보물',
+  z:['夢見拾得財物，失財。','재물을 주우면 도리어 잃는다.','樓閣家具錢帛章','주운 재물은 도리어 잃는 것으로 적혔습니다.'],
+  m:['珍玩部 珠玉·珍寶','','','귀한 것을 줍는 꿈은 반대로 읽혀, 얻은 듯 잃는 자리로 봅니다.'],
+  o:{pye:3,sim:2},t:-1},
+ {i:'newhouse',n:'새 집',e:'🏡',c:'home',a:'집,이사,새집,집을지음,건물',
+  z:['夢見新起屋宇，大富。夢見屋倒者，主疾病。','새 집을 지으면 큰 부, 집이 무너지면 병이 든다.','莊園田宅章','집은 부와 병으로 갈립니다.'],
+  m:['棟宇部 第宅','起建大廈，大吉。屋壞，凶。','큰 집을 지으면 크게 길하고, 집이 무너지면 흉하다.','세우는 쪽은 길하고 무너지는 쪽은 흉합니다.'],
+  o:{bi:5},t:2},
+ {i:'housefall',n:'집이 무너짐',e:'🏚️',c:'home',a:'집이무너짐,건물붕괴,집이부서짐,기둥',
+  z:['夢見屋舍破者，大凶。夢見屋柱折者，家破。','집이 허물어지면 크게 흉하고, 기둥이 부러지면 집이 깨진다.','莊園田宅章','무너지는 집은 집안이 깨지는 것으로 적혔습니다.'],
+  m:['棟宇部 第宅','堂傾陷，大凶。','당이 기울어 무너지면 크게 흉하다.','버티던 것이 빠지는 자리로, 몸의 기력과도 겹쳐 읽습니다.'],
+  o:{bi:4,sin:1},t:-2},
+ {i:'stairs',n:'높은 집·층계',e:'🪜',c:'home',a:'계단,층계,높은집,누각,올라감',
+  z:['夢見上屋高者，大貴。夢見上樓閣者，得官。','높은 집에 오르면 크게 귀하고, 누각에 오르면 벼슬을 얻는다.','莊園田宅章·樓閣家具錢帛章','오르는 일은 귀함으로 적혔습니다.'],
+  m:['棟宇部 殿宮·台閣','登台遠眺，大吉。登階陛，吉。','높은 대에 올라 멀리 보면 크게 길하고, 계단을 오르면 길하다.','올라가서 멀리 보는 쪽이 가장 길합니다.'],
+  o:{pye:4},t:2},
+ {i:'door',n:'문',e:'🚪',c:'home',a:'문,대문,문을두드림,방문,열림',
+  z:['夢見打人門者，大吉。夢見人入門者，官事。','남의 문을 두드리면 크게 길하고, 남이 문에 들어오면 관가 일이 있다.','莊園田宅章','문은 두드림과 들어옴으로 갈립니다.'],
+  m:['棟宇部 門窗','','','문은 드나드는 자리로, 여는 쪽과 닫히는 쪽을 나눠 읽습니다.'],
+  o:{pye:3,bi:2},t:1},
+ {i:'bridge',n:'다리',e:'🌉',c:'home',a:'다리,교량,다리를건넘,징검다리',
+  z:['夢見上橋者，主長命。夢見橋樑折者，大凶。','다리에 오르면 장수, 다리가 끊어지면 크게 흉하다.','舟車橋市章','다리는 장수와 끊김으로 갈립니다.'],
+  m:['地理部 橋路','橋跨大河，大吉。橋斷忽接，…衰而再興。','큰 강에 걸친 다리는 크게 길하고, 끊어진 다리가 이어지면 다시 일어난다.','건너는 자리는 길하고, 끊긴 뒤 이어지면 회복으로 봅니다.'],
+  o:{sin:4,bi:1},t:1},
+ {i:'boat',n:'배',e:'⛵',c:'home',a:'배,선박,항해,배를탐,돛단배',
+  z:['夢見落舡中者，大吉。夢見舡滿者，大疾病。','배에 오르면 크게 길하고, 배가 가득 차면 큰 병이 든다.','舟車橋市章','배는 오름과 가득 참으로 갈립니다.'],
+  m:['地理部 湖海·什物部 舟楫','泛海張帆，大吉。','돛을 펴고 바다를 건너면 크게 길하다.','멀리 가는 일, 옮겨 가는 일에 붙여 읽습니다.'],
+  o:{sin:5},t:1},
+ {i:'cart',n:'수레',e:'🛒',c:'home',a:'수레,차,바퀴,짐수레,카트',
+  z:['夢見棄車行，主得官。夢見車無輪，福敗。','수레를 버리고 걸으면 벼슬을 얻고, 바퀴 없는 수레는 복이 꺾인다.','舟車橋市章','수레는 버림과 멈춤으로 갈립니다.'],
+  m:['什物部 車輔','','','수레는 실어 나르는 자리, 바퀴가 빠지면 일이 굴러가지 않는 쪽으로 봅니다.'],
+  o:{bi:3,sin:2},t:0},
+ {i:'market',n:'시장·저자',e:'🏮',c:'home',a:'시장,저자,가게,장사,번화가',
+  z:['夢見市中行者，大吉。','저자거리를 걸으면 크게 길하다.','舟車橋市章','저자는 크게 길하게 적혔습니다.'],
+  m:['地理部 城市','入市交易，大吉。行鬧市中，吉。','저자에서 사고팔면 크게 길하고, 번화한 거리를 걸으면 길하다.','사람과 물건이 오가는 자리로 읽습니다.'],
+  o:{sim:3,pye:2},t:2},
+ {i:'grain',n:'곡식·쌀',e:'🌾',c:'home',a:'쌀,곡식,쌀밥,창고,먹을것',
+  z:['夢見粟穀者，主長命。夢見米麵，憂身病。','조와 곡식을 보면 장수, 쌀과 밀가루는 몸의 병을 걱정한다.','舟車橋市章','곡식은 장수와 걱정으로 갈립니다.'],
+  m:['飲食部 五榖','','','곡식은 저장과 먹임의 자리로, 곳간에 들어가는 쪽이 길합니다.'],
+  o:{bi:5},t:1},
+ {i:'book',n:'책·글씨',e:'📖',c:'home',a:'책,글씨,서재,공부,붓,종이',
+  z:['夢見大書者，有喜慶。夢見紙筆者，訴訟。','큰 글씨를 보면 경사, 종이와 붓을 보면 송사가 있다.','樓閣家具錢帛章','글은 경사와 송사로 갈립니다.'],
+  m:['文翰部 書籍·字畫','','','글은 기록과 이름의 자리로, 크게 쓰인 글은 드러남으로 읽습니다.'],
+  o:{sim:4,gan:1},t:1},
+
+ /* ---------- 행동·감정 ---------- */
+ {i:'ascend',n:'하늘로 오름',e:'🕊️',c:'act',a:'날아오름,승천,높이오름,붕붕,하늘로오름',
+  z:['夢見上天者，生貴子。','하늘에 오르면 귀한 자식을 얻는다.','天文章','하늘에 오르는 것은 귀한 일로 적혔습니다.'],
+  m:['天象部 天類','天開，大吉。抱子升天，吉。','하늘이 열리면 크게 길하다.','막힌 것이 뚫리는 쪽으로 읽습니다.'],
+  o:{pye:4,sim:1},t:2},
+ {i:'fall',n:'높은 데서 떨어짐',e:'🪂',c:'act',a:'떨어짐,추락,높은곳,곤두박질,내려앉음',
+  z:['夢見從高墮地，大凶。','높은 데서 땅으로 떨어지면 크게 흉하다.','舟車橋市章','떨어지는 꿈은 흉하게 적혔습니다.'],
+  m:['夢原 體滯','首墮枕則夢躋高而墜。','머리가 베개를 벗어나면 높이 올랐다 떨어지는 꿈을 꾼다.','몸이 굳어 생긴 꿈의 대표로 적혀 있습니다.'],
+  o:{sin:4,pye:1},t:-1},
+ {i:'chased',n:'쫓기는 꿈',e:'🏃',c:'act',a:'쫓김,도망,쫓겨남,달아남,위협',
+  z:['夢見彼打趁者，大凶。夢見惡人牽，主疾病。','쫓기면 크게 흉하고, 나쁜 이에게 끌리면 병이 든다.','水火盜賊章','쫓기는 꿈은 병으로 적혔습니다.'],
+  m:['夢原 情溢','過恐則夢匿。','지나친 두려움은 숨는 꿈이 된다.','낮의 두려움이 밤에 숨는 모양으로 남은 것입니다.'],
+  o:{sin:4,gan:1},t:-2},
+ {i:'thief',n:'도둑',e:'🦹',c:'act',a:'도둑,절도,도둑맞음,강도,빼앗김',
+  z:['夢見狂賊入宅，主家破。','미친 도둑이 집에 들면 집이 깨진다.','水火盜賊章','도둑은 집이 깨지는 것으로 적혔습니다.'],
+  m:['政事部 盜','','','도둑은 새어 나가는 자리로, 문단속과 지출을 함께 봅니다.'],
+  o:{sin:3,sim:2},t:-2},
+ {i:'fight',n:'싸움·다툼',e:'⚔️',c:'act',a:'싸움,다툼,말다툼,충돌,언쟁',
+  z:['夢見兄弟相打，和合。夢見龍鬥者，主口舌。','형제가 싸우면 도리어 화합하고, 용이 싸우면 말다툼이 있다.','官祿兄弟章·龍蛇章','싸움은 뒤집혀 화합으로 적히기도 합니다.'],
+  m:['夢原 反極','有親姻燕會則夢哭泣，有哭泣爭訟則夢歌舞。','잔치 자리에서는 우는 꿈, 다툼 뒤에는 노래하는 꿈을 꾼다.','뒤집히는 자리임을 먼저 알아 두면 좋습니다.'],
+  o:{gan:5},t:0},
+ {i:'cry',n:'울음',e:'😢',c:'act',a:'울음,눈물,엉엉,흐느낌,통곡',
+  z:['夢見哭泣，大吉利。','우는 꿈은 도리어 크게 길하다.','生死疾病章','울음은 도리어 길하게 적혔습니다.'],
+  m:['夢原 反極','有哭泣爭訟，則夢歌舞。','다툼과 울음 뒤에는 노래와 춤의 꿈을 꾼다.','울수록 뒤에 풀리는 쪽으로 읽었습니다.'],
+  o:{pye:4,sim:1},t:2},
+ {i:'music',n:'노래·음악',e:'🎵',c:'act',a:'노래,음악,풍악,악기,거문고,피리',
+  z:['夢見奏樂者，哭泣。夢見琴瑟者，主大喜。','풍악을 울리면 울 일이 있고, 거문고를 보면 큰 기쁨이 있다.','佛道音樂章','풍악은 울 일, 거문고는 기쁨으로 갈립니다.'],
+  m:['什物部 樂器','','','소리는 기쁨과 슬픔이 뒤집히는 자리로 적혔습니다.'],
+  o:{bi:4,sim:1},t:0},
+ {i:'dance',n:'춤',e:'💃',c:'act',a:'춤,춤춤,흔들림,노래방',
+  z:['夢見作舞者，主驚恐。','춤추는 꿈은 놀랄 일이 있다.','佛道音樂章','춤은 놀랄 일로 적혔습니다.'],
+  m:['夢原 反極','夢歌舞者哭。','노래하고 춤추는 꿈은 도리어 운다.','기쁨의 겉모양과 속이 반대인 자리입니다.'],
+  o:{bi:3,sim:2},t:-1},
+ {i:'bath',n:'목욕·씻기',e:'🛁',c:'act',a:'목욕,씻기,샤워,물에들어감,정화',
+  z:['夢見沐浴者，百事吉。','목욕하는 꿈은 모든 일이 길하다.','人身梳鏡章','목욕은 모든 일이 길하게 적혔습니다.'],
+  m:['地理部 山水','浴水中，大吉。僧浴水中，吉。','물에 몸을 씻으면 크게 길하다.','씻는 일은 묵은 것이 빠지는 쪽으로 봅니다.'],
+  o:{pye:3,sin:2},t:2},
+ {i:'comb',n:'빗질',e:'🪮',c:'act',a:'빗,머리빗기,빗질,단장',
+  z:['夢見梳頭者，百事散。夢見盤頭者，百事吉。','머리를 빗으면 일이 흩어지고, 머리를 묶으면 모든 일이 길하다.','人身梳鏡章','빗질은 흩어짐, 묶음은 길함으로 갈립니다.'],
+  m:['什物部 梳籹','','','얽힌 것을 푸는 자리로, 흩어짐과 정돈을 함께 봅니다.'],
+  o:{gan:3,sim:2},t:1},
+ {i:'road',n:'길을 물음',e:'🧭',c:'act',a:'길,길을물음,지도,방향,갈림길',
+  z:['夢見求路者，百事吉。夢見從險道行者，吉。','길을 물으면 모든 일이 길하고, 험한 길을 가도 길하다.','人身梳鏡章·舟車橋市章','길을 묻는 것은 길하게 적혔습니다.'],
+  m:['地理部 橋路','道路平闊，吉。路絕得通，大吉。岐路難進。','길이 넓으면 길하고, 끊긴 길이 통하면 크게 길하며, 갈림길은 나아가기 어렵다.','묻는 쪽은 길하고, 갈림길에서 멈추는 쪽은 어렵습니다.'],
+  o:{bi:3,gan:2},t:1},
+ {i:'journey',n:'먼 길 떠남',e:'🎒',c:'act',a:'여행,먼길,출장,떠남,이민',
+  z:['夢見舡中行者，大利。','배 안에서 가면 크게 이롭다.','舟車橋市章','배로 가는 길은 이로운 것으로 적혔습니다.'],
+  m:['地理部 橋路','行路漸高亮，大吉。','가는 길이 점점 높고 밝으면 크게 길하다.','가는 방향이 밝아지면 길, 어두워지면 무게가 달라집니다.'],
+  o:{bi:3,sin:2},t:1},
+ {i:'knife',n:'칼',e:'🔪',c:'act',a:'칼,칼날,베임,찔림,무기',
+  z:['夢見磨刀者，有大利。夢見刀自刺，得財。夢見被刀傷者，失財。','칼을 갈면 큰 이익, 칼에 찔리면 재물, 칼에 다치면 재물을 잃는다.','刀劍弓弩章','칼은 이익과 손실로 갈립니다.'],
+  m:['什物部 武械','','','칼은 끊는 자리로, 가는 쪽은 준비, 다치는 쪽은 손실로 봅니다.'],
+  o:{pye:4,gan:1},t:0},
+ {i:'bow',n:'활·화살',e:'🏹',c:'act',a:'활,화살,쏘기,궁수,과녁',
+  z:['夢見被射，得人力。夢見弓弦斷，事不能。','화살을 맞으면 남의 힘을 얻고, 활시위가 끊어지면 일이 안 된다.','刀劍弓弩章','활은 힘과 끊김으로 갈립니다.'],
+  m:['什物部 武械·甘德圖 弓矢','','','쏘는 자리는 겨냥, 시위가 끊기면 겨냥이 풀린 자리로 봅니다.'],
+  o:{pye:4},t:0},
+ {i:'prison',n:'감옥',e:'⛓️',c:'act',a:'감옥,유치장,갇힘,수갑,재판',
+  z:['夢見入獄契仗，並吉。夢見枷巢者，主得官。','옥에 들어가고 매를 맞는 꿈은 도리어 길하고, 칼을 차면 벼슬을 얻는다.','人身梳鏡章','갇힘은 도리어 길하게 적혔습니다.'],
+  m:['棟宇部 囹圄','坐牢獄，吉。','옥에 앉아 있는 꿈은 길하다.','갇히는 꿈은 뒤집혀 풀림으로 읽었습니다.'],
+  o:{gan:3,sim:2},t:1},
+ {i:'coffin',n:'관·장례',e:'⚰️',c:'act',a:'관,장례,상여,초상,장사',
+  z:['夢見棺入宅，財來。夢見棺出宅，失財。','관이 집에 들어오면 재물이 오고, 나가면 재물을 잃는다.','塚墓棺財章','관은 들어옴과 나감으로 갈립니다.'],
+  m:['政事部 喪葬','夢原 比象：將莅官則夢棺。','벼슬에 나아가려 할 때 관의 꿈을 꾼다.','관은 끝이 아니라 자리가 바뀌는 표시로 읽혔습니다.'],
+  o:{sin:3,pye:2},t:1},
+ {i:'grave',n:'무덤',e:'🪦',c:'act',a:'무덤,묘,산소,묘지,봉분',
+  z:['夢見塚上生樹者，大吉。夢見墓林茂盛，家王。','무덤에 나무가 자라면 크게 길하고, 묘림이 무성하면 집안이 왕성하다.','塚墓棺財章','무덤은 집안의 왕성함으로 적혔습니다.'],
+  m:['地理部 墳墓','','','무덤은 뿌리의 자리로, 자라남은 집안이 이어지는 쪽으로 봅니다.'],
+  o:{bi:3,sin:2},t:1},
+
+ /* ---------- 보강 ---------- */
+ {i:'rain',n:'비',e:'🌧️',c:'nat',a:'비,비가내림,비가옴,장맛비,소나기,폭우,가랑비,이슬비',link:'비는 「夢林玄解」 天象部 雷雨에, 물은 「淫邪發夢」에서 신(腎)의 자리로 묶였습니다.',
+  z:null,
+  m:['天象部 二 · 雷雨','雨大如注，貞吉。','비가 쏟아지듯 내리면 바르게 길하다.','같은 部에 「大雨池水溢，大吉」도 있어, 물이 넘칠 만큼 내리면 도리어 크게 길하게 적었습니다. 비는 오는 만큼을 넘치지 않게 받는 쪽으로 봅니다.'],
+  o:{sin:3,pye:2},t:1},
+ {i:'wind',n:'바람',e:'🌬️',c:'nat',a:'바람,바람이붊,광풍,회오리,돌풍,산들바람',link:'바람은 天象部 風雲의 자리이고, 「夢原」은 바람을 情溢의 결로도 읽습니다.',
+  z:null,
+  m:['天象部 二 · 風雲','熱極凉風忽至。','더위가 극한데 서늘한 바람이 이르면 길하다.','같은 部의 「狂風吹折大樹，大凶」처럼 세기가 지나치면 흉으로 갈립니다. 바람은 방향과 세기로 읽습니다.'],
+  o:{gan:3,pye:2},t:0},
+ {i:'drown',n:'물에 빠짐·헤엄',e:'🏊',c:'act',a:'물에빠짐,물에빠져,익사,물에잠김,물속에서',link:'「淫邪發夢」은 腎氣虛에 「舟船溺人」 — 배와 물에 빠진 사람을 보는 꿈을 적었습니다. 물에 빠지는 꿈의 뿌리가 이 조항입니다.',
+  z:null,
+  m:['地理部 一 · 山水·河江','','','「夢林玄解」 地理部는 물을 山水·河江으로 나누어 담았습니다. 몸이 물에 든 장면은 물의 자리와 몸의 기운이 겹친 것으로 읽습니다.'],
+  o:{sin:4,sim:1},t:-1},
+ {i:'laugh',n:'웃음',e:'😄',c:'act',a:'웃음,웃었,웃고,미소,폭소,깔깔,큰소리로웃',link:'웃음은 「夢原」 反極의 대표 조항이라, 뒤집어 읽는 자리로 먼저 놓습니다.',
+  z:null,
+  m:['夢原 · 反極','有親姻燕會，則夢哭泣。','잔치 자리가 있으면 도리어 우는 꿈을 꾼다.','뒤집히는 자리라, 크게 웃는 꿈은 오히려 마음이 지쳐 있다는 쪽으로도 읽습니다.'],
+  o:{sim:4,bi:1},t:0},
+ {i:'butterfly',n:'나비',e:'🦋',c:'ani',a:'나비,나비가날음,나비떼,호랑나비,흰나비',link:'나비는 飛走部 昆蟲에, 몸이 나비가 되는 꿈은 「身化爲蝴蝶」로 적혀 있습니다.',
+  z:null,
+  m:['飛走部 二 · 昆蟲','蝴蝶飛來，撲殺之，吉。','나비가 날아와 손으로 쳐 잡으면 길하다.','같은 部에 「身化爲蝴蝶」가 있어, 몸이 나비가 되는 꿈은 모양이 바뀌는 자리로 읽습니다.'],
+  o:{gan:3,sim:2},t:1}
+];
+</script>
+<script>
+/* ==== APP ==== */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.prototype.slice.call(r.querySelectorAll(s));
+const CATN={nat:'자연',ani:'동물',body:'신체',per:'인물·조상',home:'재물·집',act:'행동·감정'};
+const state={mode:'text',text:'',sym:null,light:null,outcome:null,place:null,emotion:null,body:null,cat:'all',q:''};
+
+function h32(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function pick(arr,seed,salt){if(!arr||!arr.length)return '';return arr[h32(seed+'#'+salt)%arr.length];}
+
+/* ---------- 오장 ---------- */
+const ORG_ORDER=['gan','sim','bi','pye','sin'];
+const ORG={
+ gan:{n:'간',han:'肝',
+  plain:'간(<span class="han">肝</span>)은 「淫邪發夢」에 “화내는 꿈”으로 적힌 자리입니다. 낮에 참았던 서운함이나 조급함이 밤에 올라오면 이 결이 짙어집니다.',
+  qi:['肝氣盛則夢怒。','간의 기운이 성하면 화내는 꿈을 꾼다.'],
+  xu:['肝氣虛則夢見菌香生草，實則夢伏樹下不敢起。','간이 허하면 향기로운 풀과 버섯을, 실하면 나무 아래 엎드려 일어나지 못하는 꿈을 꾼다.'],
+  ke:['厥氣客於肝則夢山林樹木。','치우친 기운이 간에 머물면 산림과 나무를 본다.'],
+  emo:'기쁨보다는 참아 둔 서운함이 올라온 자리입니다.',
+  tips:['잠들기 전 10분, 오늘 화가 났던 일을 한 줄로 적어 내려놓기','눈을 자주 감고 먼 곳을 보기 — 간은 눈과 이어진다고 봤습니다','늦은 술과 야식은 오늘만 건너뛰기']},
+ sim:{n:'심',han:'心',
+  plain:'심(<span class="han">心</span>)은 “웃거나 두려운 꿈”으로 적힌 자리입니다. 마음이 실하면 근심·놀람이, 허하면 꿈이 많아지는 쪽으로 갈립니다.',
+  qi:['心氣盛則夢善笑恐畏。','심의 기운이 성하면 잘 웃거나 두려워하는 꿈을 꾼다.'],
+  xu:['心氣虛則夢救火陽物，實則夢燔灼。','심이 허하면 불을 끄는 꿈을, 실하면 불타오르는 꿈을 꾼다.'],
+  ke:['厥氣客於心則夢見丘山煙火。','치우친 기운이 심에 머물면 산과 연기를 본다.'],
+  bogam:'心實則夢可憂可驚可怪之事，虛則魂魄飛揚紛紜多夢。',
+  bogamKo:'심이 실하면 근심스럽고 놀랍고 괴이한 꿈을, 허하면 혼백이 날아올라 어지럽게 꿈이 많아진다.',
+  emo:'기쁨과 두려움이 함께 붙는 자리입니다.',
+  tips:['카페인은 오후 두 시 전에 끊어 보기','잠들기 30분 전부터 화면을 멀리하고 방을 어둡게','4초 들이쉬고 6초 내쉬기를 열 번']},
+ bi:{n:'비',han:'脾',
+  plain:'비(<span class="han">脾</span>)는 “노래하고 몸이 무거운 꿈”으로 적힌 자리입니다. 먹고 자는 리듬이 흐트러지면 이 결이 짙어집니다.',
+  qi:['脾氣盛則夢歌樂，身體重不舉。','비의 기운이 성하면 노래하고 몸이 무거워 들리지 않는 꿈을 꾼다.'],
+  xu:['脾氣虛則夢飲食不足，實則夢築垣蓋屋。','비가 허하면 먹을 것이 모자란 꿈을, 실하면 담을 쌓고 지붕을 이는 꿈을 꾼다.'],
+  ke:['厥氣客於脾則夢見丘陵大澤、壞屋風雨。','치우친 기운이 비에 머물면 언덕과 큰 못, 무너진 집과 비바람을 본다.'],
+  emo:'먹고 자는 리듬과 몸의 무게가 붙는 자리입니다.',
+  tips:['저녁은 가볍게, 자기 세 시간 전에는 식사 마치기','몸이 무거우면 10분만 걸어 보기','아침을 거르지 않기']},
+ pye:{n:'폐',han:'肺',
+  plain:'폐(<span class="han">肺</span>)는 “두렵고 우는 꿈, 나는 꿈”으로 적힌 자리입니다. 숨이 얕고 공기가 답답할 때 이 결이 짙어집니다.',
+  qi:['肺氣盛則夢恐懼哭泣飛揚。','폐의 기운이 성하면 두렵고 울고 날아오르는 꿈을 꾼다.'],
+  xu:['肺氣虛則夢見白物，見人斬血藉藉，實則夢見兵戰。','폐가 허하면 흰 물건과 피 흘리는 것을, 실하면 군사들이 싸우는 꿈을 꾼다.'],
+  ke:['厥氣客於肺則夢飛揚，見金鐵之奇物。','치우친 기운이 폐에 머물면 날아오르고 쇠붙이를 본다.'],
+  emo:'슬픔과 결말의 무게가 붙는 자리입니다.',
+  tips:['창문을 5분 열어 환기하기','물을 한 잔씩 자주 마시기','어깨를 펴고 깊게 숨 쉬는 3분']},
+ sin:{n:'신',han:'腎',
+  plain:'신(<span class="han">腎</span>)은 “물에 빠지고 허리가 아픈 꿈”으로 적힌 자리입니다. 잠이 얕고 몸이 차게 굳을 때 이 결이 짙어집니다.',
+  qi:['腎氣盛則夢腰脊兩解不屬。','신의 기운이 성하면 허리와 등이 끊어진 듯한 꿈을 꾼다.'],
+  xu:['腎氣虛則夢見舟船溺人，實則夢伏水中若有畏恐。','신이 허하면 배와 물에 빠진 사람을, 실하면 물속에 엎드려 두려운 꿈을 꾼다.'],
+  ke:['厥氣客於腎則夢臨淵沒居水中。','치우친 기운이 신에 머물면 못에 이르러 물에 잠긴다.'],
+  emo:'두려움과 차가움이 붙는 자리입니다.',
+  tips:['허리와 발을 따뜻하게 덮고 자기','자기 전 화장실 먼저 다녀오기','늦은 밤 물은 한 모금만']}
+};
+const EMO_W={joy:{sim:2,bi:1},fear:{sin:3,pye:1},heavy:{bi:2,gan:2},sad:{pye:3,sim:1},calm:{bi:1,sim:1}};
+const BODY_W={rested:{sim:1},tired:{sin:1,bi:1},full:{bi:2},hungry:{bi:1,sin:1},booze:{gan:2,sim:1}};
+const CTX_W={clear:{pye:1,sim:1},hazy:{sin:1,gan:1},dark:{sin:2},got:{sim:1},lost:{sin:1,pye:1},pass:{bi:1},home:{bi:1},strange:{sin:1},water:{sin:1}};
+const OUT_T={got:1,lost:-1.5,pass:0};
+const LIGHT_T={clear:.5,hazy:-.5,dark:-1};
+const EMO_T={joy:1,calm:.5,fear:-1.5,heavy:-1,sad:-1};
+const BODY_T={rested:.5,tired:-.5,full:0,hungry:0,booze:-1};
+
+const PHR={
+ light:{clear:['장면이 밝고 맑았으니 조항의 길한 뜻을 그대로 받습니다.','꿈속이 환했다면 일이 드러나는 쪽으로 기울어 있습니다.'],
+   hazy:['안개처럼 흐렸다면 뜻이 반쯤 가려진 자리입니다.','흐릿한 장면은 아직 결론이 나지 않은 일을 닮았습니다.'],
+   dark:['어두웠다면 같은 상징도 무게가 달라집니다.','깜깜했다면 조항의 길함을 그대로 믿기는 어렵습니다.']},
+ outcome:{got:['잡거나 이룬 결말이 붙어 조항의 뜻을 받쳐 줍니다.','끝에 얻은 것이 있어 길한 쪽이 힘을 얻습니다.'],
+   lost:['다만 놓치거나 도망친 결말이라, 길한 조항도 미루어 읽습니다.','손에서 빠져나간 결말은 조항의 뜻을 조금 깎습니다.'],
+   pass:['그저 지나간 결말이라 상징 하나로 단정하지 않습니다.','결말이 흐릿해 조항의 뜻을 반만 받습니다.']},
+ place:{home:['집이나 아는 자리였다면 내 몫의 일로 옮겨 읽습니다.','익숙한 자리에서 벌어졌다면 가까운 사람과의 일로 봅니다.'],
+   strange:['낯선 자리였다면 아직 모르는 쪽에서 오는 일로 봅니다.','모르는 곳이었다면 아직 자리가 정해지지 않은 일입니다.'],
+   water:['물가나 길이었다면 오가는 중의 일로 읽습니다.','길 위였다면 아직 옮겨 가는 중이라는 뜻입니다.']},
+ emotion:{joy:['깨어난 기분이 좋았다면 그 기운이 오늘까지 이어집니다.','기쁨이 남았다면 몸이 이미 가벼워진 상태입니다.'],
+   fear:['깨어난 뒤에도 무서웠다면 그 감정 자체가 읽을거리입니다.','두려움은 꿈의 내용보다 오래 남습니다.'],
+   heavy:['답답함이 남았다면 가슴과 배에 힘이 들어간 상태로 봅니다.','숨이 막히는 느낌은 낮의 긴장이 밤에 굳은 것입니다.'],
+   sad:['슬픔이 남았다면 폐의 결로 봅니다. 깬 뒤의 눈물은 밖으로 빠져나간 쪽입니다.','슬픔이 오래 남았다면 폐가 허한 자리로 적힌 결입니다.'],
+   calm:['평온했다면 몸이 잠을 제대로 받아들인 편입니다.','차분했다면 꿈의 무게를 반으로 줄여 읽어도 됩니다.']},
+ body:{rested:['푹 잔 뒤라면 꿈의 무게를 반으로 줄여 읽어도 됩니다.'],
+   tired:['몸이 피곤했다면 「<span class="han">夢原</span>」이 말한 體滯 — 몸이 굳어 생긴 꿈에 가깝습니다.'],
+   full:['배부른 채 잤다면 「淫邪發夢」의 甚飽則夢與 자리입니다.'],
+   hungry:['배고픈 채 잤다면 甚飢則夢取 자리입니다.'],
+   booze:['술기운이 남은 잠은 꿈이 거칠게 남습니다.']}
+};
+const VL={gil:['흐름이 열리는 자리로 읽힙니다.','막힌 것이 풀리는 쪽입니다.','기다리던 일에 물꼬가 트이는 모양입니다.'],
+ juui:['서두르기보다 한 번 살펴볼 자리입니다.','좋고 나쁨이 갈리는 지점이라 확인이 먼저입니다.','겉과 실제가 다를 수 있는 자리입니다.'],
+ simsin:['꿈보다 몸이 먼저 보낸 신호로 읽힙니다.','마음과 몸의 피로가 꿈으로 올라온 쪽입니다.','판단보다 회복이 먼저인 자리입니다.']};
+const VLNAME={gil:'길몽',juui:'주의몽',simsin:'심신 피로'};
+const SIX={joy:'喜夢',fear:'懼夢',heavy:'思夢',sad:'思夢',calm:'正夢'};
+const SIXN={'喜夢':'기쁜 꿈','懼夢':'두려운 꿈','思夢':'생각이 남은 꿈','正夢':'정몽 · 그대로 맞는 꿈'};
+const GYL={'氣盛':'기운이 넘친 갈래(<span class="han">氣盛</span>)','氣虛':'기운이 빈 갈래(<span class="han">氣虛</span>)','邪寓':'기운이 머문 갈래(<span class="han">邪寓</span>)','體滯':'몸이 굳은 갈래(<span class="han">體滯</span>)','情溢':'감정이 넘친 갈래(<span class="han">情溢</span>)','直叶':'그대로 맞은 갈래(<span class="han">直叶</span>)','比象':'빗댄 갈래(<span class="han">比象</span>)','反極':'뒤집힌 갈래(<span class="han">反極</span>)','厲妖':'얽힌 갈래(<span class="han">厲妖</span>)'};
+const GYN={'氣盛':'꿈의 상징이 세게 밀어붙인 자리로, 낮의 기운이 넘쳐 올라온 꿈입니다.',
+ '氣虛':'기운이 빠진 자리로, 몸이 비어 있을 때 같은 상징도 무겁게 옵니다.',
+ '邪寓':'겉에서 들어온 자극이 한 곳에 머문 꿈입니다.',
+ '體滯':'「<span class="han">夢原</span>」은 머리가 베개를 벗어나면 높이 올랐다 떨어지는 꿈을 꾼다고 적었습니다. 몸의 자세가 꿈을 만든 쪽입니다.',
+ '情溢':'「<span class="han">夢原</span>」은 지나친 두려움은 숨는 꿈이 된다고 적었습니다. 감정이 꿈의 모양을 정한 자리입니다.',
+ '直叶':'낮의 일이 그대로 이어진 꿈입니다.',
+ '比象':'상징 하나를 다른 것에 빗대어 읽는 자리입니다.',
+ '反極':'「<span class="han">夢原</span>」은 잔치 자리에서 우는 꿈, 다툼 뒤에 노래하는 꿈을 적었습니다. 뜻이 뒤집히는 자리입니다.',
+ '厲妖':'얽히고 뒤섞인 자리입니다.'};
+
+const ANCHOR=Date.UTC(2026,11,12);
+const BR=['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
+const DAYD={
+ 子:['子日夢者，主失脫，東家口舌。','자일의 꿈은 물건을 잃거나 동쪽 집안과 말다툼이 있다.'],
+ 丑:['丑日夢者，主財入宅及喜悅。','축일의 꿈은 재물이 집에 들어오고 기쁨이 있다.'],
+ 寅:['寅日夢者，得酒遠行，口舌。','인일의 꿈은 술과 먼 길, 말다툼이 있다.'],
+ 卯:['卯日夢者，主外客至，忌官事。','묘일의 꿈은 바깥손님이 오고 관가 일을 꺼린다.'],
+ 辰:['辰日夢者，酒肉事，得外財。','진일의 꿈은 술과 고기, 바깥 재물을 얻는다.'],
+ 巳:['巳日夢者，東家小兒病。','사일의 꿈은 동쪽 집 아이가 앓는다.'],
+ 午:['午日夢者，遠行到，人生初，吉。','오일의 꿈은 먼 길에서 돌아옴, 처음 생기는 일, 길하다.'],
+ 未:['未日夢者，主酒肉，喜樂，吉。','미일의 꿈은 술과 고기, 기쁨, 길하다.'],
+ 申:['申日夢者，官事口舌起。','신일의 꿈은 관가 일과 말다툼이 일어난다.'],
+ 酉:['酉日夢者，主酒食之事起。','유일의 꿈은 술과 먹을 것이 생긴다.'],
+ 戌:['戌日夢者，遠客至，得外財。','술일의 꿈은 먼 손님이 오고 바깥 재물을 얻는다.'],
+ 亥:['亥日夢者，官盡，疾病事。','해일의 꿈은 관가 일이 끝나고 병이 있다.']
+};
+function dayBranch(d){const days=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-ANCHOR)/86400000);const n=((56+days)%60+60)%60;const stem=['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'][n%10];return {stem:stem,br:BR[n%12]};}
+
+/* ---------- 계산 ---------- */
+function compute(){
+  const sym=state.sym;
+  const seed=[sym.i,state.light,state.outcome,state.place,state.emotion,state.body].join('~');
+  const sc={gan:0,sim:0,bi:0,pye:0,sin:0};
+  Object.keys(sym.o).forEach(k=>sc[k]+=sym.o[k]);
+  const add=w=>{if(w)Object.keys(w).forEach(k=>sc[k]+=w[k]);};
+  add(EMO_W[state.emotion]);add(BODY_W[state.body]);
+  add(CTX_W[state.light]);add(CTX_W[state.outcome]);add(CTX_W[state.place]);
+  let primary=ORG_ORDER[0];
+  ORG_ORDER.forEach(k=>{if(sc[k]>sc[primary])primary=k;});
+  const max=Math.max(1,...ORG_ORDER.map(k=>sc[k]));
+  let score=sym.t;
+  score+=OUT_T[state.outcome]||0; score+=LIGHT_T[state.light]||0;
+  score+=EMO_T[state.emotion]||0; score+=BODY_T[state.body]||0;
+  let v=score>=1?'gil':'juui';
+  if((['tired','booze'].indexOf(state.body)>=0||['fear','heavy'].indexOf(state.emotion)>=0)&&score<1.5)v='simsin';
+  let gy='比象';
+  if(state.body==='tired'||state.body==='booze')gy='體滯';
+  else if(['fear','heavy','sad'].indexOf(state.emotion)>=0)gy='情溢';
+  else if(state.outcome==='lost'&&sym.t>=1)gy='反極';
+  else if(state.light==='clear'&&state.outcome==='got')gy='直叶';
+  return {sym:sym,seed:seed,sc:sc,max:max,primary:primary,score:score,v:v,gy:gy,six:SIX[state.emotion]||'正夢'};
+}
+
+/* ---------- 목록 ---------- */
+function renderTabs(){
+  $('#tabs').innerHTML=CATS.map(c=>'<button class="tab" role="tab" type="button" data-cat="'+c.id+'" aria-selected="'+(state.cat===c.id)+'">'+c.n+'</button>').join('');
+  $$('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{state.cat=b.dataset.cat;renderTabs();renderSyms();}));
+}
+function filtered(){
+  const q=state.q.replace(/\s+/g,'');
+  return S.filter(s=>{
+    if(state.cat!=='all'&&s.c!==state.cat)return false;
+    if(!q)return true;
+    return (s.n+s.a).replace(/\s+/g,'').indexOf(q)>=0;
+  });
+}
+function renderSyms(){
+  const list=filtered();
+  $('#syms').innerHTML=list.map(s=>'<button class="sym" type="button" data-i="'+s.i+'" aria-pressed="'+(state.sym&&state.sym.i===s.i)+'"><span class="em">'+s.e+'</span>'+s.n+'</button>').join('');
+  $('#symsEmpty').hidden=list.length>0;
+  $$('#syms .sym').forEach(b=>b.addEventListener('click',()=>selectSym(b.dataset.i)));
+}
+function selectSym(id){
+  state.sym=S.filter(s=>s.i===id)[0]||null;
+  renderSyms();
+  if(!state.sym)return;
+  $('#picked').innerHTML='<b>'+state.sym.e+' '+state.sym.n+'</b> · 아래에서 상황을 이어 고르세요';
+  $('#goBtn').disabled=false;
+  const el=document.getElementById('s2');
+  setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),80);
+}
+function syncGroups(){
+  $$('.group').forEach(g=>{
+    const key=g.dataset.group;
+    $$('.opt',g).forEach(o=>o.setAttribute('aria-pressed', state[key]===o.dataset.v));
+  });
+}
+function bindGroups(){
+  $$('.group').forEach(g=>{
+    const key=g.dataset.group;
+    $$('.opt',g).forEach(o=>o.addEventListener('click',()=>{
+      state[key]=(state[key]===o.dataset.v)?null:o.dataset.v;
+      $$('.opt',g).forEach(x=>x.setAttribute('aria-pressed', state[key]===x.dataset.v));
+    }));
+  });
+}
+
+/* ---------- 결과 ---------- */
+function radarSVG(r){
+  const cx=75,cy=76,R=54;
+  const pt=(i,f)=>{const a=-Math.PI/2+i*2*Math.PI/5;return [cx+Math.cos(a)*R*f,cy+Math.sin(a)*R*f];};
+  let g='';
+  [1,.66,.33].forEach(f=>{const p=ORG_ORDER.map((k,i)=>pt(i,f).map(v=>v.toFixed(1)).join(',')).join(' ');
+    g+='<polygon points="'+p+'" fill="none" stroke="rgba(214,180,118,'+(f===1?'0.34':'0.15')+')" stroke-width="0.8"/>';});
+  ORG_ORDER.forEach((k,i)=>{const e=pt(i,1);g+='<line x1="'+cx+'" y1="'+cy+'" x2="'+e[0].toFixed(1)+'" y2="'+e[1].toFixed(1)+'" stroke="rgba(214,180,118,0.13)" stroke-width="0.8"/>';});
+  const dp=ORG_ORDER.map((k,i)=>pt(i,0.12+0.88*Math.sqrt(Math.max(0,r.sc[k])/r.max)).map(v=>v.toFixed(1)).join(',')).join(' ');
+  g+='<polygon points="'+dp+'" fill="rgba(214,180,118,0.28)" stroke="#e8cf9a" stroke-width="1.4" stroke-linejoin="round"/>';
+  ORG_ORDER.forEach((k,i)=>{const e=pt(i,1.22);const hot=r.primary===k;
+    g+='<text x="'+e[0].toFixed(1)+'" y="'+(e[1]+3).toFixed(1)+'" text-anchor="middle" font-size="9" font-family="NanumMyeongjo, serif" fill="'+(hot?'#f0dcaa':'#bcc3d1')+'">'+ORG[k].han+'</text>';});
+  return '<svg viewBox="0 0 150 150" role="img" aria-label="오장 기운 분포">'+g+'</svg>';
+}
+function barsHTML(r){
+  return ORG_ORDER.map(k=>'<div class="barrow'+(r.primary===k?' hot':'')+'"><span class="lb">'+ORG[k].n+'</span><span class="track"><span class="fill" style="width:'+Math.round(Math.max(8,r.sc[k]/r.max*100))+'%"></span></span></div>').join('');
+}
+function tip2(){
+  if(state.outcome==='lost')return '놓친 장면은 오늘 미뤄 둔 일 하나와 닮아 있습니다. 작은 것 하나만 끝내 보세요.';
+  if(state.emotion==='fear')return '오늘은 무서운 영상이나 소식을 피하고, 잠자리를 조금 일찍 잡으세요.';
+  if(state.emotion==='heavy')return '가슴이 답답하면 어깨를 펴고 크게 숨 쉬기를 몇 번 해 보세요.';
+  if(state.emotion==='sad')return '물 한 잔 마시고, 가까운 사람 한 명에게 짧게 안부를 보내 보세요.';
+  if(state.emotion==='joy')return '좋았던 기분을 옮길 만한 일 하나를 오전에 해 두면 좋습니다.';
+  if(state.outcome==='got')return '이룬 결말이 붙었으니 그 흐름을 미루지 말고 오늘 안에 이어 가세요.';
+  return '오늘은 결정을 미루고, 확인할 것 하나만 정해 두세요.';
+}
+
+function renderResult(r){
+  const sym=r.sym,o=ORG[r.primary],seed=r.seed;
+  const sum=pick(VL[r.v],seed,'vl');
+  const c1=state.light?pick(PHR.light[state.light],seed,'l'):'상황은 따로 고르지 않아 조항의 기본 흐름으로 읽었습니다.';
+  const joinS=xs=>xs.filter(x=>x).join(' ');
+  const c2=state.outcome?pick(PHR.outcome[state.outcome],seed,'o'):'';
+  const c3=state.place?pick(PHR.place[state.place],seed,'p'):'';
+  const e1=state.emotion?pick(PHR.emotion[state.emotion],seed,'e'):'';
+  const day=dayBranch(new Date());
+  const dd=DAYD[day.br];
+  const zCtx=state.outcome==='lost'?'놓친 결말은 오늘의 손익과 겹쳐 읽으시면 됩니다.':'';
+  const mQuote=sym.m[1]?'<blockquote class="quote"><div class="zh">'+sym.m[1]+'</div><div class="ko">'+sym.m[2]+'</div><div class="cap">夢林玄解 · '+sym.m[0]+'</div></blockquote>':'<p class="dbody" style="color:#bcc3d1;font-size:13.5px">이 상징은 「夢林玄解」'+sym.m[0]+'에 묶여 있습니다. 조항을 그대로 옮기지 않고, 부(部)의 <strong>성격과 상황</strong>으로 읽었습니다.</p>';
+  const bogamQuote=o.bogam?'<blockquote class="quote"><div class="zh">'+o.bogam+'</div><div class="ko">'+o.bogamKo+'</div><div class="cap">東醫寶鑑 內景篇 卷二 · 魂魄爲夢</div></blockquote>':'';
+  const tip1=pick(o.tips,seed,'t1');
+  const emoRead=state.emotion?o.emo:'';
+
+  const html='\
+  <div class="verdict">\
+    <div class="vtop"><span class="badge '+r.v+'">'+VLNAME[r.v]+'</span><span class="vsym">'+sym.e+' '+sym.n+'</span></div>\
+    <h2>'+sym.n+', '+sum+'</h2>\
+    <p>종합하면, '+joinS([c1,c2,c3,e1])+'</p>\
+    <div class="chipsrow">\
+      <span class="tag">'+CATN[sym.c]+'</span>\
+      <span class="tag"><span class="han">'+o.han+'</span> '+o.n+'</span>\
+      <span class="tag">'+SIXN[r.six]+'</span>\
+      <span class="tag">'+GYL[r.gy]+'</span>\
+    </div>\
+  </div>\
+\
+  <div class="timeline">\
+    <div class="tl"><div class="bar"></div><div class="dot"></div><div class="yr">9~10세기</div><div class="nm">주공해몽</div></div>\
+    <div class="tl"><div class="bar"></div><div class="dot"></div><div class="yr">1613</div><div class="nm">동의보감</div></div>\
+    <div class="tl"><div class="bar"></div><div class="dot"></div><div class="yr">1636</div><div class="nm">몽림현해</div></div>\
+  </div>\
+\
+  <div class="doc">\
+    <div class="dhead"><span class="ic">📜</span><h3>『<span class="han">周公解夢</span>』</h3><span class="ttl">돈황본 《<span class="han">新集周公解夢書</span>》<br><span class="han">'+sym.z[2]+'</span></span></div>\
+    <blockquote class="quote"><div class="zh">'+sym.z[0]+'</div><div class="ko">'+sym.z[1]+'</div><div class="cap">新集周公解夢書 · '+sym.z[2]+'</div></blockquote>\
+    <p class="dbody">'+sym.z[3]+' '+zCtx+'</p>\
+  </div>\
+\
+  <div class="doc">\
+    <div class="dhead"><span class="ic">📚</span><h3>『<span class="han">夢林玄解</span>』</h3><span class="ttl">명 간본 34권<br><span class="han">'+sym.m[0]+'</span></span></div>\
+    '+mQuote+'\
+    <p class="dbody">'+sym.m[3]+'</p>\
+    <p class="dbody" style="font-size:13.5px;color:#c4cad6">이 꿈은 「<span class="han">夢原</span>」의 아홉 갈래 가운데 <strong style="color:#f4e3b8">'+GYL[r.gy]+'</strong>에 가깝습니다. '+GYN[r.gy]+'</p>\
+  </div>\
+\
+  <div class="doc">\
+    <div class="dhead"><span class="ic">🩺</span><h3>『<span class="han">東醫寶鑑</span>』·『<span class="han">黃帝內經</span>』</h3><span class="ttl"><span class="han">內景篇 卷二 「夢」</span><br><span class="han">靈樞 「淫邪發夢」</span></span></div>\
+    <div class="organline"><span class="pill"><span class="han">'+o.han+'</span> '+o.n+'</span> 이 꿈의 결이 가장 짙은 자리</div>\
+    '+(sym.link?'<p class="dbody" style="font-size:13.5px;color:#cad0dc;margin-top:7px">'+sym.link+'</p>':'')+'\
+    <blockquote class="quote"><div class="zh">'+o.qi[0]+'</div><div class="ko">'+o.qi[1]+'</div><div class="cap">黃帝內經 靈樞 · 淫邪發夢 (十二盛)</div></blockquote>\
+    <blockquote class="quote"><div class="zh">'+o.xu[0]+'</div><div class="ko">'+o.xu[1]+'</div><div class="cap">東醫寶鑑 內景篇 卷二 · 五藏虛實爲夢 (원문 內經)</div></blockquote>\
+    <blockquote class="quote"><div class="zh">'+o.ke[0]+'</div><div class="ko">'+o.ke[1]+'</div><div class="cap">靈樞 · 淫邪發夢 (厥氣客於五藏)</div></blockquote>\
+    '+bogamQuote+'\
+    <p class="dbody">'+o.plain+' '+emoRead+'</p>\
+    <div class="chartwrap">'+radarSVG(r)+'<div class="bars">'+barsHTML(r)+'</div></div>\
+  </div>\
+\
+  <div class="card">\
+    <div class="stephead"><span class="num">04</span><h2>오늘의 현실 행동</h2><span class="sub">문헌이 권하는 쪽</span></div>\
+    <ul class="tips">\
+      <li><span class="n">1</span><span>'+tip1+'</span></li>\
+      <li><span class="n">2</span><span>'+tip2()+'</span></li>\
+      <li><span class="n">3</span><span>이 꿈을 한 줄로 적어 두면, 같은 상징이 다시 왔을 때 비교가 됩니다.</span></li>\
+    </ul>\
+  </div>\
+\
+  <div class="card">\
+    <div class="stephead"><span class="num">05</span><h2>결과 카드</h2><span class="sub">브라우저 안에서만 만듭니다</span></div>\
+    <div class="canvasbox"><canvas id="cardCanvas" width="1080" height="1350" aria-label="공유 카드"></canvas></div>\
+    <div class="sharebtns"><button class="btn small" type="button" id="dlBtn">이미지 저장</button><button class="btn small ghost" type="button" id="shBtn">공유하기</button></div>\
+  </div>\
+\
+  <div class="card">\
+    <div class="stephead"><span class="num">06</span><h2>날짜까지 본 조항</h2><span class="sub"><span class="han">十二支日得夢章</span></span></div>\
+    <p style="font-size:14.5px;color:#dee3ed;margin:0 0 2px">꿈에서 깬 날은 <b style="color:#f0dcaa"><span class="han">'+day.stem+day.br+'</span>일</b>입니다.</p>\
+    <blockquote class="quote"><div class="zh">'+dd[0]+'</div><div class="ko">'+dd[1]+'</div><div class="cap">新集周公解夢書 · 十二支日得夢章</div></blockquote>\
+    <p class="dbody" style="font-size:13px;color:#bcc3d1">날짜에 붙은 조항이라 꿈의 내용보다 무게가 가볍습니다. 참고로만 보세요.</p>\
+  </div>\
+\
+  <div class="actions"><button class="btn ghost" type="button" id="againBtn">조건 바꿔 보기</button><button class="btn" type="button" id="otherBtn">다른 꿈 풀기</button></div>\
+  <div class="guard">장부는 「淫邪發夢」의 조항과 이 꿈의 감정·몸 상태를 견주어 골랐습니다. 꿈은 진단이 아닙니다. 여기 적힌 장부는 고전이 상징을 묶어 둔 방식이고, 몸의 이상은 병원에서 확인하셔야 합니다. 이 풀이는 앞일을 단정하지 않습니다.</div>';
+
+  const box=$('#result');
+  box.innerHTML=html;
+  drawCard(r);
+  $('#dlBtn').addEventListener('click',downloadCard);
+  $('#shBtn').addEventListener('click',shareCard);
+  $('#againBtn').addEventListener('click',()=>back(false));
+  $('#otherBtn').addEventListener('click',()=>back(true));
+}
+
+/* ---------- 카드 ---------- */
+function wrapText(ctx,text,maxW){
+  const lines=[];let line='';
+  for(let i=0;i<text.length;i++){
+    const t=line+text[i];
+    if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=text[i];}else{line=t;}
+  }
+  if(line)lines.push(line);
+  return lines;
+}
+function drawCard(r){
+  const c=document.getElementById('cardCanvas');
+  if(!c)return;
+  const x=c.getContext('2d'),W=1080,H=1350;
+  const g=x.createLinearGradient(0,0,W*0.7,H);
+  g.addColorStop(0,'#0b1226');g.addColorStop(.55,'#111a33');g.addColorStop(1,'#080c18');
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  const rg=x.createRadialGradient(W*0.84,-60,10,W*0.84,-60,720);
+  rg.addColorStop(0,'rgba(240,220,170,0.26)');rg.addColorStop(1,'rgba(240,220,170,0)');
+  x.fillStyle=rg;x.fillRect(0,0,W,H);
+  for(let i=0;i<110;i++){
+    const sd=h32(r.seed+'s'+i);
+    const sx=(sd%1000)/1000*W, sy=(Math.floor(sd/1000)%1000)/1000*H, rr=(Math.floor(sd/1000000)%10)/10*1.7+.4;
+    x.fillStyle='rgba(255,255,255,'+(0.10+(Math.floor(sd/97)%35)/100)+')';
+    x.beginPath();x.arc(sx,sy,rr,0,7);x.fill();
+  }
+  x.strokeStyle='rgba(214,180,118,0.34)';x.lineWidth=2;x.strokeRect(48,48,W-96,H-96);
+
+  x.textAlign='left';
+  x.fillStyle='#e8cf9a';x.font='700 32px "NanumSquare",sans-serif';
+  x.fillText('몽림당 · ',96,158);
+  const bw=x.measureText('몽림당 · ').width;
+  x.font='400 32px "NanumMyeongjo",serif';
+  x.fillText('夢林堂',96+bw,158);
+  x.fillStyle='#bcc3d1';x.font='400 22px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  x.fillText('고전 문헌 꿈해몽',96,196);
+
+  x.textAlign='center';
+  x.font='150px "Apple Color Emoji","Noto Color Emoji",sans-serif';
+  x.fillText(r.sym.e,W/2,470);
+  x.fillStyle='#fdf6e6';x.font='700 66px "NanumMyeongjo","AppleMyeongjo",serif';
+  x.fillText(r.sym.n,W/2,604);
+  x.strokeStyle='rgba(214,180,118,0.55)';x.lineWidth=2;
+  x.beginPath();x.moveTo(W/2-96,700);x.lineTo(W/2+96,700);x.stroke();
+
+  const vc={gil:'#8fd3b0',juui:'#e2b678',simsin:'#c3d0ea'}[r.v];
+  x.fillStyle=vc;x.font='700 36px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  x.fillText(VLNAME[r.v],W/2,754);
+
+  const sum=pick(VL[r.v],r.seed,'vl');
+  x.fillStyle='#f5f7fc';x.font='500 36px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  const lines=wrapText(x,sum,820).slice(0,3);
+  lines.forEach((ln,i)=>{x.fillText(ln,W/2,820+i*54);});
+
+  const o=ORG[r.primary];
+  const rows=[
+    ['『周公解夢』  ', r.sym.z[2]],
+    ['『夢林玄解』  ', r.sym.m[0]],
+    ['「淫邪發夢」  ', o.han+' '+o.n+'의 결']
+  ];
+  rows.forEach((row,i)=>{
+    const yy=952+i*52;
+    x.fillStyle='#ced3de';x.font='400 25px "NanumMyeongjo","NanumGothic",serif';
+    x.textAlign='right';
+    x.fillText(row[0],W/2-14,yy);
+    x.fillStyle='#eceef5';x.font='400 25px "NanumMyeongjo","NanumGothic",serif';
+    x.textAlign='left';
+    x.fillText(row[1],W/2+2,yy);
+    x.textAlign='center';
+  });
+
+  x.strokeStyle='rgba(255,255,255,0.10)';x.lineWidth=1;
+  x.beginPath();x.moveTo(150,1122);x.lineTo(W-150,1122);x.stroke();
+
+  x.fillStyle='#bcc3d1';x.font='400 23px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  x.fillText('세 문헌의 조항을 교차해 읽은 결과입니다',W/2,1170);
+
+  x.fillStyle='#aeb5c4';x.font='400 21px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  x.fillText('서버 저장 없음 · 꿈은 앞일을 정하지 않습니다',W/2,1228);
+  x.fillStyle='rgba(214,180,118,0.5)';x.font='600 20px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  x.fillText('몽림당 · 7초 연구소',W/2,1272);
+}
+function downloadCard(){
+  const c=document.getElementById('cardCanvas');if(!c)return;
+  c.toBlob(b=>{
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(b);
+    a.download='몽림당-꿈해몽.png';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  },'image/png');
+}
+function shareCard(){
+  const c=document.getElementById('cardCanvas');if(!c)return;
+  c.toBlob(async b=>{
+    try{
+      const f=new File([b],'몽림당-꿈해몽.png',{type:'image/png'});
+      if(navigator.canShare&&navigator.canShare({files:[f]})){
+        await navigator.share({files:[f],title:'몽림당 꿈해몽',text:'고전 문헌 세 권으로 읽은 꿈 풀이'});
+      }else{downloadCard();}
+    }catch(e){}
+  },'image/png');
+}
+
+/* ---------- 이동 ---------- */
+function go(){
+  if(state.mode==='text'){goText();return;}
+  if(!state.sym)return;
+  const r=compute();
+  renderResult(r);
+  document.getElementById('form').style.display='none';
+  document.getElementById('result').classList.add('show');
+  $('#backBtn').hidden=false;
+  $('#cta').classList.remove('show');
+  window.scrollTo(0,0);
+}
+function back(clear){
+  document.getElementById('result').classList.remove('show');
+  document.getElementById('result').innerHTML='';
+  document.getElementById('form').style.display='block';
+  $('#backBtn').hidden=true;
+  $('#cta').classList.add('show');
+  if(clear){
+    state.sym=null;state.light=null;state.outcome=null;state.place=null;state.emotion=null;state.body=null;
+    syncGroups();renderSyms();
+    $('#goBtn').disabled=true;
+    $('#picked').textContent='소재를 고르면 풀이할 수 있습니다';
+    const el=document.getElementById('s1');
+    setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),60);
+  }else{window.scrollTo(0,0);}
+}
+
+/* ---------- 시작 ---------- */
+renderTabs();renderSyms();bindGroups();syncGroups();
+$('#cta').classList.add('show');
+$('#q').addEventListener('input',e=>{
+  state.q=e.target.value;
+  document.getElementById('searchWrap').classList.toggle('on',!!state.q);
+  renderSyms();
+});
+$('#qClear').addEventListener('click',()=>{
+  state.q='';$('#q').value='';
+  document.getElementById('searchWrap').classList.remove('on');
+  renderSyms();
+});
+$('#goBtn').addEventListener('click',go);
+$('#backBtn').addEventListener('click',()=>back(false));
+</script>
+<script>
+/* ==== 문장 모드 개편 ==== */
+const EX=[
+ {label:'🐢 거북이 + 맑은 물',text:'맑은 물 위에 큰 거북이 두 마리가 떠다니고 있어서 기분이 묘하고 평온했다'},
+ {label:'🦷 이빨 빠짐 + 무서움',text:'이가 하나 빠지고 피가 나는 꿈을 꿨는데 무서워서 깨고 나서도 가슴이 뛰었다'},
+ {label:'🕊️ 하늘 날기 + 시원함',text:'하늘을 훨훨 날아올라 시원했고 아래로 집들이 작게 보였다'},
+ {label:'🏃 쫓김 + 답답함',text:'낯선 길에서 누군가에게 쫓겨 숨이 막혔고 도망치다 놓치고 말았다'}
+];
+const STOP=new Set(['꿈','꿈속','것','때','사람','기분','마음','생각','모습','장면','느낌','하루','오늘','밤','잠','정도','부분','이야기','그것','이것','저것']);
+const EXTRA={
+ water:['물이','물을','물에','물은','물도','물속','물속에','물바다'],
+ sea:['바다가','바다를','바다에','바닷가','바다에서'],
+ river:['강이','강을','강에','냇물','개울','시냇물'],
+ fire:['불이','불을','불에','불길','불꽃'],
+ firehouse:['불난 집','집에 불','불이 번','화재','집이 타'],
+ mountain:['산이','산을','산에','산길','산등성이','산꼭대기'],
+ tree:['나무가','나무를','나무에','숲이','숲을','큰 나무'],
+ flower:['꽃이','꽃을','꽃잎','꽃다발','꽃이 피'],
+ sun:['해가','해를','해는','태양이','햇빛','햇살'],
+ moon:['달이','달을','달에','보름달','달빛'],
+ star:['별이','별을','별빛','별똥별'],
+ sky:['하늘이','하늘을','하늘에','하늘로'],
+ earth:['땅이','땅을','땅에','흙이','진흙','땅속'],
+ snow:['눈이 내','눈이 와','눈이 쌓','눈밭','함박눈'],
+ well:['우물이','우물을','우물에','샘물','물을 긷'],
+ light:['빛이','빛을','불빛','밝은 빛','광명'],
+ frost:['서리','이슬','안개','새벽 안개'],
+ snake:['뱀이','뱀을','뱀에','뱀한테','구렁이','뱀이 감'],
+ dragon:['용이','용을','청룡','용이 날','용꿈'],
+ tiger:['호랑이가','호랑이를','범이','범을','호환이'],
+ dog:['개가','개를','개한테','강아지가','강아지를','강아지','반려견'],
+ horse:['말이','말을','말을 타','망아지','경주마'],
+ cow:['소가','소를','황소가','소가 끌','한우'],
+ pig:['돼지가','돼지를','멧돼지'],
+ chicken:['닭이','닭을','닭이 울','병아리','수탉'],
+ bird:['새가','새를','새떼','새가 날','까마귀','참새'],
+ lion:['사자가','사자를','맹수'],
+ sheep:['양이','양을','양떼','염소'],
+ spider:['거미가','거미를','거미줄'],
+ turtle:['거북이','거북이가','거북을','거북이 등','자라가','자라를','남생이가','남생이를','바다거북','등껍질'],
+ fish:['물고기가','물고기를','물고기','붕어','잉어'],
+ bugs:['벌레가','벌레를','벌레가 나','기생충','몸에 벌레'],
+ toothfall:['이가','이를','이가 빠','이빨이 빠','이가 부러','이빨이 부러','이가 하나 빠','치아가 빠'],
+ toothnew:['이가 나','이가 새로','이빨이 나','새 이가','이갈이'],
+ hairfall:['머리카락이 빠','머리가 빠','머리칼이 빠','탈모','대머리'],
+ hairlong:['머리카락이 길','머리가 길','긴 머리','흰머리','새치'],
+ mirror:['거울이','거울을','거울에','거울이 깨'],
+ sick:['아팠','아프','몸이 아','열이 났','병이 났'],
+ deadfamily:['돌아가신','죽은','고인','고인이','죽은 사람'],
+ ancestor:['조상이','조상님','제사','차례','사당','신당'],
+ family:['부모님이','부모님','어머니가','아버지가','가족이','가족을','형제가','엄마가','아빠가'],
+ monk:['스님이','스님','절에','사찰','불상','법당','예불'],
+ noble:['귀인','윗사람','어른이','선배가'],
+ baby:['아기가','아기를','애기가','아이가','아이를','아기가 태'],
+ pregnant:['임신','태몽','아이를 가','아기를 가'],
+ marriage:['결혼','혼례','장가','시집','신부','신랑'],
+ money:['돈이','돈을','돈에','돈을 줌','현금'],
+ gold:['금이','금을','보석','다이아','귀금속','보물'],
+ newhouse:['집을 지','새 집','이사를','이사했','집으로 이사','집이 생'],
+ housefall:['집이 무너','집이 부서','건물이 무너','집이 허물','기둥이 부러'],
+ stairs:['계단','층계','누각','높은 집','옥상','꼭대기'],
+ door:['문이','문을','대문','문을 두드','문이 열','문이 닫'],
+ bridge:['다리가','다리를','다리를 건','징검다리','교량'],
+ boat:['배를','배가','배를 타','돛단배','항해'],
+ cart:['수레가','수레를','바퀴','짐수레'],
+ market:['시장','저자','가게','장사','번화가'],
+ grain:['쌀','곡식','밥','창고','먹을 것'],
+ book:['책이','책을','글씨','공부','서재','시험'],
+ ascend:['하늘을 날','하늘로 올','날아올','하늘을 나','붕붕','승천','하늘에 오'],
+ fall:['떨어','떨어진','떨어졌','추락','곤두박질','내려앉','아래로 떨','굴렀'],
+ chased:['쫓기','쫓겨','쫓아','뒤쫓','도망','달아나','숨었','숨고'],
+ thief:['도둑','도둑맞','빼앗겼','강도'],
+ fight:['싸웠','싸우','다퉜','다툼','말다툼','언쟁'],
+ cry:['울었','울고','눈물','흐느','통곡'],
+ music:['노래','음악','풍악','거문고','피리','악기'],
+ dance:['춤','춤을','춤췄'],
+ bath:['목욕','씻었','씻고','샤워','물에 들어'],
+ comb:['빗','머리를 빗','빗질','단장'],
+ road:['길을 물','길을 찾','지도','갈림길','방향을'],
+ journey:['여행','먼 길','출장','떠났','이민'],
+ knife:['칼','칼날','베였','찔렸'],
+ bow:['활','화살','쏘','과녁'],
+ prison:['감옥','유치장','갇혔','수갑','재판'],
+ coffin:['관','장례','상여','초상','장사 지'],
+ grave:['무덤','묘','산소','봉분'],
+ rain:['비가','비를','비에','소나기','폭우'],
+ wind:['바람이','바람을','바람에','광풍','회오리'],
+ drown:['물에 빠','빠져','익사','잠수','물속에','물에 잠'],
+ laugh:['웃었','웃고','웃음','미소','폭소','깔깔'],
+ butterfly:['나비가','나비를','나비떼','나비가 날']
+};
+const CUES={
+ light:[['clear',['맑','환하','환했','화창','청명','햇살','햇빛','눈부','구름 한 점','파란 하늘','볕']],
+   ['hazy',['안개','흐릿','흐려','흐린','뿌옇','어스름','몽롱','연기','먼지']],
+   ['dark',['어두','어둑','깜깜','캄캄','칠흑','까만','불이 꺼','전등이 꺼','어둠','한밤']]],
+ outcome:[['got',['잡았','붙잡','이겼','이기','얻었','받았','움켜','차지','건졌','성공','이뤘']],
+   ['lost',['놓쳤','놓치','도망','달아났','빼앗','잃었','잃어','떨어뜨','실패','사라졌','없어졌','못 잡']],
+   ['pass',['지나갔','스쳐','그냥','물끄러미','지나치','지나가']]],
+ place:[['home',['우리 집','집 안','집안','마당','방 안','부엌','현관','아는 곳','익숙','내 방']],
+   ['strange',['낯선','낯설','모르는','처음 보는','어딘지','처음 가']],
+   ['water',['물가','강가','바닷가','호숫가','냇가','해변','길 위','거리','다리 위']]],
+ emotion:[['joy',['기분이 좋','기분 좋','기분좋','기뻤','기쁘','즐거','행복','신났','뿌듯','좋았','웃으며']],
+   ['fear',['무서','두려','공포','겁이','겁나','놀랐','놀라','식은땀','오싹','섬뜩']],
+   ['heavy',['답답','갑갑','막혔','막히','숨이 안','숨이 막','짓눌','눌렸','압박','꽉 막','가슴이 답']],
+   ['sad',['슬펐','슬프','슬픔','눈물','울었','울고','외로','서글','허전','먹먹']],
+   ['calm',['평온','차분','편안','고요','포근','나른','잔잔','묘하','묘했','고마웠','아늑']]],
+ body:[['rested',['개운','푹 잤','상쾌','잘 잤']],
+   ['tired',['피곤','몸살','지쳤','무거웠','뻐근','녹초']],
+   ['full',['배불','배가 부','과식']],
+   ['hungry',['배고','배가 고','굶']],
+   ['booze',['술기운','술을 마','취했','술 마']]],
+ dir:[['up',['올라','오르','올랐','높이','하늘로','승천','위로','치솟','솟구']],
+   ['down',['떨어','떨어진','추락','내려앉','내려갔','곤두박질','아래로','굴러']]],
+ move:[['float',['떠다','떠 있','떠있','둥둥','유영','헤엄','흘러','표류','떠내려']],
+   ['move',['걷','걸어','달려','달리','뛰어','가고 있','움직','나아','지나가']],
+   ['still',['멈춰','멈췄','서 있','서있','가만','미동','굳어','얼어']]],
+ scale:[['big',['큰','거대','커다','웅장','광활','넓','많','여러','두 마리','무리']],
+   ['small',['작은','작았','조그','자그만','하찮','좁','한 마리']]]
+};
+const ACT=[['chase',['쫓기','쫓겨','쫓아','뒤쫓','도망','달아나','숨었','숨고'],'chased'],
+ ['fly',['날아','하늘을 날','날았','비행','붕붕','하늘을 올'],'ascend'],
+ ['drown',['물에 빠','빠져','익사','잠수','물속에','물에 잠'],'drown'],
+ ['laugh',['웃었','웃음','웃고','깔깔','폭소','미소'],'laugh'],
+ ['cry',['울었','울고','눈물','흐느','통곡'],'cry'],
+ ['fight',['싸웠','싸우','다퉜','다툼','말다툼','언쟁'],'fight'],
+ ['wash',['씻었','씻고','목욕','샤워'],'bath'],
+ ['fall',['떨어','추락','곤두박질','내려앉'],'fall']];
+const CLAB={
+ light:{clear:'맑음',hazy:'흐림',dark:'어두움'},
+ outcome:{got:'잡음',lost:'놓침',pass:'지나감'},
+ place:{home:'집·아는 곳',strange:'낯선 곳',water:'물가·길'},
+ emotion:{joy:'기분 좋음',fear:'무서움',heavy:'답답함',sad:'슬픔',calm:'평온'},
+ body:{rested:'개운함',tired:'피곤',full:'배부름',hungry:'배고픔',booze:'술기운'},
+ dir:{up:'올라감',down:'떨어짐'},
+ move:{float:'떠다님',move:'움직임',still:'멈춤'},
+ scale:{big:'큰 장면',small:'작은 장면'}
+};
+const CREAD={
+ dir:{up:'오르는 방향이 붙어, 같은 상징도 위로 트이는 쪽으로 읽습니다.',down:'내려앉는 방향이 붙어, 「夢原」의 體滯 — 몸이 굳어 생긴 꿈 쪽으로 무게가 실립니다.'},
+ move:{float:'떠 있는 장면이라, 아직 어디로도 정해지지 않은 일로 봅니다.',move:'움직이는 중이었다면 일이 이미 굴러가고 있다는 뜻입니다.',still:'멈춰 있는 장면은 결정을 미뤄 둔 자리로 읽습니다.'},
+ scale:{big:'크게 보였다면 그 일이 마음에서 차지하는 몫도 큽니다.',small:'작게 보였다면 아직 손에 잡히지 않은 일입니다.'}
+};
+const CUE_W={
+ dir:{up:{pye:2,gan:1},down:{sin:2,pye:1}},
+ move:{float:{sin:2},move:{gan:1,bi:1},still:{bi:2}},
+ scale:{big:{pye:1,sim:1},small:{bi:1,gan:1}}
+};
+const PAIR={
+ 'turtle|water':'거북은 「夢林玄解」 四靈에서 龍·鳳·麟과 나란히 놓인 오래된 것, 물은 흐르는 자리입니다. 오래된 것이 물과 함께 놓였으니, 묵은 일이 새 방향으로 옮겨 가는 장면으로 읽습니다.',
+ 'water|fish':'물고기는 水族으로 물의 기운을 타는 자리, 물은 그 물고기가 사는 곳입니다. 자리와 그 안의 것이 함께 나왔으니, 벌어진 일이 제 흐름을 찾는 장면으로 읽습니다.',
+ 'snake|water':'뱀은 龍蛇章에서 자리에 따라 길흉이 크게 갈리고, 물은 흐르는 자리입니다. 얽힌 것이 흐르는 물을 만났으니, 막혀 있던 일이 풀리는 쪽으로 봅니다.',
+ 'drown|water':'물에 빠지는 장면은 「淫邪發夢」이 腎氣虛에 붙인 舟船溺人 — 배와 물에 빠진 사람을 보는 조항과 같은 자리입니다. 물은 흐르는 자리, 빠짐은 그 물이 몸을 덮은 장면이라, 감정의 무게를 먼저 보십시오.',
+ 'water|drown':'물은 흐르는 자리, 물에 빠짐은 그 물이 몸을 덮은 장면입니다. 「淫邪發夢」은 腎氣虛에 舟船溺人을 적었으니, 겉의 사건보다 몸이 보낸 피로 신호로 읽습니다.',
+ 'turtle|sea':'거북은 四靈의 오래된 것, 바다는 湖海로 넓게 트인 자리입니다. 오래된 것이 넓은 물을 만났으니, 미뤄 둔 일이 판을 넓히는 쪽으로 읽힙니다.',
+ 'dragon|water':'용은 龍蛇章의 四靈, 물은 흐르는 자리입니다. 蒼龍과 물이 함께 나오면 오르는 힘이 물을 타는 장면으로 읽습니다.',
+ 'toothfall|toothnew':'빠진 이와 새로 난 이가 한 문장에 있으면 「夢林玄解」의 「齒落更生，大吉」 쪽에 가깝습니다. 잃은 뒤 다시 채워지는 자리입니다.'
+};
+const CATPH={nat:'자연',ani:'살아 있는 것',body:'내 몸',per:'사람과의 자리',home:'재물과 집',act:'몸이 한 행동'};
+
+/* ---------- 어휘 → 상징 매칭 ---------- */
+const FORM_CACHE={};
+function formsOf(s){
+  if(FORM_CACHE[s.i])return FORM_CACHE[s.i];
+  const out=[];
+  function add(x){
+    x=String(x).replace(/[^0-9A-Za-z\uAC00-\uD7A3]/g,'');
+    if(!x)return; if(STOP.has(x))return; if(out.indexOf(x)>=0)return; out.push(x);
+  }
+  s.a.split(',').forEach(add);
+  add(s.n);
+  (EXTRA[s.i]||[]).forEach(add);
+  FORM_CACHE[s.i]=out; return out;
+}
+function normText(t){
+  return String(t).toLowerCase().replace(/[^0-9a-z\uAC00-\uD7A3\s]/g,' ').replace(/\s+/g,' ').trim();
+}
+function cueOf(key,nt){
+  const list=CUES[key]; let best=null,bestLen=0;
+  for(let i=0;i<list.length;i++){
+    const pair=list[i];
+    for(let j=0;j<pair[1].length;j++){
+      const st=pair[1][j];
+      if(st.length>bestLen&&nt.indexOf(st)>=0){best=pair[0];bestLen=st.length;}
+    }
+  }
+  return best;
+}
+function analyze(text){
+  const nt=normText(text);
+  const tokens=nt?nt.split(' '):[];
+  const nts=nt.replace(/ /g,'');
+  const cands=[];
+  for(let i=0;i<S.length;i++){
+    const s=S[i],forms=formsOf(s),hits=[];
+    for(let j=0;j<forms.length;j++){
+      const f=forms[j]; let ok=false;
+      if(f.length===1){ok=tokens.indexOf(f)>=0;}
+      else if(f.length<=3){ok=tokens.some(function(t){return t.indexOf(f)===0;});}
+      else {ok=nt.indexOf(f)>=0||nts.indexOf(f)>=0;}
+      if(ok)hits.push(f);
+    }
+    if(hits.length)cands.push({sym:s,idx:i,hits:hits,longest:''});
+  }
+  cands.forEach(function(c){
+    c.longest=c.hits.reduce(function(a,b){return b.length>a.length?b:a;},'');
+  });
+  cands.forEach(function(c){
+    c.hits=c.hits.filter(function(h){
+      return !cands.some(function(o){return o!==c&&o.longest.length>h.length&&o.longest.indexOf(h)===0;});
+    });
+    c.longest=c.hits.reduce(function(a,b){return b.length>a.length?b:a;},'');
+    c.score=c.hits.length+Math.max.apply(null,c.hits.map(function(h){return h.length;}))*0.35;
+  });
+  let syms=cands.filter(function(c){return c.hits.length;});
+  if(syms.some(function(c){return c.sym.i==='ascend';}))syms=syms.filter(function(c){return c.sym.i!=='sky';});
+  syms.sort(function(x,y){return (y.score-x.score)||(y.sym.n.length-x.sym.n.length)||(x.idx-y.idx);});
+  const cues={};
+  ['light','outcome','place','emotion','body','dir','move','scale'].forEach(function(k){cues[k]=cueOf(k,nt);});
+  const acts={};
+  ACT.forEach(function(tr){ if(tr[1].some(function(st){return nt.indexOf(st)>=0;}))acts[tr[0]]=true; });
+  ACT.forEach(function(tr){
+    if(!acts[tr[0]])return;
+    if(syms.some(function(c){return c.sym.i===tr[2];}))return;
+    if(tr[0]==='fly'&&syms.some(function(c){return ['bird','butterfly','dragon','bee','spider'].indexOf(c.sym.i)>=0;}))return;
+    const s=S.filter(function(x){return x.i===tr[2];})[0];
+    if(!s)return;
+    syms.push({sym:s,idx:999,hits:[],longest:'',score:0.6,derived:true});
+  });
+  syms.sort(function(x,y){return (y.score-x.score)||(x.idx-y.idx);});
+  const top=syms.slice(0,3).map(function(c){
+    const o={}; for(const k in c.sym)o[k]=c.sym[k];
+    o.hit=c.longest||''; o.derived=!!c.derived; return o;
+  });
+  const reads=[];
+  top.forEach(function(s){reads.push(s.e+' '+s.n);});
+  ['light','outcome','place','emotion','body','dir','move','scale'].forEach(function(k){
+    if(cues[k]&&CLAB[k][cues[k]])reads.push(CLAB[k][cues[k]]);
+  });
+  return {raw:text,nt:nt,syms:top,reads:reads,acts:acts,light:cues.light,outcome:cues.outcome,
+    place:cues.place,emotion:cues.emotion,body:cues.body,dir:cues.dir,move:cues.move,scale:cues.scale};
+}
+
+/* ---------- 계산 ---------- */
+function organScore(list){
+  const sc={gan:0,sim:0,bi:0,pye:0,sin:0};
+  function addw(w,f){
+    if(!w)return;
+    Object.keys(w).forEach(function(k){ if(sc[k]!==undefined)sc[k]+=w[k]*(f||1); });
+  }
+  return {sc:sc,addw:addw};
+}
+function computeText(a){
+  const seed='text~'+a.nt;
+  if(!a.syms.length)return fallbackResult(a,seed);
+  const p=a.syms[0], secs=a.syms.slice(1);
+  const os=organScore(), sc=os.sc, addw=os.addw;
+  addw(p.o,1); secs.forEach(function(s){addw(s.o,0.5);});
+  addw(EMO_W[a.emotion]); addw(BODY_W[a.body]);
+  addw(CTX_W[a.light]); addw(CTX_W[a.outcome]); addw(CTX_W[a.place]);
+  Object.keys(CUE_W).forEach(function(k){ if(a[k]&&CUE_W[k][a[k]])addw(CUE_W[k][a[k]]); });
+  let primary=ORG_ORDER[0];
+  ORG_ORDER.forEach(function(k){if(sc[k]>sc[primary])primary=k;});
+  const max=Math.max(1,...ORG_ORDER.map(function(k){return sc[k];}));
+  let score=p.t+secs.reduce(function(s,x){return s+x.t*0.5;},0);
+  score+=OUT_T[a.outcome]||0; score+=LIGHT_T[a.light]||0;
+  score+=EMO_T[a.emotion]||0; score+=BODY_T[a.body]||0;
+  let v=score>=1?'gil':'juui';
+  if((['tired','booze'].indexOf(a.body)>=0||['fear','heavy'].indexOf(a.emotion)>=0)&&score<1.5)v='simsin';
+  let gy='比象';
+  if(['fear','heavy','sad'].indexOf(a.emotion)>=0)gy='情溢';
+  else if(a.outcome==='lost'&&p.t>=1)gy='反極';
+  else if(a.dir==='down')gy='體滯';
+  else if((a.light==='clear'&&a.outcome==='got')||a.emotion==='joy'||a.emotion==='calm')gy='直叶';
+  return {mode:'text',a:a,sym:p,syms:a.syms,seed:seed,sc:sc,max:max,primary:primary,score:score,v:v,gy:gy,
+    six:SIX[a.emotion]||'正夢',reads:a.reads};
+}
+function fallbackResult(a,seed){
+  const os=organScore(), sc=os.sc, addw=os.addw;
+  addw(EMO_W[a.emotion]); addw(BODY_W[a.body]);
+  addw(CTX_W[a.light]); addw(CTX_W[a.outcome]); addw(CTX_W[a.place]);
+  Object.keys(CUE_W).forEach(function(k){ if(a[k]&&CUE_W[k][a[k]])addw(CUE_W[k][a[k]]); });
+  if(a.acts.chase)addw({sin:2}); if(a.acts.fall)addw({sin:1,pye:1}); if(a.acts.fly)addw({pye:1});
+  if(a.acts.cry)addw({pye:2}); if(a.acts.laugh)addw({sim:2}); if(a.acts.fight)addw({gan:2});
+  let primary=ORG_ORDER[0];
+  ORG_ORDER.forEach(function(k){if(sc[k]>sc[primary])primary=k;});
+  const max=Math.max(1,...ORG_ORDER.map(function(k){return sc[k];}));
+  let score=(OUT_T[a.outcome]||0)+(LIGHT_T[a.light]||0)+(EMO_T[a.emotion]||0)+(BODY_T[a.body]||0);
+  let v='juui';
+  if(['fear','heavy','sad'].indexOf(a.emotion)>=0||a.body==='tired')v='simsin';
+  else if((a.emotion==='calm'||a.emotion==='joy')&&(a.light==='clear'||a.light===null)&&score>=0.5)v='gil';
+  let gy='比象';
+  if(['fear','heavy','sad'].indexOf(a.emotion)>=0)gy='情溢';
+  else if(a.body==='tired'||a.body==='booze'||a.dir==='down'||a.acts.fall)gy='體滯';
+  else if(a.light==='dark'||a.light==='hazy')gy='邪寓';
+  return {mode:'text',none:true,a:a,sym:null,syms:[],seed:seed,sc:sc,max:max,primary:primary,score:score,v:v,gy:gy,
+    six:SIX[a.emotion]||'正夢',reads:a.reads};
+}
+
+/* ---------- 모드 ---------- */
+function josa(w,a,b){
+  const ch=w.charCodeAt(w.length-1);
+  if(ch<0xAC00||ch>0xD7A3)return b;
+  return ((ch-0xAC00)%28===0)?b:a;
+}
+function esc(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function pairLine(p,s,a){
+  const key=p.i+'|'+s.i;
+  let t=PAIR[key]||('「'+p.n+'」'+josa(p.n,'은','는')+' '+CATPH[p.c]+'에서 온 상징, 「'+s.n+'」'+josa(s.n,'은','는')+' '+CATPH[s.c]+'에서 온 상징입니다. 한 장면에 둘이 겹쳤으니, 어느 하나로 단정하지 않고 두 결이 만나는 자리로 읽습니다.');
+  if(key==='turtle|water'&&a.light==='clear')t+=' 물이 맑았다면 「夢林玄解」의 「大水澄清，大吉」 쪽에 가깝습니다.';
+  return t;
+}
+function renderLive(){
+  const ta=$('#dreamText');
+  const t=ta.value;
+  state.text=t;
+  const n=t.trim().length;
+  $('#counter').textContent=n+'자 · 4자부터 풀이합니다';
+  const a=analyze(t);
+  const live=$('#liveTok');
+  if(!n){live.innerHTML='<span class="livetip">문장을 적으면 읽은 단어가 여기에 뜹니다.</span>';}
+  else if(!a.reads.length){live.innerHTML='<span class="livetip">아직 읽은 상징이 없습니다. 상황이나 기분을 조금 더 적어 보세요.</span>';}
+  else{live.innerHTML=a.reads.map(function(x,i){return '<span class="tag'+(i<a.syms.length?' rd':'')+'">'+x+'</span>';}).join('');}
+  if(state.mode==='text'){
+    $('#goBtn').textContent='내 문장으로 풀이';
+    $('#goBtn').disabled=n<4;
+    if(n<4)$('#picked').textContent='꿈을 문장으로 적어 주세요';
+    else if(a.syms.length){
+      const main=a.syms.map(function(s){return s.e+' '+s.n;}).join(' · ');
+      const cues=a.reads.slice(a.syms.length,3);
+      $('#picked').innerHTML='<b>'+main+'</b>'+(cues.length?' · '+cues.join(' · '):'');
+    }else $('#picked').textContent='읽은 상징은 없지만 결로 풀이합니다';
+  }
+}
+function syncCtaPick(){
+  $('#goBtn').textContent='꿈 풀이 보기';
+  $('#goBtn').disabled=!state.sym;
+  if(state.sym)$('#picked').innerHTML='<b>'+state.sym.e+' '+state.sym.n+'</b> · 아래에서 상황을 이어 고르세요';
+  else $('#picked').textContent='소재를 고르면 풀이할 수 있습니다';
+}
+function setMode(m){
+  state.mode=m;
+  $$('.mode').forEach(function(b){b.setAttribute('aria-selected',b.dataset.mode===m);});
+  $('#textMode').hidden=m!=='text';
+  $('#pickMode').hidden=m!=='pick';
+  if(m==='text'){renderLive();}
+  else{syncCtaPick();}
+}
+function goText(){
+  const t=state.text.trim();
+  if(t.length<4)return;
+  renderResult(computeText(analyze(t)));
+  document.getElementById('form').style.display='none';
+  document.getElementById('result').classList.add('show');
+  $('#backBtn').hidden=false;
+  $('#cta').classList.remove('show');
+  window.scrollTo(0,0);
+}
+function back(clear){
+  document.getElementById('result').classList.remove('show');
+  document.getElementById('result').innerHTML='';
+  document.getElementById('form').style.display='block';
+  $('#backBtn').hidden=true;
+  $('#cta').classList.add('show');
+  if(clear){
+    state.sym=null;state.light=null;state.outcome=null;state.place=null;state.emotion=null;state.body=null;
+    state.text='';
+    const ta=$('#dreamText'); if(ta)ta.value='';
+    syncGroups();renderSyms();
+  }
+  if(state.mode==='text'){
+    renderLive();
+    if(clear){const el=document.getElementById('textMode');setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});},60);}
+    else window.scrollTo(0,0);
+  }else{
+    syncCtaPick();
+    if(clear){const el=document.getElementById('s1');setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});},60);}
+    else window.scrollTo(0,0);
+  }
+}
+function suggestSym(id){
+  const s=S.filter(function(x){return x.i===id;})[0];
+  if(!s)return;
+  const a=analyze(state.text||'');
+  back(true);
+  state.sym=s;
+  state.light=a.light; state.outcome=a.outcome; state.place=a.place;
+  state.emotion=a.emotion; state.body=a.body;
+  setMode('pick');
+  renderSyms(); syncGroups(); syncCtaPick();
+  const el=document.getElementById('s2');
+  setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});},80);
+}
+</script>
+<script>
+/* ==== 결과 렌더 (2모드) ==== */
+/* ==== 한자 음독 · 병기 도우미 ==== */
+const HJ='一丁三上下不丑丘丙並中主之乘乙九事二于五井亡交亥亮人什仗伏佛作來侶信倒倫傷傾僧兄兆兇先光兒入內兩公六兵具再凉凶出刀分刑初利到刺則劍力加動化匿十升午占卯卷卻原厥厲及反取口可台叶合吉同吹周命和咬哭啼善喜喪嘉嘶器噬四囹圄圈園圖土地坐垣城執堂塚墓墜墮墳壞壟壬外多夢大天夫失奇奏契好如妖妻姤姻娠娶婚子孕字宅宇安官客宮家寅富寓實寶寺射將尊小居屋屬山岐岩巢己巳市帆帛帝平床庚府廈廟建弓弟弦弩張彙彝形彼往得從德心忌忽怒思怪恐悅情惡愁感慶憂懷懼戊戌成戰手打把折抱拜拾接揚換損撲擊支改政救敗敢散文斗斬新斷方於族日昆昌明易星景暗更書會月有木未東枕林果枷柱械梳棄棟棺楫極榖樂樑樓樞樹橋歌正武死殺殿母比氣水求江池沐沒河泛波泣注活流浴海涉淫深淵清湖溢溷溺滯滿漸澄澤濁火灼無煙照熱燃燒燔燕燭爭爲父牙牛牢物牽犬狂猛獄獅獸玄玉王玩珍珠理琴瑟甘甚生田甲申畏畜畫當疫疾病癸登發白百盛盜盡盤直相看眺矢石破磨神祿福禮禽穀穿窗章端笑第筆篇築籍米籹粉粟紙紛紜絕經繞羊群羽翰者而聖聚聲聽肉肝肺能脊脫脾腎腰臥臨自至與興舉舌舍舞舟舡船花若茂草莅莊菌落葬蒼蓋蕃藉藏虎虛虺蛇蛛蜘蝴蝶蟢蟲血行衰被裂西見親觀解訟訴詳論變象豬貌貞財貴賊賢赦走起趁足跨路躋身車輔輪辛辰通進運過道達遠邪部酉酒醫釋重金銀錢鏡鐵鑑長門開閣闊關陛陵陷陽隍階險集雌雜雞難雨雪雲雷霜露靈音頭類風飛食飢飲飽首香馬騎驚體高髮鬥鬧鬼魂魄魚鱉鳥鳳鵝鵲麟麵黃黑齒龍龜', HR='일정삼상하불축구병병중주지승을구사이우오정망교해량인십장복불작래려신도륜상경승형조흉선광아입내량공육병구재량흉출도분형초리도자즉검력가동화닉십승오점묘권각원궐려급반취구가대엽합길동취주명화교곡제선희상가시기서사령어권원도토지좌원성집당총묘추타분괴롱임외다몽대천부실기주계호여요처구인신취혼자잉자택우안관객궁가인부우실보사사장존소거옥속산기암소기사시범백제평상경부하묘건궁제현노장휘이형피왕득종덕심기홀노사괴공열정악수감경우회구무술성전수타파절포배습접양환손박격지개정구패감산문두참신단방어족일곤창명이성경암경서회월유목미동침림과가주계소기동관즙극곡락량루추수교가정무사살전모비기수구강지목몰하범파읍주활류욕해섭음심연청호일혼익체만점징택탁화작무연조열연소번연촉쟁위부아우뢰물견견광맹옥사수현옥왕완진주리금슬감심생전갑신외축화당역질병계등발백백성도진반직상간조시석파마신록복례금곡천창장단소제필편축적미여분속지분운절경요양군우한자이성취성청육간폐능척탈비신요와임자지여흥거설사무주항선화약무초리장균락장창개번자장호허훼사주지호접희충혈행쇠피렬서견친관해송소상론변상저모정재귀적현사주기진족과로제신차보륜신진통진운과도달원사부유주의석중금은전경철감장문개각활관폐릉함양황계험집자잡계난우설운뢰상로령음두류풍비식기음포수향마기경체고발투료귀혼백어별조봉아작린면황흑치룡귀';
+const HRD={}; for(let i=0;i<HJ.length;i++)HRD[HJ[i]]=HR[i];
+const HROV={'夢歌樂':'몽가악','卷二':'권2'};
+const IS_HAN=function(c){return /[\u3400-\u9fff\uf900-\ufaff]/.test(c);};
+const DOEUM={'룡':'용','령':'영','례':'예','뢰':'뇌','로':'노','론':'논','래':'내','량':'양','려':'여','력':'역','렬':'열','렴':'염','료':'요','루':'누','류':'유','륙':'육','륜':'윤','률':'율','릉':'능','리':'이','림':'임','립':'입','락':'낙','라':'나'};
+function hanReading(src){
+  let s=String(src==null?'':src);
+  Object.keys(HROV).forEach(function(k){s=s.split(k).join(HROV[k]);});
+  let out='';
+  for(const ch of s){
+    if(HRD[ch]){
+      const rd=HRD[ch];
+      const prev=out.slice(-1);
+      const head=(out===''||prev===' '||',.;:·('.indexOf(prev)>=0);
+      out+=(head&&DOEUM[rd])?DOEUM[rd]:rd;
+    }
+    else if(IS_HAN(ch))out+=ch;
+    else if(ch==='，')out+=', ';
+    else if(ch==='。')out+='. ';
+    else if(ch==='、')out+='·';
+    else if(ch==='；')out+='; ';
+    else if(ch==='：')out+=': ';
+    else out+=ch;
+  }
+  return out.replace(/\s+/g,' ').replace(/\s+([,.;:])/g,'$1').trim();
+}
+function hanOf(src){const s=String(src==null?'':src);let o='';for(const ch of s)if(IS_HAN(ch))o+=ch;return o;}
+function krS(src){const h=hanOf(src);if(!h)return String(src==null?'':src);return hanReading(src)+'\u2060('+src+')';}
+function ann(html){
+  const s=String(html==null?'':html); let out='',txt='',i=0;
+  while(i<s.length){
+    const ch=s[i];
+    if(ch==='<'){const j=s.indexOf('>',i);if(j<0){out+=s.slice(i);break;}out+=s.slice(i,j+1);i=j+1;continue;}
+    if(IS_HAN(ch)){
+      let j=i; while(j<s.length&&IS_HAN(s[j]))j++;
+      const run=s.slice(i,j);
+      if(/[가-힣]\($/.test(txt.slice(-2))&&s[j]===')'){out+=run;txt+=run;i=j;continue;}
+      const rd=hanReading(run)+'\u2060('+run+')';
+      out+=rd; txt+=rd; i=j; continue;
+    }
+    const o2=(ch==='，')?', ':(ch==='。')?'. ':ch;
+    out+=o2; txt+=o2; i++;
+  }
+  return out;
+}
+const EMPH=['새 방향','풀리는','트이는','열리는','막힌 것이','크게 길','길한 뜻','길하게','길하','흉하게','흉하',
+  '재물','말다툼','구설','혼사','벼슬','관계','집안','병','돈','몸','마음','결정','기운','기본 흐름',
+  '창성','뻗는','다툼','정해지지 않은','옮겨 가는','드러나','가려진','무게','귀함','불안','상징','자리','일이'];
+function emph(html,max){
+  const s=String(html==null?'':html); let count=0; max=max||1;
+  return s.split(/(<[^>]*>)/).map(function(seg){
+    if(!seg||seg.charAt(0)==='<'||count>=max)return seg;
+    for(const kw of EMPH){
+      const k=seg.indexOf(kw);
+      if(k>=0){count++;return seg.slice(0,k)+'<strong>'+seg.slice(k,k+kw.length)+'</strong>'+seg.slice(k+kw.length);}
+    }
+    return seg;
+  }).join('');
+}
+function quoteHTML(zh,ko,cap){
+  const rd=hanReading(zh);
+  return '<blockquote class="quote"><div class="zh">'+zh+'</div>'+
+    (rd?'<div class="py">'+rd+'</div>':'')+
+    '<div class="ko">'+ko+'</div>'+
+    '<div class="cap">'+cap+(hanOf(cap)?'<span class="caprd">'+hanReading(cap)+'</span>':'')+'</div></blockquote>';
+}
+
+
+/* ==== 상징별 쉬운 말 해석 (80개) ==== */
+/* easy: 쉽게 풀면 / why: 지금 꾼 진짜 이유 / money·work·people·health: 네 영역 직설
+   keep·avoid: 이번 주 처방 / chance: 잡을 때 / danger: 조심할 사람 */
+const P={
+water:{easy:'돈과 사람이 오가는 길이 트이는 꿈이에요. 막혀 있던 흐름이 다시 움직이기 시작했다는 뜻이에요.',
+ why:'들어오는 돈과 나가는 돈이 자꾸 신경 쓰이는 요즘이었을 거예요. 정리하고 싶은 마음이 꿈에서 물로 나왔어요.',
+ money:'새로 들어온 돈이든 모아 둔 돈이든, 쓸 곳을 먼저 정해 두면 새지 않아요.',
+ work:'미뤄 둔 회신이나 정산을 오늘 정리하면 다음 일이 빨라져요.',
+ people:'도와줄 사람이 먼저 연락해 오는 쪽이에요. 네가 조급하게 손 내밀 필요는 없어요.',
+ health:'몸이 붓거나 자주 피곤하면 물부터 챙기세요. 늦은 밤 물은 한 모금만이에요.',
+ keep:'오늘 통장과 카드값을 한 장에 적어 보세요. 들어온 돈엔 이름표를 붙이고요.',
+ avoid:'확인 안 된 말에 돈 거는 것, 지인 따라 투자하는 것.',
+ chance:'이번 주 초·중반, 미뤄 둔 정산이나 회신에서 답이 와요.',
+ danger:'돈 얘기로 슬쩍 접근하는 지인. 요즘 뭐 벌었냐고 묻는 사람이에요.'},
+sea:{easy:'판이 넓어지는 꿈이에요. 지금 하는 일이 더 큰 무대로 넘어갈 수 있다는 신호예요.',
+ why:'작은 일에 매여 있는데 속으로는 더 큰일을 하고 싶은 마음이 있었어요. 그 답답함이 바다로 나왔어요.',
+ money:'큰돈 결정은 하루 묵히세요. 대신 새 수입원은 작게 시험해 보세요.',
+ work:'판이 큰 제안이나 이직 이야기는 겁내지 말고 조건부터 읽어 보세요.',
+ people:'멀리 있는 사람이 도움을 주는 자리예요. 오랜만에 연락해 보세요.',
+ health:'어깨와 목이 굳어 있기 쉬워요. 자기 전 5분만 펴 주세요.',
+ keep:'이번 주에 큰 제안서 하나를 끝까지 읽어 보세요.',
+ avoid:'규모만 보고 덜컥 계약하는 것.',
+ chance:'이번 주 중반, 오래 미뤄 둔 제안이 다시 떠올라요.',
+ danger:'큰판 벌이자는 말로 사람을 모으는 사람이에요.'},
+river:{easy:'일이 이미 움직이고 있는 꿈이에요. 멈춰 보이던 일도 물밑에서 진행 중이에요.',
+ why:'진전이 없어 보여 답답했던 시기였죠. 그런데 실제로는 서류와 연락이 오가고 있었어요.',
+ money:'고정지출 하나만 끊어도 흐름이 살아나요. 구독부터 확인하세요.',
+ work:'누가 먼저 말을 꺼냈는지, 어디서 시작됐는지 짚어 보세요. 일의 출발점이 보여요.',
+ people:'말다툼이 붙기 쉬운 자리예요. 사실만 남기고 감정은 빼세요.',
+ health:'잠이 얕고 입이 마르기 쉬워요. 카페인은 오후에 끊어 보세요.',
+ keep:'밀린 연락 세 통을 오늘 안에 끝내세요.',
+ avoid:'돈이 오가는 약속을 말로만 정하는 것.',
+ chance:'이번 주 안에 답이 늦어지던 건이 움직여요.',
+ danger:'중간에서 말을 옮기고 다니는 사람이에요.'},
+fire:{easy:'묻혀 있던 성과가 드러나는 꿈이에요. 네가 해 둔 일이 이제 사람들 눈에 보여요.',
+ why:'열심히 했는데 아무도 몰라 줘서 서운했던 일이 있었을 거예요. 그게 불로 올라왔어요.',
+ money:'벌써 들어온 돈보다 앞으로 들어올 돈을 계산해 보세요.',
+ work:'이번 주에 성과 하나를 위에 보고하거나 꺼내 보이세요.',
+ people:'서운했던 사람에게 지금 말하면 풀려요. 미루면 굳어요.',
+ health:'열이 오르거나 입안이 헐기 쉬워요. 물과 잠을 먼저 챙기세요.',
+ keep:'이번 주 회의나 보고 자리에서 네가 한 일을 한 번 말하세요.',
+ avoid:'화난 상태로 메시지나 메일 보내는 것.',
+ chance:'이번 주 초, 묻어 둔 성과를 꺼내면 반응이 와요.',
+ danger:'공은 없이 결정만 하는 윗사람이에요.'},
+firehouse:{easy:'집안이나 몸에 열이 오른 꿈이에요. 불이 난 게 아니라 안에서 뜨거워진 상태예요.',
+ why:'일이 집까지 따라와서 몸이 쉬지 못했을 거예요. 짜증이 가족에게 새고 있지 않나요.',
+ money:'집안 돈 문제는 감이 아니라 숫자로 적어 공유하세요.',
+ work:'일이 몸으로 넘어오고 있는지 먼저 보세요. 야근이 반복되면 선을 그으세요.',
+ people:'가족에게 말투가 세졌다면 오늘 한 번 풀어 주세요.',
+ health:'목과 가슴이 답답하면 창문 열고 5분 숨 쉬세요. 계속되면 병원에 가 보세요.',
+ keep:'오늘 집에 들어가면 가족에게 요즘 힘들다, 한마디 먼저 하세요.',
+ avoid:'가족에게 짜증을 옮기는 대화.',
+ chance:'이번 주말, 집안 얘기를 꺼내면 오히려 풀려요.',
+ danger:'집안일에 계속 숟가락 얹는 사람이에요.'},
+mountain:{easy:'한 단계 올라가는 꿈이에요. 지금 자리보다 조금 높은 자리가 열리고 있어요.',
+ why:'지금 자리에 머물러 있다는 느낌이 있었을 거예요. 성장이 멈춘 듯한 답답함이 산으로 나왔어요.',
+ money:'목표까지 남은 금액을 세어 보면 조급함이 줄어요.',
+ work:'한 단계 위 역할을 한 번 맡아 달라고 말해 보세요. 준비된 사람이 먼저 가요.',
+ people:'윗사람과 거리를 좁힐 때예요. 인사 한 번이 다음 대화를 열어요.',
+ health:'무릎과 허리가 굳기 쉬워요. 계단보다 평지 걷기부터 하세요.',
+ keep:'이번 주에 맡고 싶은 일 하나를 윗사람에게 말하세요.',
+ avoid:'높은 목표를 오늘 다 정하려 드는 것.',
+ chance:'이번 주 중반, 윗사람과 대화할 자리가 생겨요.',
+ danger:'네 몫까지 떠넘기고 공은 가져가는 사람이에요.'},
+tree:{easy:'오래 해 온 일에 뿌리가 내리는 꿈이에요. 지금 쌓는 게 헛되지 않아요.',
+ why:'빨리 결과가 안 나와서 이걸 계속해야 하나 싶었던 시기였죠.',
+ money:'길게 보는 돈에 조금씩 넣기 좋아요. 한 번에 크게 말고요.',
+ work:'경력의 기록을 한 장으로 정리해 두세요. 다음 기회에 그게 무기가 돼요.',
+ people:'오래된 인연에 먼저 연락해 보세요. 끊긴 줄 알았던 사람이 살아 있어요.',
+ health:'다리와 관절이 굳지 않게 가볍게 움직이세요.',
+ keep:'오늘 지난 1년에 한 일을 한 장에 적어 보세요.',
+ avoid:'뿌리부터 다 갈아엎는 결정.',
+ chance:'이번 달 안에 오래된 인맥에서 연락이 와요.',
+ danger:'네 기반을 흔들어 놓는 사람이에요.'},
+flower:{easy:'이름이 드러나는 꿈이에요. 잘한 게 사람들 입에 오르내릴 자리예요.',
+ why:'실력은 있는데 알아봐 주는 사람이 없어서 속상했죠. 그게 꽃으로 피었어요.',
+ money:'작은 성과도 기록으로 남기면 다음 돈이 돼요.',
+ work:'이번 주에 네 이름으로 된 결과물 하나를 남기세요.',
+ people:'칭찬할 사람에게 오늘 바로 말해 주세요. 그게 다음 인연을 만들어요.',
+ health:'얼굴과 피부가 예민해지기 쉬워요. 잠을 먼저 챙기세요.',
+ keep:'오늘 잘한 사람에게 한마디 칭찬을 보내세요.',
+ avoid:'드러내려고 무리하게 자리를 만드는 것.',
+ chance:'이번 주 안에 네 이름이 오르는 자리가 생겨요.',
+ danger:'네 공을 자기 것처럼 말하는 사람이에요.'},
+sun:{easy:'숨겨 둔 일이 밝혀지고 풀리는 꿈이에요. 답답하던 게 사람들 앞에서 정리돼요.',
+ why:'말 못 하고 덮어 둔 일이 있었을 거예요. 그게 계속 마음 한쪽을 누르고 있었죠.',
+ money:'숨은 지출을 밝혀 적으면 새는 돈이 바로 보여요.',
+ work:'계약서 숨은 조항을 꼭 읽으세요. 서명은 그다음이에요.',
+ people:'숨겼던 얘기를 꺼내면 오히려 관계가 편해져요.',
+ health:'눈이 시리고 머리가 무거우면 화면을 줄이세요.',
+ keep:'오늘 계약서나 안내문의 작은 글씨를 한 번 더 읽으세요.',
+ avoid:'조항 확인 없이 서명하는 것.',
+ chance:'이번 주 초, 미뤄 둔 답이 밝은 자리에서 나와요.',
+ danger:'좋은 말로 조항을 넘기려는 사람이에요.'},
+moon:{easy:'혼자 정리하고 마무리하는 꿈이에요. 여럿이 아니라 네가 조용히 끝내야 할 일이 있어요.',
+ why:'낮에는 사람들 사이에서 애쓰느라, 밤에 혼자만의 시간이 필요했던 거예요.',
+ money:'달마다 새는 돈을 한 번 점검하세요. 정기결제가 대표예요.',
+ work:'혼자 할 일은 밤보다 아침이 나아요. 순서만 정해 두세요.',
+ people:'가까운 사람과 조용한 저녁 한 번이 관계를 회복시켜요.',
+ health:'잠이 얕으면 방을 어둡게 하고 화면을 30분 먼저 끄세요.',
+ keep:'오늘 정기결제 목록을 열어 하나만 정리하세요.',
+ avoid:'새는 돈을 그냥 두는 것.',
+ chance:'이번 주 밤, 혼자 정리하면 답이 보여요.',
+ danger:'밤늦게 연락해 판을 흔드는 사람이에요.'},
+star:{easy:'바깥에서 소식이 오는 꿈이에요. 회사 밖, 네 울타리 밖에서 기회가 와요.',
+ why:'지금 자리 안에서만 답을 찾고 있었을 거예요. 밖을 볼 때가 됐다는 신호죠.',
+ money:'공고·청약·지원금 마감일을 적어 두세요. 놓치면 그냥 사라져요.',
+ work:'관가나 공공, 외부 공고를 오늘 훑어보세요.',
+ people:'오랜만인 사람에게 먼저 연락해 보세요. 그쪽에 뭔가 있어요.',
+ health:'잠들기 전 휴대폰을 침대 밖에 두세요.',
+ keep:'오늘 마감 임박한 공고 하나를 찾아 적어 두세요.',
+ avoid:'마감일을 기억에만 맡기는 것.',
+ chance:'이번 주 중, 바깥에서 온 연락이 기회가 돼요.',
+ danger:'네 지원을 대신 알아봐 준다며 정보만 캐는 사람이에요.'},
+sky:{easy:'막힌 게 뚫리는 꿈이에요. 길게 보면 지금보다 훨씬 넓어져요.',
+ why:'답이 안 보여서 하늘만 보는 심정이었죠. 그런데 막힌 건 네 안이 아니라 밖이었어요.',
+ money:'장기 목표와 통장을 연결해 두세요. 목적 없는 돈은 새요.',
+ work:'1년 계획을 한 장으로 적어 보세요. 오늘 결정은 말고요.',
+ people:'못 했던 말을 밝게 꺼내면 관계가 한 단계 올라가요.',
+ health:'가슴이 답답하면 어깨를 펴고 깊게 숨 쉬세요.',
+ keep:'오늘 1년 뒤 목표 하나를 종이에 적으세요.',
+ avoid:'말해야 할 진심을 또 미루는 것.',
+ chance:'이번 주, 막혔던 일이 예상 밖에서 풀려요.',
+ danger:'계속 안 된다고만 말하는 사람이에요.'},
+earth:{easy:'바탕이 바뀌는 꿈이에요. 이사·집·돈의 기본기가 새로 잡히는 자리예요.',
+ why:'지금 사는 자리나 돈의 바탕이 불안했을 거예요. 그 불안이 땅으로 나왔어요.',
+ money:'비상금 한 칸을 채우면 마음이 확실히 놓여요.',
+ work:'지금 자리에서 뭐가 쌓이는지 한 번 확인하세요.',
+ people:'가족과 사는 규칙을 말로 정해 두세요.',
+ health:'허리와 배를 차게 두지 마세요. 특히 밤에요.',
+ keep:'오늘 비상금 통장에 만 원이라도 넣어 두세요.',
+ avoid:'비상금을 다른 데 쓰는 것.',
+ chance:'이번 달, 집이나 이사 관련 답이 정해져요.',
+ danger:'네 돈의 바탕을 흔들어 놓는 사람이에요.'},
+frost:{easy:'차분히 가라앉는 꿈이에요. 지금은 벌이기보다 정리할 때예요.',
+ why:'머릿속이 복잡해서 아무것도 못 하고 있었죠. 꿈이 잠깐 멈추라고 말해요.',
+ money:'새는 돈을 조용히 막기 좋은 때예요.',
+ work:'아침에 할 일 하나만 정해서 그것부터 끝내세요.',
+ people:'말 줄이고 듣는 날로 정하세요. 오늘은 그게 이득이에요.',
+ health:'목과 코가 건조해지기 쉬워요. 물 한 잔씩 자주 드세요.',
+ keep:'내일 아침 할 일 하나를 오늘 밤에 정해 두세요.',
+ avoid:'말 늘리는 자리에 오래 앉아 있는 것.',
+ chance:'이번 주 아침, 먼저 정리하면 하루가 풀려요.',
+ danger:'말 많은 자리로 끌어들이는 사람이에요.'},
+snow:{easy:'새 자리가 덮여서 정리되는 꿈이에요. 조용히 준비하면 자리가 열려요.',
+ why:'바뀌고 싶은데 아직 아무 일도 안 일어나서 조급했을 거예요.',
+ money:'안 쓰는 구독을 해지하세요. 그게 바로 돈이에요.',
+ work:'새 자리 제안은 받아서 읽어 두세요. 바로 결정은 말고요.',
+ people:'서운한 마음을 덮지 말고 꺼내세요. 덮으면 굳어요.',
+ health:'손발이 차면 잘 때 양말을 챙기세요.',
+ keep:'오늘 안 쓰는 구독 하나를 해지하세요.',
+ avoid:'서운한 마음을 웃으며 덮는 것.',
+ chance:'이번 주 중, 새 자리 이야기가 들어와요.',
+ danger:'아무 일도 안 일어난다며 조급하게 만드는 사람이에요.'},
+well:{easy:'멀리서 소식이 오는 꿈이에요. 네가 판 우물에서 답이 나와요.',
+ why:'계속 물어보고 싶었는데 참고 있었죠. 그 답이 이제 오는 자리예요.',
+ money:'연금이나 적립처럼 먼 돈을 확인하세요.',
+ work:'깊게 물어볼 사람 한 명을 정해 두세요.',
+ people:'먼 곳의 사람에게 먼저 연락해 보세요.',
+ health:'물은 자주, 밤에는 적게 드세요.',
+ keep:'오늘 미뤄 둔 답장 하나를 보내세요.',
+ avoid:'깊은 이야기를 아무에게나 꺼내는 것.',
+ chance:'이번 주 안, 멀리서 답이 와요.',
+ danger:'소문만 들고 오는 사람이에요.'},
+light:{easy:'네가 한 일이 밝은 자리에서 인정받는 꿈이에요.',
+ why:'잘하고도 티를 안 냈던 시간이 길었죠. 이제 보여 줄 때예요.',
+ money:'숨은 지출을 밝혀 적으면 바로 잡혀요.',
+ work:'이번 주에 성과를 문서로 남겨 보고하세요.',
+ people:'숨긴 마음을 드러내면 관계가 가까워져요.',
+ health:'눈이 부시고 피로하면 화면 밝기를 낮추세요.',
+ keep:'오늘 네가 한 일 세 가지를 적어 두세요.',
+ avoid:'숨긴 마음을 계속 감추는 것.',
+ chance:'이번 주, 묻힌 성과가 드러나요.',
+ danger:'네 성과를 흐리는 사람이에요.'},
+
+snake:{easy:'얽혀 있던 게 풀리는 꿈이에요. 다만 말이 오가는 자리에서는 한 발 물러서야 해요.',
+ why:'누군가와의 일이 정리 안 된 채로 남아 있었죠. 그게 뱀으로 나왔어요.',
+ money:'작은 손실은 빨리 끊으세요. 붙들면 더 커져요.',
+ work:'말로 인한 오해가 생기기 쉬워요. 구두 대신 메모로 남기세요.',
+ people:'험담 도는 자리에서 빠지세요. 끼면 네 이름이 남아요.',
+ health:'잠이 얕고 놀란 마음이 남아 있으면 자기 전에 한 줄 적으세요.',
+ keep:'오늘 정리 안 된 일 하나를 문서로 남기세요.',
+ avoid:'말이 오가는 자리에 끼어들어 한마디 보태는 것.',
+ chance:'이번 주 중, 얽힌 일이 의외로 쉽게 풀려요.',
+ danger:'말을 옮기고 다니는 사람이에요.'},
+dragon:{easy:'큰 자리가 열리는 꿈이에요. 다만 사람과 부딪히면 다툼이 돼요.',
+ why:'기회가 눈앞에 있는데 겁이 나서 못 잡고 있었죠.',
+ money:'큰 결정은 하루 묵히세요. 그 하루가 사고를 막아요.',
+ work:'큰 제안을 피하지 말고 받아 보세요. 조건은 확인하고요.',
+ people:'힘 있는 사람에게 먼저 인사하세요. 그 한 번이 길을 열어요.',
+ health:'목과 어깨가 굳지 않게 스트레칭하세요.',
+ keep:'이번 주에 미뤄 둔 큰 제안 하나에 답하세요.',
+ avoid:'큰 결정을 그날 바로 내리는 것.',
+ chance:'이번 주 초·중, 큰 자리 이야기가 와요.',
+ danger:'큰소리만 치고 책임은 안 지는 사람이에요.'},
+tiger:{easy:'힘이 붙는 꿈이에요. 밀어붙여야 하는 일이 있어요.',
+ why:'참고만 있던 일이 있었죠. 더는 못 참겠다는 마음이 호랑이로 나왔어요.',
+ money:'큰 지출은 하루 묵혀 결정하세요.',
+ work:'아침에 가장 중요한 일 하나를 힘 있게 시작하세요.',
+ people:'세게 나오는 사람에게는 거리를 두세요. 맞받으면 지쳐요.',
+ health:'혈압이나 두통이 신경 쓰이면 무리한 일정부터 줄이세요.',
+ keep:'오늘 미뤄 둔 요구 하나를 분명히 말하세요.',
+ avoid:'충동으로 큰 지출을 결정하는 것.',
+ chance:'이번 주, 밀어붙이던 일이 통하는 자리가 와요.',
+ danger:'감정으로 사람을 몰아붙이는 사람이에요.'},
+dog:{easy:'사람이 오는 꿈이에요. 귀한 손님이나 도와줄 사람이 붙어요.',
+ why:'누가 내 편인지 확인하고 싶었던 시기였죠. 그 마음이 개로 나왔어요.',
+ money:'보증이나 대출 부탁은 정중히 거절하세요. 관계보다 돈이 먼저예요.',
+ work:'동료와의 약속은 문서로 남기세요.',
+ people:'믿는 사람에게 서운한 게 있으면 사실만 말하세요.',
+ health:'잠을 몰아서 자지 말고 시간을 조금 당기세요.',
+ keep:'오늘 고마운 사람에게 짧게 안부를 보내세요.',
+ avoid:'보증이나 대출 부탁을 흔쾌히 받아 주는 것.',
+ chance:'이번 주, 오래된 인연이 도움을 주러 와요.',
+ danger:'충성한다며 네 사생활까지 캐는 사람이에요.'},
+horse:{easy:'빠르게 움직이는 꿈이에요. 미뤄 둔 일이 속도를 내요.',
+ why:'답장도 결정도 다 밀려 있었죠. 그 답답함이 말로 나왔어요.',
+ money:'송금 전에 받는 사람과 금액을 한 번 더 확인하세요.',
+ work:'미뤄 둔 답장과 보고를 오늘 다 끝내세요.',
+ people:'연락 온 사람에게 바로 답하세요. 늦으면 기회가 넘어가요.',
+ health:'다리가 붓거나 뻐근하면 한 시간마다 일어나세요.',
+ keep:'오늘 밀린 답장 세 개를 지금 보내세요.',
+ avoid:'확인 없이 송금하는 것.',
+ chance:'이번 주 초, 미뤄 둔 일이 한꺼번에 풀려요.',
+ danger:'재촉만 하고 책임은 안 지는 사람이에요.'},
+cow:{easy:'묵묵히 쌓은 게 바탕이 되는 꿈이에요. 소처럼 해 온 일이 값을 해요.',
+ why:'티 안 나게 일만 해 왔죠. 그게 쌓이고 있다는 신호예요.',
+ money:'고정 수입의 바탕을 점검하세요. 통장 하나로 정리해도 좋아요.',
+ work:'해 온 일을 정리해서 보여 주면 평가가 달라져요.',
+ people:'가족 몫의 시간을 먼저 잡으세요.',
+ health:'소화가 더부룩하면 저녁을 가볍게 하세요.',
+ keep:'오늘 네가 쌓은 일 목록을 한 장으로 만들어 두세요.',
+ avoid:'가족 시간을 일로 밀어내는 것.',
+ chance:'이번 주, 묵묵히 한 일이 인정받아요.',
+ danger:'네 일을 당연하게 여기는 사람이에요.'},
+pig:{easy:'무거워진 자리에서 벗어나는 꿈이에요. 지금은 덜어낼 때예요.',
+ why:'먹고 쌓는 데만 신경이 쏠려 있었죠. 그 무게가 꿈으로 나왔어요.',
+ money:'먹고 쓰는 돈의 균형을 보세요. 배달과 간식이 대표예요.',
+ work:'눈치 보는 자리에서 빠져나오세요. 그게 일의 효율이에요.',
+ people:'무리한 부탁은 정중히 자르세요.',
+ health:'야식과 늦은 술을 며칠만 끊어 보세요.',
+ keep:'오늘 무리한 부탁 하나를 정중히 거절하세요.',
+ avoid:'웃으면서 다 떠안는 것.',
+ chance:'이번 주, 덜어내면 바로 편해져요.',
+ danger:'부탁만 하고 갚지 않는 사람이에요.'},
+chicken:{easy:'경사가 오는 꿈이에요. 좋은 소식이 아침에 붙어요.',
+ why:'좋은 일이 생겨도 혼자만 알고 있었죠. 알릴 때가 됐어요.',
+ money:'아침에 지출 앱을 한 번 열어 보세요. 하루가 달라져요.',
+ work:'가장 중요한 일 하나를 아침에 끝내세요.',
+ people:'좋은 소식을 먼저 전하면 사람이 붙어요.',
+ health:'아침을 거르지 마세요. 그게 하루를 바꿔요.',
+ keep:'내일 아침, 제일 중요한 일 하나만 먼저 하세요.',
+ avoid:'아침 시간을 확인만 하며 보내는 것.',
+ chance:'이번 주 초, 좋은 소식이 먼저 와요.',
+ danger:'좋은 소식에 김 빼는 사람이에요.'},
+bird:{easy:'먼 소식이 오는 꿈이에요. 다만 갇힌 자리인지 먼저 보세요.',
+ why:'나가고 싶은데 못 나가고 있었죠. 그 마음이 새로 나왔어요.',
+ money:'먼 곳의 기회는 비용까지 계산하세요.',
+ work:'새 공고와 새 소식을 오늘 훑어보세요.',
+ people:'갇힌 관계인지 스스로 물어보세요.',
+ health:'숨이 얕아지기 쉬워요. 창문 열고 크게 숨 쉬세요.',
+ keep:'오늘 관심 있는 공고 하나를 저장해 두세요.',
+ avoid:'계산 없이 먼 곳 기회만 쫓는 것.',
+ chance:'이번 주 중, 바깥에서 연락이 와요.',
+ danger:'네가 나가는 걸 붙잡는 사람이에요.'},
+lion:{easy:'힘을 인정받는 꿈이에요. 자신 있게 나가도 되는 자리예요.',
+ why:'실력은 있는데 자꾸 겸손만 하고 있었죠. 그게 사자로 나왔어요.',
+ money:'큰 목표에 맞는 지출인지 따져 보세요.',
+ work:'발표나 면접처럼 나서는 자리를 하나 만드세요.',
+ people:'자존심 때문에 미룬 사과가 있다면 오늘 하세요.',
+ health:'어깨에 힘이 들어가 있으면 일부러 빼세요.',
+ keep:'이번 주에 네가 나서는 자리 하나를 잡으세요.',
+ avoid:'자존심에 사과를 미루는 것.',
+ chance:'이번 주, 나서면 인정받는 자리가 와요.',
+ danger:'네 자신감을 깎아 내리려는 사람이에요.'},
+sheep:{easy:'사람 복이 붙는 꿈이에요. 좋은 사람이 곁에 머물러요.',
+ why:'혼자 감당하느라 누구에게도 기대지 못했죠.',
+ money:'생활비를 무리 없이 조정할 때예요.',
+ work:'함께 하는 일에서 네 몫을 분명히 하세요.',
+ people:'좋은 사람 곁에 머무는 시간을 늘리세요.',
+ health:'소화와 잠을 함께 챙기세요. 무리한 다이어트는 금물이에요.',
+ keep:'오늘 고마운 사람에게 그 마음을 말로 전하세요.',
+ avoid:'좋은 사람 곁을 서둘러 떠나는 것.',
+ chance:'이번 주, 사람을 통해 좋은 소식이 와요.',
+ danger:'네 몫만 가져가는 사람이에요.'},
+turtle:{easy:'오래 끌던 일에 드디어 결과가 붙는 꿈이에요. 늦은 게 아니라 지금 오는 거예요.',
+ why:'결과가 안 나와서 이제 그만둘까 하던 참이었죠. 꿈은 아직 끝이 아니라고 말해요.',
+ money:'느리지만 확실한 적립을 이어가세요.',
+ work:'이번 주에 미뤄 둔 제안이나 계약을 다시 꺼내세요.',
+ people:'급하게 재촉하지 마세요. 상대 속도가 따로 있어요.',
+ health:'무릎과 허리를 아끼세요. 갑자기 많이 걷지 말고요.',
+ keep:'오늘 미뤄 둔 제안서나 연락 하나를 다시 보내세요.',
+ avoid:'며칠 안에 답이 없다고 성급히 접는 것.',
+ chance:'이번 주 중반, 오래 걸리던 일에 답이 와요.',
+ danger:'빨리 결론 내라고 다그치는 사람이에요.'},
+fish:{easy:'물 밖으로 나온 자리가 보이는 꿈이에요. 지금 자리가 안 맞을 수 있어요.',
+ why:'익숙한 곳인데 왜인지 답답했죠. 몸이 먼저 알아챈 거예요.',
+ money:'작은 이익에 흔들리지 마세요. 크게 잃는 길이에요.',
+ work:'지금 하는 일이 네 강점과 맞는지 한 번 보세요.',
+ people:'말이 통하는 사람과 길게 이야기해 보세요. 답이 거기 있어요.',
+ health:'입이 마르고 피부가 건조하면 물을 자주 드세요.',
+ keep:'오늘 요즘 하는 일 중 하나를 계속할지 적어 보세요.',
+ avoid:'안 맞는 자리에 그대로 머무는 것.',
+ chance:'이번 주, 말이 통하는 사람에게서 답이 와요.',
+ danger:'작은 이익으로 꼬드기는 사람이에요.'},
+spider:{easy:'얽힌 실을 푸는 꿈이에요. 하나만 풀면 줄줄이 풀려요.',
+ why:'일도 관계도 서로 엮여서 어디부터 손대야 할지 모르는 상태였죠.',
+ money:'돈이 오가는 구설에 끼지 마세요.',
+ work:'얽힌 업무 한 가닥을 오늘 끊으세요.',
+ people:'오해는 한 번에 풀려 하지 말고 하나씩 푸세요.',
+ health:'어지럽거나 머리가 무거우면 화면을 멀리하세요.',
+ keep:'오늘 가장 얽힌 일 하나만 골라 정리하세요.',
+ avoid:'돈이 오가는 말다툼에 끼는 것.',
+ chance:'이번 주, 얽힌 일 하나가 풀리면 나머지도 풀려요.',
+ danger:'말을 부풀려 옮기는 사람이에요.'}
+,toothfall:{easy:'말이나 관계에서 뭔가 빠져나간 꿈이에요. 잃은 것만 세지 말고 남은 걸 보세요.',
+ why:'하고 싶은 말을 참고 있었죠. 그게 이로 나왔어요.',
+ money:'부탁받은 돈 문제엔 선을 그으세요.',
+ work:'말 한마디로 손해 보기 쉬워요. 메일은 한 번 더 읽고 보내세요.',
+ people:'서운함을 삼키지 말고 그 자리에서 말하세요.',
+ health:'치아나 잇몸이 신경 쓰이면 치과에서 한 번 보세요.',
+ keep:'오늘 참았던 말 하나를 정중하게 꺼내세요.',
+ avoid:'서운함을 삼키고 웃어넘기는 것.',
+ chance:'이번 주, 참았던 말을 꺼내면 관계가 오히려 가까워져요.',
+ danger:'네 말을 다른 뜻으로 옮기는 사람이에요.'},
+toothnew:{easy:'새로 채워지는 꿈이에요. 잃은 자리에 새것이 들어와요.',
+ why:'바뀌어야 하는데 못 바꾸고 있었죠. 이제 자리가 나요.',
+ money:'새 수입원은 작게 시험해 보세요.',
+ work:'새로 배운 걸 업무에 한 번 붙여 보세요.',
+ people:'새로 가까워진 사람과는 천천히 가세요.',
+ health:'이가 시리면 찬 음료를 잠깐 줄여 보세요.',
+ keep:'오늘 배운 것 하나를 일에 써 보세요.',
+ avoid:'새 관계를 급하게 정하는 것.',
+ chance:'이번 주, 새 일이 들어올 자리가 생겨요.',
+ danger:'새 일에 무리하게 돈을 걸라고 하는 사람이에요.'},
+hairfall:{easy:'근심이 많은 꿈이에요. 빠지는 게 아니라 쌓인 걸 덜어낼 때예요.',
+ why:'해야 할 일이 많아서 머리가 복잡했죠. 잠도 얕았을 거예요.',
+ money:'새는 돈을 하나 막으세요. 그게 제일 빠른 회복이에요.',
+ work:'할 일 목록에서 하나를 지우세요. 더하기보다 빼기예요.',
+ people:'근심을 한 사람에게 털어놓으세요. 혼자 붙들면 커져요.',
+ health:'잠과 단백질을 챙기세요. 탈모가 갑자기 심해지면 병원에 가 보세요.',
+ keep:'오늘 할 일 목록에서 하나를 지우세요.',
+ avoid:'근심을 혼자 오래 붙드는 것.',
+ chance:'이번 주, 하나 덜어내면 편해져요.',
+ danger:'걱정만 더해 주는 사람이에요.'},
+hairlong:{easy:'시간이 붙는 꿈이에요. 길게 보면 네 쪽이 유리해요.',
+ why:'빨리 성과를 내야 한다는 압박이 있었죠.',
+ money:'장기 자산에 시간을 두세요. 급한 돈과 섞지 말고요.',
+ work:'경력의 길이를 다시 세어 보세요.',
+ people:'오래된 관계에 시간을 쓰세요. 그게 자산이에요.',
+ health:'머리와 목을 차게 두지 마세요.',
+ keep:'오늘 5년 뒤의 나를 한 줄로 적어 보세요.',
+ avoid:'오래된 관계를 확인 없이 끊는 것.',
+ chance:'이번 달, 오래 해 온 일이 힘을 발휘해요.',
+ danger:'급하게 성과를 재촉하는 사람이에요.'},
+mirror:{easy:'내 모습을 마주하는 꿈이에요. 남의 말 말고 내 상태를 보라는 뜻이에요.',
+ why:'누가 나를 어떻게 보는지에 신경이 쏠려 있었죠.',
+ money:'재정 상태를 그대로 적어 보세요. 숨기면 더 무서워요.',
+ work:'평가를 남의 말로 확인하지 마세요.',
+ people:'관계 속 내 모습을 한 번 돌아보세요.',
+ health:'얼굴이 붓거나 피곤해 보이면 잠부터 챙기세요.',
+ keep:'오늘 통장 잔고를 그대로 적어 보세요.',
+ avoid:'내 평가를 남의 말로 확인하는 것.',
+ chance:'이번 주, 내 상태를 인정하면 길이 보여요.',
+ danger:'네 흠만 자꾸 짚는 사람이에요.'},
+bugs:{easy:'쌓인 게 빠져나가는 꿈이에요. 더러운 게 아니라 청소되는 중이에요.',
+ why:'미뤄 둔 일이 머릿속에 벌레처럼 남아 있었죠.',
+ money:'새는 돈을 찾아 막으세요. 구독과 수수료가 대표예요.',
+ work:'쌓인 일 하나를 꺼내 처리하세요.',
+ people:'오래된 오해를 꺼내 정리하세요.',
+ health:'피부가 가렵거나 배가 불편하면 잠과 물을 챙기세요.',
+ keep:'오늘 미뤄 둔 서류 하나를 처리하세요.',
+ avoid:'숨은 지출을 그냥 두는 것.',
+ chance:'이번 주, 미뤄 둔 일이 하나씩 정리돼요.',
+ danger:'일을 쌓아 두고 남에게 미루는 사람이에요.'},
+sick:{easy:'몸이 보낸 신호가 꿈으로 나온 거예요. 조심하라는 뜻이지 나쁜 예고가 아니에요.',
+ why:'잠이 부족하거나 일정이 빡빡했죠. 몸이 먼저 말한 거예요.',
+ money:'병원비와 보험을 한 번 점검하세요.',
+ work:'무리한 일정 하나를 이번 주에 줄이세요.',
+ people:'아픈 사람에게 먼저 연락해 보세요. 관계가 회복돼요.',
+ health:'열이나 통증이 이어지면 미루지 말고 병원에 가세요.',
+ keep:'오늘 잠을 30분 일찍 자세요.',
+ avoid:'몸 상태를 미루고 약속을 잡는 것.',
+ chance:'이번 주, 하루만 일찍 자면 판단이 살아나요.',
+ danger:'무리하게 일정을 잡는 사람이에요.'},
+
+deadfamily:{easy:'그리움이 만든 꿈이에요. 나쁜 뜻이 아니라 마음이 정리되는 자리예요.',
+ why:'보고 싶은 마음을 오래 참았죠. 그 마음이 꿈으로 온 거예요.',
+ money:'오래된 부채가 있다면 정리 계획을 세우세요.',
+ work:'끊긴 일을 다시 잇기 좋아요.',
+ people:'돌아가신 분 이야기를 편하게 나눠 보세요.',
+ health:'잠들기 전 마음을 가라앉히세요. 따뜻한 차 한 잔이면 충분해요.',
+ keep:'오늘 그분 생각이 나면 한 줄 적어 두세요.',
+ avoid:'그리움을 붙들고 밤을 새는 것.',
+ chance:'이번 주, 마음이 정리되면 일도 풀려요.',
+ danger:'과거만 붙들고 앞으로 못 가게 하는 사람이에요.'},
+ancestor:{easy:'뿌리를 다시 보는 꿈이에요. 집안일이나 기본을 점검하라는 뜻이에요.',
+ why:'집안일이나 부모님 걱정이 마음에 걸려 있었죠.',
+ money:'집안 돈의 흐름을 한 번 정리하세요.',
+ work:'기본으로 돌아가 점검하세요. 서류와 계약이 대표예요.',
+ people:'부모님이나 어른께 먼저 안부를 전하세요.',
+ health:'허리와 무릎을 아끼세요. 무리한 청소는 금물이에요.',
+ keep:'오늘 부모님이나 어른께 안부 전화를 하세요.',
+ avoid:'부모님 안부를 다음으로 미루는 것.',
+ chance:'이번 주, 집안일이 정리되면 마음이 놓여요.',
+ danger:'집안일을 자꾸 키우는 사람이에요.'},
+family:{easy:'가족과의 온도가 보이는 꿈이에요. 가까운 사람과의 거리를 재는 자리예요.',
+ why:'가족에게 서운한 게 있는데 말을 못 했죠.',
+ money:'가족 돈 문제는 말이 아니라 문서로 남기세요.',
+ work:'가족과 일 사이의 경계를 정하세요.',
+ people:'오래된 서운함을 오늘 한 번에 말하세요. 쌓이면 굳어요.',
+ health:'가족과 같은 리듬으로 자고 먹는 게 회복에 좋아요.',
+ keep:'오늘 가족에게 서운했던 일 하나를 말로 꺼내세요.',
+ avoid:'가족 돈 문제를 말로만 넘기는 것.',
+ chance:'이번 주, 가족과 대화하면 풀려요.',
+ danger:'가족 사이를 부추기는 사람이에요.'},
+monk:{easy:'마음을 낮추는 꿈이에요. 도움은 가까운 곳에서 와요.',
+ why:'누군가에게 기대고 싶은데 못 그랬죠.',
+ money:'후원이나 종교 지출은 확인하고 줄이세요.',
+ work:'마음을 낮추면 일이 풀려요. 고집을 한 번 내려놓으세요.',
+ people:'용서할 사람 한 명을 정해 보세요.',
+ health:'조용한 시간 10분이 잠에 도움이 돼요.',
+ keep:'오늘 10분 조용히 앉아 숨만 세어 보세요.',
+ avoid:'확인 없이 후원이나 지출을 늘리는 것.',
+ chance:'이번 주, 도움을 주는 사람이 나타나요.',
+ danger:'종교나 신앙으로 압박하는 사람이에요.'},
+noble:{easy:'귀인이 붙는 꿈이에요. 도와줄 사람이 이미 가까이 있어요.',
+ why:'혼자 해결하려고 했죠. 도움을 청하는 게 어색했을 거예요.',
+ money:'멘토의 조언은 돈 문제에도 그대로 써먹을 수 있어요.',
+ work:'도움을 줄 사람에게 먼저 연락하세요.',
+ people:'귀한 인연에 고맙다는 말을 전하세요.',
+ health:'긴장으로 어깨가 굳어 있으면 펴 주세요.',
+ keep:'오늘 도움을 줄 만한 사람 한 명에게 연락하세요.',
+ avoid:'조언을 듣고도 혼자 결정하는 것.',
+ chance:'이번 주, 윗사람의 도움이 들어와요.',
+ danger:'도움인 척하며 빚을 만드는 사람이에요.'},
+baby:{easy:'새로 드는 게 생기는 꿈이에요. 자리 하나가 늘어나는 자리예요.',
+ why:'새로 시작하고 싶은 마음이 있었죠.',
+ money:'새 계획에 쓸 돈은 한도부터 정하세요.',
+ work:'새로 시작할 일 하나를 정하세요.',
+ people:'새 관계에 마음을 조금 열어 보세요.',
+ health:'잠을 챙기세요. 새 일은 체력에서 나와요.',
+ keep:'오늘 새로 해 볼 일 하나를 적으세요.',
+ avoid:'새 일에 돈을 크게 거는 것.',
+ chance:'이번 주, 새 시작이 들어와요.',
+ danger:'새 일에 겁만 주는 사람이에요.'},
+pregnant:{easy:'기다리던 게 자리를 잡는 꿈이에요. 결과가 곧 모습을 드러내요.',
+ why:'결과가 안 나와서 마음 졸였죠. 그 마음이 꿈으로 왔어요.',
+ money:'새 계획에 돈을 미리 배분해 두세요.',
+ work:'기다리는 결과를 미리 준비해 두세요. 서류까지요.',
+ people:'새 사람과의 관계는 천천히 가세요.',
+ health:'몸을 차게 두지 말고 잠을 넉넉히 자세요.',
+ keep:'오늘 기다리는 일의 다음 단계를 하나 준비하세요.',
+ avoid:'계획을 무리하게 앞당기는 것.',
+ chance:'이번 달, 기다리던 답이 와요.',
+ danger:'결과를 자꾸 들춰보게 만드는 사람이에요.'},
+marriage:{easy:'맺어지는 꿈이에요. 혼사뿐 아니라 계약과 협업에도 붙는 자리예요.',
+ why:'관계를 다음 단계로 올릴지 고민하고 있었죠.',
+ money:'공동 지출의 규칙을 정해 두세요.',
+ work:'협업이나 계약 조건을 문서로 남기세요.',
+ people:'관계의 다음 단계를 말로 꺼내 보세요.',
+ health:'잠자는 시간을 맞추면 관계도 편해져요.',
+ keep:'오늘 함께 하는 일의 조건 하나를 말로 정하세요.',
+ avoid:'관계의 다음 단계를 얼버무리는 것.',
+ chance:'이번 주, 맺어지는 이야기가 구체화돼요.',
+ danger:'관계를 흔드는 제삼자예요.'},
+
+money:{easy:'돈이 오가는 자리가 보이는 꿈이에요. 주는 쪽이 길해요.',
+ why:'돈 걱정이 머리에서 떠나지 않았죠. 쓸 데가 많았을 거예요.',
+ money:'들어온 돈의 목적을 먼저 정하세요. 그러면 새지 않아요.',
+ work:'성과에 값을 매겨 보세요. 그게 다음 협상의 기준이에요.',
+ people:'돈 이야기를 숨기면 오해가 커져요. 사실만 말하세요.',
+ health:'돈 걱정으로 잠을 설치면 낮에 10분이라도 눈을 붙이세요.',
+ keep:'오늘 쓸 돈과 모을 돈을 한 장에 나눠 적으세요.',
+ avoid:'돈 이야기를 숨기는 것.',
+ chance:'이번 주, 들어올 돈의 길이 열려요.',
+ danger:'돈 이야기만 꺼내는 사람이에요.'},
+gold:{easy:'값어치를 다시 보는 꿈이에요. 줍는 꿈은 오히려 잃는 쪽이라 조심하세요.',
+ why:'한탕 하고 싶은 마음이 있었죠. 그게 금으로 나왔어요.',
+ money:'한 곳에 몰지 말고 나누세요. 지금은 지키는 쪽이에요.',
+ work:'값어치 있는 일에 시간을 쓰세요.',
+ people:'귀한 사람에게 마음을 표현하세요. 돈보다 말이 남아요.',
+ health:'잠을 줄여서 벌이를 늘리려는 건 위험해요.',
+ keep:'오늘 투자나 지출 하나를 하지 않기로 정하세요.',
+ avoid:'목돈을 한 곳에 몰아 거는 것.',
+ chance:'이번 주, 값어치를 알아봐 주는 사람이 와요.',
+ danger:'수익을 보장한다는 사람이에요.'},
+newhouse:{easy:'새 바탕이 잡히는 꿈이에요. 이사나 새 프로젝트에 붙는 자리예요.',
+ why:'지금 자리를 바꾸고 싶은 마음이 컸죠.',
+ money:'이사나 집 관련 예산을 먼저 세우세요.',
+ work:'새 프로젝트를 한 장으로 정리하세요.',
+ people:'새 보금자리 이야기를 가족과 나눠 보세요.',
+ health:'이사와 정리로 무리하지 말고 허리를 아끼세요.',
+ keep:'오늘 새로 시작할 일 하나를 한 장에 정리하세요.',
+ avoid:'이사나 집 문제를 감으로 정하는 것.',
+ chance:'이번 달, 새 자리 이야기가 구체화돼요.',
+ danger:'새 일에 무리한 조건을 붙이는 사람이에요.'},
+housefall:{easy:'버티던 게 빠지는 꿈이에요. 무너지는 게 아니라 정리되는 중이에요.',
+ why:'일정이 너무 많아서 어디서부터 무너질지 모르는 상태였죠.',
+ money:'큰 지출은 오늘 결정하지 마세요.',
+ work:'무너지는 일정부터 다시 짜세요.',
+ people:'집안의 긴장을 한 번 풀어 주세요.',
+ health:'어깨와 허리에 힘이 들어가 있으면 스트레칭하세요.',
+ keep:'오늘 일정표에서 하나를 빼세요.',
+ avoid:'큰 지출을 오늘 결정하는 것.',
+ chance:'이번 주, 정리하면 오히려 단단해져요.',
+ danger:'일정을 계속 더하는 사람이에요.'},
+stairs:{easy:'한 칸 오르는 꿈이에요. 한 번에 여러 칸은 아니에요.',
+ why:'지금보다 나아지고 싶은데 방법을 모르겠던 시기죠.',
+ money:'목표까지 남은 금액을 세어 보세요.',
+ work:'한 칸 올라갈 일 하나를 정하세요.',
+ people:'윗사람과 다음 대화를 준비하세요.',
+ health:'계단을 오르내릴 때 무릎을 조심하세요.',
+ keep:'오늘 한 칸 오르는 일 하나를 정해 시작하세요.',
+ avoid:'윗사람과의 대화를 다음으로 미루는 것.',
+ chance:'이번 주, 한 단계 오르는 자리가 와요.',
+ danger:'네가 오르는 걸 견제하는 사람이에요.'},
+door:{easy:'문이 열리는 꿈이에요. 두드리면 열리는 자리예요.',
+ why:'기회가 있는데 물어보지 못하고 있었죠.',
+ money:'계약서 문구를 다시 읽으세요. 문이 열릴 때 조항을 봐야 해요.',
+ work:'새 기회의 문을 오늘 두드리세요.',
+ people:'먼저 연락할 사람을 정하세요.',
+ health:'손이 차고 굳으면 따뜻하게 하세요.',
+ keep:'오늘 미뤄 둔 문의 메일 하나를 보내세요.',
+ avoid:'계약서 문구를 건너뛰고 서명하는 것.',
+ chance:'이번 주, 두드리면 열리는 자리가 와요.',
+ danger:'문을 막고 서 있는 사람이에요.'},
+bridge:{easy:'연결되는 꿈이에요. 누가 다리를 놓아 줄 자리예요.',
+ why:'혼자 건너려고 했죠. 중간에 놓인 다리가 있었는데 못 봤어요.',
+ money:'중개 수수료와 조건을 확인하세요.',
+ work:'연결해 줄 사람에게 부탁하세요.',
+ people:'끊긴 인연을 다시 이어 보세요.',
+ health:'다리와 무릎을 아끼고 무리한 산행은 피하세요.',
+ keep:'오늘 소개해 줄 사람 한 명을 떠올려 연락하세요.',
+ avoid:'끊긴 인연을 억지로 잇는 것.',
+ chance:'이번 주, 소개로 길이 열려요.',
+ danger:'중간에서 조건을 바꾸는 사람이에요.'},
+boat:{easy:'옮겨 가는 꿈이에요. 지금 자리를 떠날 준비가 되는 자리예요.',
+ why:'이직이나 이사, 이동을 생각하고 있었죠.',
+ money:'이동과 이사 비용을 계산해 두세요.',
+ work:'옮겨 갈 자리를 저울질해 보세요.',
+ people:'멀어진 사람과 다시 만나 보세요.',
+ health:'멀미나 어지럼이 있으면 무리한 이동은 피하세요.',
+ keep:'오늘 옮길지 말지 한 장에 적어 보세요.',
+ avoid:'이동과 이사 비용을 계산 없이 정하는 것.',
+ chance:'이번 달, 옮겨 갈 자리 이야기가 와요.',
+ danger:'지금 자리에 묶어 두려는 사람이에요.'},
+cart:{easy:'일이 굴러가는 꿈이에요. 다만 바퀴가 빠지지 않았는지 보세요.',
+ why:'일은 많은데 진도가 안 나서 답답했죠.',
+ money:'교통과 이동 지출을 확인하세요.',
+ work:'일의 순서를 정리하면 굴러가요.',
+ people:'같이 갈 사람을 정하세요.',
+ health:'허리와 다리를 아끼세요. 오래 앉아 있지 말고요.',
+ keep:'오늘 일의 순서를 세 줄로 적어 보세요.',
+ avoid:'같이 갈 사람 없이 혼자 밀어붙이는 것.',
+ chance:'이번 주, 순서만 바꿔도 일이 풀려요.',
+ danger:'일을 자꾸 끌고만 다니는 사람이에요.'},
+market:{easy:'사람과 물건이 오가는 꿈이에요. 사람 많은 자리에서 답이 들려요.',
+ why:'정보가 없어서 답답했죠. 나가서 들어야 할 때예요.',
+ money:'조건을 비교하고 사고파세요.',
+ work:'거래처나 동료와 인사부터 나누세요.',
+ people:'사람 많은 자리에서 먼저 들어 보세요.',
+ health:'사람 많은 곳에서 지치면 일찍 빠져나오세요.',
+ keep:'오늘 관심 있는 조건 두 개를 비교해 보세요.',
+ avoid:'조건 비교 없이 사고파는 것.',
+ chance:'이번 주, 사람들 사이에서 정보가 들어와요.',
+ danger:'입소문만 옮기는 사람이에요.'},
+grain:{easy:'저장되는 꿈이에요. 꾸준히 쌓는 게 답이에요.',
+ why:'생활비와 먹거리가 신경 쓰였죠.',
+ money:'비축금 한 달치를 만들어 두세요.',
+ work:'꾸준히 쌓을 일을 정하세요.',
+ people:'가족 먹거리부터 챙기세요. 그게 마음의 바탕이에요.',
+ health:'식사를 거르지 말고 천천히 드세요.',
+ keep:'오늘 통장에 한 달 비상금 목표를 적어 두세요.',
+ avoid:'생활비와 먹거리를 대충 넘기는 것.',
+ chance:'이번 주, 쌓아 둔 게 힘을 발휘해요.',
+ danger:'네 비축을 자꾸 꺼내 쓰게 하는 사람이에요.'},
+book:{easy:'글로 남기는 꿈이에요. 기록이 곧 힘이 되는 자리예요.',
+ why:'배우고 싶은 게 있는데 미루고 있었죠.',
+ money:'공부에 쓸 돈은 한도를 정하세요.',
+ work:'배운 것을 글로 남기세요.',
+ people:'문서로 남길 이야기를 정리하세요.',
+ health:'눈이 시리면 20분마다 먼 곳을 보세요.',
+ keep:'오늘 배운 것 한 줄을 기록하세요.',
+ avoid:'공부에 쓸 돈을 정하지 않고 쓰는 것.',
+ chance:'이번 주, 기록해 둔 게 답이 돼요.',
+ danger:'배움을 자꾸 미루게 만드는 사람이에요.'}
+,ascend:{easy:'높이 오르는 꿈이에요. 큰일을 맡을 자리예요.',
+ why:'지금보다 큰일을 하고 싶은 마음이 컸죠.',
+ money:'목표 금액을 한 칸 올려 잡아 보세요.',
+ work:'한 단계 위 역할에 지원해 보세요.',
+ people:'윗사람과 대화를 늘리세요.',
+ health:'높은 곳이나 비행은 무리하지 마세요. 어지럼이 있으면 특히요.',
+ keep:'오늘 지원서 하나를 넣어 보세요.',
+ avoid:'목표를 말로만 높이는 것.',
+ chance:'이번 주, 한 단계 위 자리 이야기가 와요.',
+ danger:'네가 올라가는 걸 막는 사람이에요.'},
+fall:{easy:'무리해서 높이 있던 자리에서 내려오는 꿈이에요. 내려놓으라는 뜻이에요.',
+ why:'욕심이 몸보다 앞서 있었죠. 그래서 꿈이 떨어뜨린 거예요.',
+ money:'투자 비중을 줄이세요.',
+ work:'무리한 목표 하나를 내려놓으세요.',
+ people:'기대를 낮추면 서운함도 줄어요.',
+ health:'어지럼이나 귀울림이 있으면 무리한 운동은 피하세요.',
+ keep:'오늘 목표 하나를 내려놓으세요.',
+ avoid:'투자 비중을 늘리는 것.',
+ chance:'이번 주, 내려놓으면 오히려 편해져요.',
+ danger:'더 하라고만 미는 사람이에요.'},
+chased:{easy:'쫓기는 꿈이에요. 실제로 쫓기는 게 아니라 마음이 쫓기는 거예요.',
+ why:'마감과 독촉에 밀려 있었죠. 숨 쉴 틈이 없었어요.',
+ money:'독촉 오는 결제일을 정리하세요. 날짜가 보이면 덜 무서워요.',
+ work:'일의 순서를 바꿔서 급한 것부터 끝내세요.',
+ people:'피하던 대화를 먼저 꺼내세요.',
+ health:'가슴이 뛰고 숨이 차면 4초 들이쉬고 6초 내쉬기를 열 번 하세요.',
+ keep:'오늘 피하던 연락 하나를 먼저 하세요.',
+ avoid:'피하던 대화를 또 미루는 것.',
+ chance:'이번 주, 먼저 말을 꺼내면 풀려요.',
+ danger:'계속 재촉하고 몰아붙이는 사람이에요.'},
+thief:{easy:'새는 게 보이는 꿈이에요. 돈이든 시간이든 줄어드는 걸 막으세요.',
+ why:'노력에 비해 남는 게 없다는 느낌이 있었죠.',
+ money:'새는 돈부터 막으세요. 구독과 수수료가 먼저예요.',
+ work:'새는 시간을 막으세요. 회의와 연락이 대표예요.',
+ people:'믿었던 사람과의 거리를 점검하세요.',
+ health:'잠이 부족하면 판단이 흐려져요. 먼저 자세요.',
+ keep:'오늘 안 쓰는 구독 하나를 해지하세요.',
+ avoid:'믿었던 사람에게 돈을 맡기는 것.',
+ chance:'이번 주, 새는 곳을 막으면 남아요.',
+ danger:'적당히 하자며 돈을 빌려 가는 사람이에요.'},
+fight:{easy:'다툼이 도리어 풀림이 되는 꿈이에요. 싸운 뒤가 더 편해질 수 있어요.',
+ why:'참아 둔 말이 있었죠. 그게 싸움으로 나왔어요.',
+ money:'계약 분쟁은 기록으로 남기세요.',
+ work:'회의에서는 감정 빼고 사실만 말하세요.',
+ people:'다툰 사람과 사실만 확인하세요.',
+ health:'화가 올라오면 6초 숨을 내쉬는 것부터 하세요.',
+ keep:'오늘 미뤄 둔 대화 하나를 사실만으로 정리해 두세요.',
+ avoid:'감정 올라온 자리에서 결론 내는 것.',
+ chance:'이번 주, 사실만 확인하면 풀려요.',
+ danger:'말로 이기려는 사람이에요.'},
+cry:{easy:'우는 꿈은 뒤집혀 길한 꿈이에요. 막힌 감정이 풀리는 자리예요.',
+ why:'울고 싶은데 못 울었죠. 그게 꿈에서 나온 거예요.',
+ money:'손실을 인정하면 정리가 빨라져요.',
+ work:'울컥한 일은 글로 풀어 두세요.',
+ people:'서운함을 눈물 대신 말로 꺼내세요.',
+ health:'푹 자고 나면 마음이 가벼워져요. 물 한 잔 곁에 두세요.',
+ keep:'오늘 마음에 걸린 일을 세 줄로 적어 보세요.',
+ avoid:'서운함을 웃음으로 덮는 것.',
+ chance:'이번 주, 감정이 풀리면 일도 풀려요.',
+ danger:'울면 약하다고 말하는 사람이에요.'},
+music:{easy:'소리가 기쁨과 슬픔을 바꾸는 꿈이에요. 듣기 좋은 말일수록 조건을 보세요.',
+ why:'좋은 말에 마음이 흔들렸던 일이 있었죠.',
+ money:'듣기 좋은 제안은 조건으로 확인하세요.',
+ work:'말보다 조건과 문서를 보세요.',
+ people:'함께 즐길 사람을 찾아보세요.',
+ health:'시끄러운 곳에 오래 있으면 귀를 쉬게 하세요.',
+ keep:'오늘 받은 제안 하나를 조건으로 적어 보세요.',
+ avoid:'리듬 없이 소비하는 것.',
+ chance:'이번 주, 좋은 소식이 조건과 함께 와요.',
+ danger:'말로만 좋게 하는 사람이에요.'},
+dance:{easy:'들뜬 꿈이에요. 즐거움 뒤에 놀랄 일이 숨어 있을 수 있어요.',
+ why:'기분이 들떠서 결정이 가벼워져 있었죠.',
+ money:'즐기는 지출과 버는 지출을 나누세요.',
+ work:'몸으로 익히는 일을 시작하면 좋아요.',
+ people:'들뜬 마음으로 사람을 정하지 마세요.',
+ health:'잠을 줄이고 놀면 다음 날이 무너져요.',
+ keep:'오늘 지출 하나를 내일 결정으로 미루세요.',
+ avoid:'들뜬 마음으로 지출하는 것.',
+ chance:'이번 주, 즐겁게 시작한 일이 이어져요.',
+ danger:'분위기로 결정하게 만드는 사람이에요.'},
+bath:{easy:'씻기는 꿈이에요. 묵은 게 빠져나가는 자리예요.',
+ why:'정리하고 싶은 게 쌓여 있었죠. 몸도 마음도 무거웠고요.',
+ money:'구독과 구설을 정리하세요.',
+ work:'묵은 일 하나를 끝내세요.',
+ people:'오래된 감정을 씻어 내세요.',
+ health:'따뜻한 물로 씻고 일찍 눕으세요.',
+ keep:'오늘 책상 위 하나만 정리하세요.',
+ avoid:'구독과 구설을 그대로 두는 것.',
+ chance:'이번 주, 씻어 내면 마음이 가벼워져요.',
+ danger:'묵은 얘기를 자꾸 꺼내는 사람이에요.'},
+comb:{easy:'얽힌 걸 푸는 꿈이에요. 빗질하듯 하나씩 풀면 돼요.',
+ why:'머릿속이 엉켜서 시작을 못 하고 있었죠.',
+ money:'영수증과 기록을 정리하면 돈이 보여요.',
+ work:'엉킨 업무를 하나씩 정리하세요.',
+ people:'얽힌 감정을 하나씩 풀어 보세요.',
+ health:'머리를 감고 일찍 자면 생각이 정리돼요.',
+ keep:'오늘 엉킨 일 하나를 골라 정리하세요.',
+ avoid:'영수증과 기록을 미루는 것.',
+ chance:'이번 주, 하나씩 풀면 다 풀려요.',
+ danger:'일을 더 엉키게 만드는 사람이에요.'},
+road:{easy:'길을 묻는 꿈이에요. 물어보면 답이 오는 자리예요.',
+ why:'방향을 몰라서 멈춰 있었죠. 혼자 고민이 길었어요.',
+ money:'지출 경로를 점검하세요.',
+ work:'길을 물을 사람에게 직접 물어보세요.',
+ people:'관계의 방향을 물어보세요.',
+ health:'걸을 때 발을 조심하세요. 무리한 산행은 금물이에요.',
+ keep:'오늘 궁금한 것을 한 사람에게 직접 물어보세요.',
+ avoid:'지출 경로를 확인 없이 넘기는 것.',
+ chance:'이번 주, 물어보면 답이 와요.',
+ danger:'엉뚱한 길로 안내하는 사람이에요.'},
+journey:{easy:'멀리 가는 꿈이에요. 떠날 준비가 되는 자리예요.',
+ why:'지금 자리를 벗어나고 싶은 마음이 있었죠.',
+ money:'여행과 이동 예산을 정하세요.',
+ work:'멀리 보는 커리어 계획을 세우세요.',
+ people:'멀리 있는 사람에게 연락하세요.',
+ health:'장거리 이동 전엔 잠을 충분히 자 두세요.',
+ keep:'오늘 가고 싶은 곳 하나와 예산을 적어 보세요.',
+ avoid:'예산 없이 떠나는 것.',
+ chance:'이번 달, 떠날 기회가 구체화돼요.',
+ danger:'떠나지 못하게 붙잡는 사람이에요.'},
+knife:{easy:'끊는 꿈이에요. 잘라야 할 게 있어요.',
+ why:'끊어야 하는데 못 끊고 있던 게 있었죠.',
+ money:'손실 끊기가 답이에요. 더 넣지 마세요.',
+ work:'결정을 끊어 내세요. 미루면 더 아파요.',
+ people:'관계의 선을 분명히 하세요.',
+ health:'칼이나 날카로운 것 조심하세요. 부엌에서 특히요.',
+ keep:'오늘 끊어야 할 일 하나를 끊으세요.',
+ avoid:'관계의 선을 흐리게 두는 것.',
+ chance:'이번 주, 끊으면 오히려 편해져요.',
+ danger:'끊지 못하게 붙잡는 사람이에요.'},
+bow:{easy:'겨냥하는 꿈이에요. 목표를 하나로 좁히면 맞아요.',
+ why:'여러 개를 동시에 하다 보니 하나도 못 끝냈죠.',
+ money:'목표 금액을 정해 두세요.',
+ work:'겨냥할 목표 하나를 정하세요.',
+ people:'부탁할 사람을 정하세요.',
+ health:'어깨와 팔을 무리하게 쓰지 마세요.',
+ keep:'오늘 목표 하나만 골라 집중하세요.',
+ avoid:'부탁할 사람을 정하지 않고 벌이는 것.',
+ chance:'이번 주, 하나에 집중하면 통해요.',
+ danger:'목표를 자꾸 바꾸게 하는 사람이에요.'},
+prison:{easy:'갇힌 꿈은 도리어 풀림이에요. 답답한 자리에서 나올 때예요.',
+ why:'빠져나가고 싶은데 방법이 없어 보였죠.',
+ money:'묶인 구독과 할부를 정리하세요.',
+ work:'갇힌 일에서 빠져나오세요. 규칙을 바꾸면 돼요.',
+ people:'답답한 관계의 규칙을 바꾸세요.',
+ health:'몸이 굳어 있으면 스트레칭부터 하세요.',
+ keep:'오늘 묶인 결제 하나를 확인하세요.',
+ avoid:'답답한 관계를 그대로 두는 것.',
+ chance:'이번 주, 규칙을 바꾸면 나와요.',
+ danger:'네가 나가는 걸 막는 사람이에요.'},
+coffin:{easy:'끝이 아니라 자리가 바뀌는 꿈이에요. 관이 들어오면 재물이 온다고 봤어요.',
+ why:'끝내야 하는데 미루고 있는 일이 있었죠.',
+ money:'정리할 돈을 정리하세요.',
+ work:'끝낼 일을 이번 주에 끝내세요.',
+ people:'작별할 관계를 정리하세요.',
+ health:'잠을 충분히 자고 마음을 가라앉히세요.',
+ keep:'오늘 미뤄 둔 마무리 하나를 끝내세요.',
+ avoid:'작별할 관계를 미루는 것.',
+ chance:'이번 주, 끝내면 새 자리가 와요.',
+ danger:'끝난 일을 자꾸 다시 꺼내는 사람이에요.'},
+grave:{easy:'뿌리를 보는 꿈이에요. 무덤 위에 나무가 자라면 집안이 이어진다는 자리예요.',
+ why:'기본이 흔들린다는 느낌이 있었죠.',
+ money:'오래된 자산을 점검하세요.',
+ work:'기본부터 다시 세우세요.',
+ people:'돌아가신 분 이야기를 나눠 보세요.',
+ health:'허리와 무릎을 아끼세요.',
+ keep:'오늘 가족 사진 한 장을 꺼내 보세요.',
+ avoid:'오래된 자산을 확인 없이 두는 것.',
+ chance:'이번 주, 뿌리가 단단해지면 마음이 놓여요.',
+ danger:'과거만 붙드는 사람이에요.'},
+rain:{easy:'비는 오는 만큼 받으면 되는 꿈이에요. 쏟아져도 넘치지만 않으면 길해요.',
+ why:'일이 한꺼번에 몰려왔죠. 우산 없이 다 맞은 상태예요.',
+ money:'예상 밖 지출에 쓸 여유를 남겨 두세요.',
+ work:'몰려온 일에 우선순위를 매기세요.',
+ people:'감정의 비는 혼자 맞지 마세요. 한 사람에게 말하세요.',
+ health:'비 맞고 다녔다면 따뜻하게 씻고 자기세요.',
+ keep:'오늘 몰려온 일 중 하나만 끝내세요.',
+ avoid:'감정의 비를 혼자 맞는 것.',
+ chance:'이번 주, 하나만 끝내면 나머지가 정리돼요.',
+ danger:'일만 던지고 우산은 안 주는 사람이에요.'},
+wind:{easy:'방향이 바뀌는 꿈이에요. 바람이 세면 피하고, 약하면 타세요.',
+ why:'상황이 바뀌는데 내가 못 따라가고 있었죠.',
+ money:'바람 부는 투자는 피하세요.',
+ work:'방향이 바뀐 일에 몸을 맡겨 보세요.',
+ people:'관계의 온도 변화를 느껴 보세요.',
+ health:'찬 바람에 목과 어깨를 노출하지 마세요.',
+ keep:'오늘 바뀐 것 하나를 적어 보세요.',
+ avoid:'바람 부는 투자에 손대는 것.',
+ chance:'이번 주, 방향이 바뀐 일이 기회가 돼요.',
+ danger:'방향을 자꾸 바꾸는 사람이에요.'},
+drown:{easy:'물에 잠기는 꿈이에요. 감정이나 일에 너무 깊이 들어가 있다는 신호예요.',
+ why:'숨이 막힐 만큼 버티고 있었죠. 몸이 먼저 신호를 보냈어요.',
+ money:'빚의 깊이를 확인하세요. 모르면 더 무서워요.',
+ work:'물에 잠긴 일에서 손 떼세요. 붙들수록 깊어져요.',
+ people:'감정에 잠기지 말고 한 발 떼세요.',
+ health:'잠과 수분을 챙기고, 가슴 답답함이 이어지면 병원에 가세요.',
+ keep:'오늘 붙들고 있는 일 하나를 내려놓으세요.',
+ avoid:'빚이나 감정에 더 깊이 들어가는 것.',
+ chance:'이번 주, 손 떼면 숨이 트여요.',
+ danger:'더 깊이 들어가라고 미는 사람이에요.'},
+laugh:{easy:'웃음은 뒤집히는 꿈이에요. 크게 웃었으면 마음이 지쳐 있다는 신호일 수 있어요.',
+ why:'웃으면서 넘겼지만 속으로는 힘들었던 일이 있었죠.',
+ money:'즐기는 지출에 한도를 두세요.',
+ work:'웃으며 넘길 일과 아닌 일을 나누세요.',
+ people:'웃음으로 덮은 서운함을 꺼내세요.',
+ health:'웃다가 눈물이 났다면 잠을 먼저 챙기세요.',
+ keep:'오늘 웃으며 넘긴 일 하나를 적어 보세요.',
+ avoid:'웃음으로 서운함을 덮는 것.',
+ chance:'이번 주, 솔직하게 말하면 편해져요.',
+ danger:'웃으면서 네 몫을 떠넘기는 사람이에요.'},
+butterfly:{easy:'모양을 바꾸는 꿈이에요. 가볍게 변신하는 자리예요.',
+ why:'지금 모습 그대로는 답답했던 거예요.',
+ money:'작은 것에 돈과 시간을 쓰지 마세요.',
+ work:'모양을 바꿔 다시 시작해 보세요.',
+ people:'가벼워진 관계를 받아들이세요.',
+ health:'꽃가루 알레르기가 있으면 조심하세요.',
+ keep:'오늘 하던 일 하나를 다른 방식으로 해 보세요.',
+ avoid:'작은 것에 돈과 시간 쓰는 것.',
+ chance:'이번 주, 방식만 바꿔도 통해요.',
+ danger:'변화를 자꾸 막는 사람이에요.'}
+};
+const PFALL={
+ gan:{easy:'뚜렷한 소재는 없었지만, 참아 둔 서운함이 올라온 밤이에요.',
+  why:'낮에 화가 나거나 참은 일이 있었을 거예요. 그게 소재 없이 기분으로만 남았어요.',
+  money:'돈 문제로 화가 났다면 감정 말고 숫자로 적어 보세요.',
+  work:'화가 올라온 자리에서 결정하지 마세요. 하루만 묵히세요.',
+  people:'서운한 사람에게 사실만 말하세요. 감정은 빼고요.',
+  health:'잠들기 전 화난 일을 한 줄 적고 내려놓으세요.',
+  keep:'오늘 화났던 일 하나를 한 줄로 적어 두세요.',
+  avoid:'감정 올라온 자리에서 메시지 보내는 것.',
+  chance:'이번 주, 말로 풀면 관계가 회복돼요.',
+  danger:'감정을 자꾸 건드리는 사람이에요.',
+  note:'낮에 참은 화는 밤에 소재 없이 기분으로 올라와요. 오늘 한 줄로 적어 두세요.'},
+ sim:{easy:'뚜렷한 소재는 없었지만, 마음이 바쁜 밤이었어요.',
+  why:'낮에 긴장할 일이 많았죠. 그래서 꿈이 이것저것 뒤섞여 나왔어요.',
+  money:'카드값과 구독을 한 번에 확인하세요. 보이면 덜 불안해요.',
+  work:'오늘 할 일은 세 개만 정하세요. 그 이상은 미루세요.',
+  people:'혼자 감당하지 말고 한 사람에게 말하세요.',
+  health:'카페인을 오후에 끊고 화면을 30분 먼저 끄세요.',
+  keep:'오늘 잠들기 전 화면을 30분 먼저 끄세요.',
+  avoid:'카페인을 저녁까지 끌고 가는 것.',
+  chance:'이번 주, 잠을 먼저 챙기면 판단이 살아나요.',
+  danger:'계속 일을 더하는 사람이에요.',
+  note:'잠들기 전 10분 아무것도 안 하기. 그게 제일 빠른 정리예요.'},
+ bi:{easy:'뚜렷한 소재는 없었지만, 먹고 자는 리듬이 흐트러진 밤이에요.',
+  why:'식사와 잠이 불규칙했죠. 몸이 무거우면 꿈도 무거워져요.',
+  money:'먹고 쓰는 돈을 한 줄로 적어 보세요.',
+  work:'점심을 거르지 마세요. 오후 능률이 달라져요.',
+  people:'가족과 같이 먹는 시간을 하나 잡아 보세요.',
+  health:'저녁은 가볍게, 자기 세 시간 전에 드세요.',
+  keep:'오늘 저녁을 가볍게 드세요.',
+  avoid:'배부른 채 그대로 눕는 것.',
+  chance:'이번 주, 식사를 정하면 몸이 가벼워져요.',
+  danger:'야식으로 계속 부르는 사람이에요.',
+  note:'오늘 저녁 한 끼만 제때 드세요. 그러면 밤에 몸이 가벼워져요.'},
+ pye:{easy:'뚜렷한 소재는 없었지만, 슬픔이나 결말의 무게가 남은 밤이에요.',
+  why:'서운한 일이나 끝맺지 못한 일이 마음에 남아 있었죠.',
+  money:'큰 지출은 결정을 미루세요. 지금은 판단이 흐려요.',
+  work:'마무리할 일 하나만 정해 끝내세요.',
+  people:'가까운 사람에게 짧게 안부를 보내세요.',
+  health:'창문 열고 5분 깊게 숨 쉬세요. 슬픈 소식은 밤에 오래 보지 마세요.',
+  keep:'오늘 창문 열고 5분 숨 쉬기부터 하세요.',
+  avoid:'슬픈 소식을 밤늦게 오래 보는 것.',
+  chance:'이번 주, 마음을 털어놓으면 가벼워져요.',
+  danger:'슬픈 얘기만 보태는 사람이에요.',
+  note:'끝맺지 못한 일 하나를 오늘 마무리해 두세요. 마음이 가벼워져요.'},
+ sin:{easy:'뚜렷한 소재는 없었지만, 두려움과 차가움이 남은 밤이에요.',
+  why:'몸이 차고 잠이 얕았죠. 그래서 꿈이 무섭게 남았어요.',
+  money:'빚이나 고정지출의 전체를 확인하세요. 모르는 게 제일 무서워요.',
+  work:'중요한 결정은 하루 미루세요.',
+  people:'무서운 마음을 한 사람에게 말하세요.',
+  health:'허리와 발을 따뜻하게 덮고 주무세요. 밤 물은 한 모금만요.',
+  keep:'오늘 허리와 발을 따뜻하게 하고 주무세요.',
+  avoid:'늦은 밤에 물 많이 마시기.',
+  chance:'이번 주, 몸을 데우면 두려움이 줄어요.',
+  danger:'불안만 키우는 사람이에요.',
+  note:'몸을 따뜻하게 하고 자면 무서운 꿈이 줄어요.'}
+};
+const NONE_GEN={keep:'오늘 할 일 하나만 골라 끝내기',avoid:'몸 상태를 확인 없이 넘기기',
+  chance:'이번 주, 하나만 끝내면 흐름이 바뀌어요.',danger:'재촉만 하고 책임은 안 지는 사람이에요.'};
+/* 문장 모드에서 놓치던 어형 보강 (다툼·도둑) */
+if(EXTRA.thief)EXTRA.thief.push('훔쳐','훔친','도둑이','빼앗','도둑맞');
+if(EXTRA.chased)EXTRA.chased.push('쫓아오','따라와','도망가','도망쳐');
+ACT.push(['fight',['다투','다퉜','화났','화가 나','언쟁'],'fight']);
+ACT.push(['steal',['훔쳐','훔친','도둑맞','빼앗','강도'],'thief']);
+
+/* ==== 문구 다듬기 : 안개 낀 고전투 → 쉬운 말 ==== */
+Object.assign(VL,{
+ gil:['일이 풀리는 쪽이에요. 미뤄 둔 걸 꺼내면 반응이 와요.','막힌 게 뚫리는 자리예요. 오늘 하나만 움직여 보세요.','기다리던 일에 물꼬가 트여요. 재촉하지 말고 이어 가세요.'],
+ juui:['좋게만 보지 말고 조건을 한 번 확인하세요.','지금은 결정보다 확인이 먼저예요.','겉과 속이 다를 수 있어요. 하루 묵혀 보세요.'],
+ simsin:['꿈보다 몸이 먼저 보낸 신호예요. 오늘은 쉬세요.','마음과 몸이 지쳐서 나온 꿈이에요. 판단은 내일 하세요.','지금은 회복이 먼저예요. 일은 미뤄도 돼요.']});
+Object.assign(PHR.light,{
+ clear:['장면이 환했으니 좋은 쪽으로 봐도 돼요.','맑게 보였다면 일이 드러나는 쪽이에요.'],
+ hazy:['안개처럼 흐렸다면 아직 결론이 안 난 일이에요.','흐릿했다면 반만 믿으세요. 확인이 필요해요.'],
+ dark:['어두웠다면 같은 소재도 무게가 가벼워져요.','깜깜했다면 좋은 조항도 반으로 깎아 보세요.']});
+Object.assign(PHR.outcome,{
+ got:['끝에 잡았으니 좋은 쪽에 힘이 실려요.','이룬 결말이 붙어서 조항대로 봐도 돼요.'],
+ lost:['놓친 결말이라 좋은 조항도 조금 깎아 보세요.','손에서 빠져나갔으니 서두르지 마세요.'],
+ pass:['그냥 지나간 결말이라 단정하지 마세요.','결말이 흐릿하니 반만 받아들이세요.']});
+Object.assign(PHR.place,{
+ home:['집이나 아는 곳이면 내 일로 옮겨 보세요.','익숙한 자리면 가까운 사람과의 일이에요.'],
+ strange:['낯선 곳이면 아직 모르는 쪽에서 오는 일이에요.','모르는 자리면 아직 정해지지 않은 일이에요.'],
+ water:['물가나 길이면 오가는 중인 일이에요.','길 위였다면 아직 옮겨 가는 중이에요.']});
+Object.assign(PHR.emotion,{
+ joy:['깬 뒤 기분이 좋았다면 그 기운이 오늘까지 이어져요.','기쁨이 남았다면 몸이 이미 가벼운 상태예요.'],
+ fear:['무서움이 남았다면 그 감정부터 살펴보세요.','두려움은 꿈 내용보다 오래 남아요.'],
+ heavy:['답답함이 남았다면 몸에 힘이 들어간 상태예요.','숨이 막혔다면 낮의 긴장이 밤에 굳은 거예요.'],
+ sad:['슬픔이 남았다면 마음이 지친 상태로 봐요.','울고 나서 개운했다면 빠져나간 쪽이에요.'],
+ calm:['평온했다면 꿈의 무게를 반으로 줄여도 돼요.','차분했다면 좋은 쪽으로 읽어도 괜찮아요.']});
+Object.assign(PHR.body,{
+ rested:['푹 잤다면 꿈의 무게를 반으로 줄이세요.'],
+ tired:['몸이 피곤했다면 몸이 굳어 생긴 꿈이에요.'],
+ full:['배부른 채 잤다면 먹은 게 꿈에 섞인 거예요.'],
+ hungry:['배고픈 채 잤다면 먹는 꿈이 섞여요.'],
+ booze:['술기운이 남으면 꿈이 거칠게 남아요.']});
+Object.assign(GYN,{
+ '氣盛':'낮에 기운이 넘쳐서 그게 꿈으로 올라온 거예요.',
+ '氣虛':'몸이 비어 있을 때 같은 소재도 무겁게 와요.',
+ '邪寓':'밖에서 들어온 자극이 한 곳에 머문 꿈이에요.',
+ '體滯':'잠자리에서 몸이 굳어 생긴 꿈이에요. 자세를 바꾸면 줄어요.',
+ '情溢':'감정이 넘쳐서 꿈의 모양을 정한 거예요.',
+ '直叶':'낮에 있던 일이 그대로 이어진 꿈이에요.',
+ '比象':'다른 것에 빗대어 말하는 꿈이에요.',
+ '反極':'뜻이 뒤집히는 자리예요. 싸우면 풀리고, 울면 기뻐요.',
+ '厲妖':'여러 감정이 뒤섞여 얽힌 꿈이에요.'});
+Object.assign(CREAD,{
+ dir:{up:'올라가는 방향이라 위로 트이는 쪽이에요.',down:'내려가는 방향이라 몸이 굳어 생긴 꿈 쪽이에요.'},
+ move:{float:'떠 있는 장면이라 아직 정해지지 않은 일이에요.',move:'움직이는 중이었으니 일이 이미 굴러가고 있어요.',still:'멈춰 있었으니 결정을 미뤄 둔 거예요.'},
+ scale:{big:'크게 보였다면 마음에서 차지하는 몫도 커요.',small:'작게 보였다면 아직 손에 잡히지 않은 일이에요.'}});
+Object.assign(PAIR,{
+ 'turtle|water':'거북과 물이 겹쳤으니, 오래된 일이 흐름을 타고 풀리는 쪽이에요.',
+ 'water|fish':'물고기가 물을 만났으니 하던 일이 제자리를 찾는 장면이에요.',
+ 'snake|water':'얽힌 것이 흐르는 물을 만났으니 막힌 일이 풀리는 쪽이에요.',
+ 'drown|water':'물에 빠짐은 감정이 몸을 덮은 장면이에요. 사건보다 피로를 먼저 보세요.',
+ 'water|drown':'물에 빠짐은 감정이 몸을 덮은 장면이에요. 몸이 보낸 피로 신호로 읽으세요.',
+ 'turtle|sea':'오래된 것이 넓은 물을 만났으니 미뤄 둔 일이 판을 넓혀요.',
+ 'dragon|water':'용이 물을 만났으니 오르는 힘이 흐름을 타요.',
+ 'toothfall|toothnew':'빠진 이와 새 이가 같이 나왔으니 잃은 자리가 다시 채워지는 자리예요.'});
+const ORGPLAIN={
+ gan:'간은 화를 참을 때 올라오는 자리예요. 낮에 참은 서운함이 밤에 꿈으로 나와요.',
+ sim:'심장은 기쁨과 두려움이 같이 붙는 자리예요. 마음이 바쁘면 꿈이 많아져요.',
+ bi:'비위는 먹고 자는 리듬을 타요. 식사가 불규칙하면 몸이 무거운 꿈을 꿔요.',
+ pye:'폐는 슬픔과 결말의 자리예요. 서운함이 남으면 꿈이 무겁게 와요.',
+ sin:'신장은 두려움과 차가움의 자리예요. 몸이 차고 잠이 얕으면 무서운 꿈이 와요.'};
+
+/* ==== 등급 · 시기 ==== */
+const GRADE={dae:['대길','大吉'],sang:['상길','上吉'],pyeong:['평길','平吉'],sinjung:['신중','愼重']};
+const WHENW={
+ dae:['향후 3~7일','향후 7~14일','향후 7~14일'],
+ sang:['향후 7~14일','향후 14~21일'],
+ pyeong:['향후 14~21일','향후 한 달 안'],
+ sinjung:['향후 7~14일','향후 21~30일']};
+function cert(r){
+ if(r.cert)return r.cert;
+ const s=Number(r.score||0);
+ const g=(s>=3)?'dae':(s>=1.5)?'sang':(s>=0)?'pyeong':'sinjung';
+ const idx=Math.max(8,Math.min(99,Math.round(63+9.3*s)));
+ r.cert={g:g,idx:idx,when:pick(WHENW[g],r.seed||'','when'),label:GRADE[g][0],han:GRADE[g][1]};
+ return r.cert;
+}
+const QP=/[吉利貴財喜安成寧昌壽福長]/g, QN=/[凶衰病死亡失破口舌災]/g;
+const QPOS=/[吉利貴財喜安成寧昌壽福長]/;
+function qMark(t){const s=String(t||'');return (s.match(QP)||[]).length-(s.match(QN)||[]).length;}
+function topQuote(r){
+ const p=r.sym,c=[];
+ if(p){
+  if(p.z)c.push({zh:p.z[0],ko:p.z[1],src:'新集周公解夢書 · '+p.z[2],mk:qMark(p.z[0])+qMark(p.z[1])});
+  if(p.m&&p.m[1])c.push({zh:p.m[1],ko:p.m[2],src:'夢林玄解 · '+p.m[0],mk:qMark(p.m[1])+qMark(p.m[2])});
+ }
+ if(!c.length){const o=ORG[r.primary];return o?{zh:o.qi[0],ko:o.qi[1],src:'黃帝內經 靈樞 · 淫邪發夢'}:null;}
+ let best=c[0];
+ const pos=cert(r).g!=='sinjung';
+ for(let i=1;i<c.length;i++){if(pos?(c[i].mk>best.mk):(c[i].mk<best.mk))best=c[i];}
+ if(pos&&best.mk<0&&!QPOS.test(best.zh+best.ko)){
+  const o=ORG[r.primary];if(o)return {zh:o.qi[0],ko:o.qi[1],src:'黃帝內經 靈樞 · 淫邪發夢'};
+ }
+ return best;
+}
+
+/* ==== 상징별 쉬운 풀이 가져오기 ==== */
+function plainOf(r){
+ if(r.sym&&P[r.sym.i])return P[r.sym.i];
+ return PFALL[r.primary]||PFALL.bi;
+}
+function pairShort(p,s){
+ const key=p.i+'|'+s.i;
+ if(PAIR[key])return PAIR[key];
+ return '「'+p.n+'」와 「'+s.n+'」가 한 장면에 겹쳤으니, 두 결이 만나는 자리로 보세요.';
+}
+function ctxLine(r){
+ const c=r.ctx||{}, a=r.a||{};
+ const bits=[];
+ if(c.outcome&&PHR.outcome[c.outcome])bits.push(pick(PHR.outcome[c.outcome],r.seed,'o'));
+ if(a.dir&&CREAD.dir[a.dir])bits.push(CREAD.dir[a.dir]);
+ if(!bits.length&&c.light&&PHR.light[c.light])bits.push(pick(PHR.light[c.light],r.seed,'l'));
+ return bits.slice(0,2).join(' ');
+}
+
+/* ==== 앞으로 7일 : 잡을 날 · 피할 날 ==== */
+const WD=['일','월','화','수','목','금','토'];
+function dayLabel(d){return (d.getMonth()+1)+'/'+d.getDate()+'('+WD[d.getDay()]+')';}
+function upcoming(){
+ const out=[];
+ for(let i=1;i<=7;i++){
+  const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()+i);
+  const b=dayBranch(d), dd=DAYD[b.br], t=dd[0]+dd[1];
+  let tone=0;
+  if(/口舌|官事|疾病|失脫|凶/.test(t))tone=-1;
+  else if(/財|喜|吉|客|酒肉/.test(t))tone=1;
+  out.push({label:dayLabel(d),stem:b.stem,br:b.br,clause:dd[1],tone:tone});
+ }
+ return out;
+}
+const DAYSHORT={
+ 子:'물건을 잃거나 말다툼이 붙는 날',丑:'재물과 기쁨이 들어오는 날',寅:'먼 길과 말다툼이 붙는 날',
+ 卯:'바깥손님은 오지만 관가 일은 피할 날',辰:'술과 고기, 바깥 재물이 붙는 날',巳:'가까운 집안 걱정이 붙는 날',
+ 午:'먼 길에서 돌아오는 일, 새로 시작하는 날',未:'술과 고기, 기쁨이 붙는 날',申:'관가 일과 말다툼이 붙는 날',
+ 酉:'술과 먹을 것이 붙는 날',戌:'먼 손님과 바깥 재물이 붙는 날',亥:'관가 일이 끝나고 몸조심할 일이 붙는 날'};
+function timingRows(r){
+ const days=upcoming(), p=plainOf(r);
+ const good=days.filter(function(d){return d.tone>0;})[0];
+ const bad=days.filter(function(d){return d.tone<0;})[0];
+ const goodHead=good?(good.label+' · '+krS(good.stem+good.br)+'일'):'이번 주 안';
+ const goodBody=(good?DAYSHORT[good.br]+'. ':'')+p.chance;
+ const badHead=bad?(bad.label+' · '+krS(bad.stem+bad.br)+'일'):'이번 주';
+ const badBody=(bad?DAYSHORT[bad.br]+'. ':'')+'그날은 언쟁·큰 지출·계약 서명을 피하세요.';
+ return {goodHead:goodHead,goodBody:goodBody,badHead:badHead,badBody:badBody,danger:p.danger};
+}
+
+/* ==== 감정서(상단 요약) : 길흉 등급 · 꿈 지수 · 시기 ==== */
+function mgseoHTML(r){
+ const st=cert(r);
+ const c=r.ctx||{};
+ const conds=[];
+ [['light',CLAB.light],['outcome',CLAB.outcome],['place',CLAB.place],['emotion',CLAB.emotion],['body',CLAB.body]].forEach(function(x){
+  const v=c[x[0]]; if(v&&x[1][v])conds.push(x[1][v]);
+ });
+ const syms=(r.syms&&r.syms.length)?r.syms.slice(0,2):[];
+ const symLine=syms.length
+  ? syms.map(function(x){return '<span class="symi">'+x.e+' '+x.n+'</span>';}).join('<i class="plus">+</i>')
+  : '<span class="symi">상징 없이 결로만 읽음</span>';
+ const gcls={dae:'g1',sang:'g2',pyeong:'g3',sinjung:'g4'}[st.g];
+ return '<div class="mgseo">'+
+  '<div class="mghead"><div><span class="mgt">夢占鑑定書</span><span class="mgs">몽점 감정서 · 고전 문헌 대조</span></div><span class="mgseal">鑑</span></div>'+
+  '<div class="g3">'+
+   '<div class="gcell"><span class="gk">길흉 등급</span><span class="gv '+gcls+'">'+st.label+'<span class="han">('+st.han+')</span></span></div>'+
+   '<div class="gcell"><span class="gk">꿈 지수</span><span class="gv num">'+st.idx+'<span class="u">점</span></span></div>'+
+   '<div class="gcell"><span class="gk">기운이 미치는 시기</span><span class="gv when">'+st.when+'</span></div>'+
+  '</div>'+
+  '<div class="mgrow">'+symLine+(conds.length?'<span class="mgcond">'+conds.join(' · ')+'</span>':'')+'</div>'+
+ '</div>';
+}
+
+/* ==== 탭1 : 원문 · 음독 · 직역 · 판본 ==== */
+function edictHTML(r){
+ const q=topQuote(r);
+ if(!q)return '';
+ return '<div class="card clcard">'+
+  '<div class="stephead"><span class="num">원문</span><h2>고전 원문 그대로</h2><span class="sub">原文 · 음독 · 직역</span></div>'+
+  '<div class="edict" style="margin-top:2px">'+
+   '<div class="eh">원문 근거 · 原文</div>'+
+   '<div class="zh">'+q.zh+'</div>'+
+   '<div class="py">'+hanReading(q.zh)+'</div>'+
+   '<div class="ko">'+q.ko+'</div>'+
+   '<div class="src">'+q.src+(hanOf(q.src)?'<span class="caprd">'+hanReading(q.src)+'</span>':'')+'</div>'+
+  '</div>'+
+  '<p class="pfoot">한자 원문 아래에 음독을 병기하고, 그 아래에 직역을 달았습니다. 인용한 판본은 조항마다 따로 적어 두었습니다.</p>'+
+ '</div>';
+}
+
+/* ==== 탭2 : 쉽게 풀면 ==== */
+function easyHTML(r){
+ const p=plainOf(r);
+ const ctx=ctxLine(r);
+ const pair=(r.mode==='text'&&r.syms&&r.syms.length>1)?pairShort(r.syms[0],r.syms[1]):'';
+ const extra=[(pair?esc(pair):''),(!pair&&ctx?esc(ctx):'')].filter(Boolean).join(' ');
+ return '<div class="easy"><span class="ek">👉 쉽게 풀면</span>'+
+   '<p class="ev">'+esc(p.easy)+'</p>'+
+   (extra?'<p class="ev2">'+extra+'</p>':'')+
+ '</div>';
+}
+
+/* ==== 2개 탭(카드 전환) ==== */
+function tabsHTML(classic,easy){
+ return '<div class="rtwrap">'+
+  '<p class="rtlead">같은 꿈을 <b>두 가지</b>로 적었습니다 · 눌러서 바꿔 보세요</p>'+
+  '<div class="rtabs" role="tablist" aria-label="풀이 보기 방식">'+
+   '<button class="rtab" type="button" role="tab" id="tabEasy" data-panel="easy" aria-selected="true" aria-controls="panelEasy">'+
+    '<span class="rtem">💬</span><span class="rtl">쉬운 말로 술술 풀이</span><span class="rts">3초 만에 술술</span></button>'+
+   '<button class="rtab" type="button" role="tab" id="tabClassic" data-panel="classic" aria-selected="false" aria-controls="panelClassic">'+
+    '<span class="rtem">📜</span><span class="rtl">고전 원문 감정</span><span class="rts">원문·음독·근거</span></button>'+
+  '</div></div>'+
+  '<div class="rpanel" id="panelEasy" role="tabpanel" aria-labelledby="tabEasy" tabindex="0">'+easy.join('')+'</div>'+
+  '<div class="rpanel" id="panelClassic" role="tabpanel" aria-labelledby="tabClassic" tabindex="0" hidden>'+classic.join('')+'</div>';
+}
+
+/* ==== 01 진짜 이유 ==== */
+function reasonNote(r){
+ const c=r.ctx||{};
+ if(r.none&&PFALL[r.primary]&&PFALL[r.primary].note)return PFALL[r.primary].note;
+ if(['tired','booze'].indexOf(c.body)>=0)return '잠들기 전 몸이 지쳐 있었다니, 꿈이 그 피로를 대신 말한 거예요.';
+ if(['fear','heavy','sad'].indexOf(c.emotion)>=0)return '깬 뒤 마음이 무거웠다면, 낮의 긴장이 밤까지 남은 거예요.';
+ if(['joy','calm'].indexOf(c.emotion)>=0)return '깬 뒤 기분이 좋았다면, 몸이 잠을 제대로 받아들인 거예요.';
+ if(c.outcome==='lost')return '중간에 놓쳤다면, 현실에서도 결과를 재촉하고 있다는 신호예요.';
+ if(r.v==='gil')return '요즘 마음이 조급했다면, 꿈이 먼저 결론을 보여 준 셈이에요.';
+ if(r.v==='simsin')return '요즘 잠이 부족했다면, 꿈보다 몸을 먼저 보세요.';
+ return '결정을 앞두고 있었다면, 꿈이 확인부터 하라고 말해요.';
+}
+function reasonHTML(r){
+ const p=plainOf(r);
+ return '<div class="card pcard">'+
+  '<div class="stephead"><span class="num">01</span><h2>🔥 지금 이 꿈을 꾼 진짜 이유</h2><span class="sub">현실 신호</span></div>'+
+  '<p class="plead">'+esc(p.why)+'</p>'+
+  '<p class="pnote">'+esc(reasonNote(r))+'</p>'+
+ '</div>';
+}
+
+/* ==== 02 네 영역 ==== */
+function fourHTML(r){
+ const p=plainOf(r);
+ const akdae=r.v==='gil'?'액땜은 굿이 아니라, 좋은 흐름을 끊지 않는 거예요. 미루지 마세요.'
+  :(r.v==='juui'?'액땜은 큰 결정을 하루 묵히는 것. 그거면 충분해요.'
+  :'액땜은 몸부터 챙기는 거예요. 오늘 일찍 자는 게 제일 싼 액땜이에요.');
+ function row(k,v){return '<div class="fr"><span class="fk">'+k+'</span><span class="fv">'+esc(v)+'</span></div>';}
+ return '<div class="card pcard">'+
+  '<div class="stephead"><span class="num">02</span><h2>💰 돈 · 일 · 사람 · 건강</h2><span class="sub">네 칸 직설</span></div>'+
+  '<div class="four">'+
+   row('💰 돈',p.money)+row('💼 일',p.work)+row('👥 사람',p.people)+row('🩺 건강·액땜',p.health)+
+  '</div>'+
+  '<p class="pfoot">'+esc(akdae)+'</p>'+
+ '</div>';
+}
+
+/* ==== 03 기회와 조심 ==== */
+function timingHTML(r){
+ const t=timingRows(r);
+ return '<div class="card pcard">'+
+  '<div class="stephead"><span class="num">03</span><h2>📌 잡아야 할 기회 · 피해야 할 것</h2><span class="sub">날과 사람</span></div>'+
+  '<div class="tm">'+
+   '<div class="tmr good"><span class="tk">✅ 잡을 때</span><span class="td">'+esc(t.goodHead)+'</span><span class="tv">'+esc(t.goodBody)+'</span></div>'+
+   '<div class="tmr bad"><span class="tk">⚠️ 피할 때</span><span class="td">'+esc(t.badHead)+'</span><span class="tv">'+esc(t.badBody)+'</span></div>'+
+   '<div class="tmr who"><span class="tk">👤 조심할 사람</span><span class="tv">'+esc(t.danger)+'</span></div>'+
+  '</div>'+
+  '<p class="pfoot">날짜는 十二支日得夢章을 오늘 기준으로 계산한 참고값이에요. 그날 크게 부딪히지 말라는 정도로 보세요.</p>'+
+ '</div>';
+}
+
+/* ==== 04 이번 주 처방전 ==== */
+function rxHTML(r){
+ const p=plainOf(r);
+ return '<div class="rx">'+
+  '<div class="rxhead"><span class="rxseal">處方</span><h3><span style="font-family:NanumMyeongjo,serif;color:#9db3a8;margin-right:5px">04 ·</span> 이번 주 처방전</h3><span class="rxsub">오늘·이번 주에</span></div>'+
+  '<div class="rxg">'+
+   '<div class="rxc keep"><span class="rck">✅ 이번 주 잡아야 할 것</span><div class="rcv">'+esc(p.keep)+'</div></div>'+
+   '<div class="rxc avoid"><span class="rck">⚠️ 이번 주 피해야 할 것</span><div class="rcv">'+esc(p.avoid)+'</div></div>'+
+  '</div>'+
+  '<p class="rxfoot">조항과 오늘 조건을 겹쳐, 실제로 손댈 수 있는 한 줄로 줄였어요.</p>'+
+ '</div>';
+}
+
+/* ==== 문헌 근거(접힘) ==== */
+function readingCardHTML(a){
+ function row(k,v){return '<div class="rrow"><span class="rk">'+k+'</span><span class="rv">'+v+'</span></div>';}
+ function symTxt(s){return s.e+' '+s.n+(s.hit?' <em>“'+esc(s.hit)+'”</em>':' <em>(문장의 몸짓)</em>');}
+ function cueL(k){const v=a[k];return v?(CLAB[k][v]||''):'';}
+ const p=a.syms[0], secs=a.syms.slice(1);
+ const rows=[];
+ rows.push(row('주 상징',symTxt(p)));
+ rows.push(row('보조 상징',secs.length?secs.map(symTxt).join(' · '):'<span style="color:#abb2c2">잡히지 않았어요</span>'));
+ rows.push(row('분위기',cueL('light')||'<span style="color:#abb2c2">안 적혀 있어요</span>'));
+ rows.push(row('결말·자리',[cueL('outcome'),cueL('place')].filter(Boolean).join(' · ')||'<span style="color:#abb2c2">안 적혀 있어요</span>'));
+ rows.push(row('마음·몸',[cueL('emotion'),cueL('body')].filter(Boolean).join(' · ')||'<span style="color:#abb2c2">안 적혀 있어요</span>'));
+ const q=a.raw.length>150?a.raw.slice(0,150)+'…':a.raw;
+ return '<div class="card readcard">'+
+  '<div class="stephead"><span class="num">문장</span><h2>내 문장에서 읽은 것</h2><span class="sub">단어 그대로</span></div>'+
+  '<div class="readquote">“'+esc(q)+'”</div>'+rows.join('')+
+  '<p class="modehint">적어 주신 문장에서 이 단어들을 찾아 조항에 붙였어요. 같은 문장이면 언제나 같은 풀이가 나옵니다.</p>'+
+ '</div>';
+}
+function zhouCardHTML(sym,r){
+ if(!sym.z){
+  return '<div class="doc"><div class="dhead"><span class="ic">📜</span><h3>『<span class="han">周公解夢</span>』<span class="h3rd">주공해몽</span></h3><span class="ttl">돈황본 23장</span></div>'+
+   '<p class="dbody" style="color:#bcc3d1;font-size:13.5px">돈황본 『신집주공해몽서(新集周公解夢書)』 23장에는 이 상징의 조항이 없어요. 「몽림현해(夢林玄解)」와 오장 축으로만 읽었습니다.</p></div>';
+ }
+ return '<div class="doc">'+
+  '<div class="dhead"><span class="ic">📜</span><h3>『<span class="han">周公解夢</span>』<span class="h3rd">주공해몽</span></h3><span class="ttl">돈황본 9~10세기<br>'+hanReading(sym.z[2])+'</span></div>'+
+  quoteHTML(sym.z[0],sym.z[1],'新集周公解夢書 · '+sym.z[2])+
+ '</div>';
+}
+function menglinCardHTML(sym,r){
+ const mQuote=sym.m[1]?quoteHTML(sym.m[1],sym.m[2],'夢林玄解 · '+sym.m[0]):
+  '<p class="dbody" style="color:#bcc3d1;font-size:13.5px">이 상징은 「몽림현해(夢林玄解)」 '+krS(sym.m[0])+'에 묶여 있어요. 조항을 그대로 옮기지 않고, 부(部)의 성격으로 읽었습니다.</p>';
+ return '<div class="doc">'+
+  '<div class="dhead"><span class="ic">📚</span><h3>『<span class="han">夢林玄解</span>』<span class="h3rd">몽림현해</span></h3><span class="ttl">명 간본 34권<br>'+hanReading(sym.m[0])+'</span></div>'+
+  mQuote+
+  '<p class="dbody" style="font-size:13.5px;color:#c4cad6">「몽원(夢原)」의 아홉 갈래로 보면 <strong style="color:#f4e3b8">'+GYL[r.gy]+'</strong>에 가까워요. '+esc(GYN[r.gy])+'</p>'+
+ '</div>';
+}
+function secondaryCardHTML(sym,r){
+ const zq=sym.z?quoteHTML(sym.z[0],sym.z[1],'新集周公解夢書 · '+sym.z[2]):
+  '<blockquote class="quote"><div class="ko">돈황본 23장에는 이 상징의 조항이 없어요.</div></blockquote>';
+ const mq=sym.m[1]?quoteHTML(sym.m[1],sym.m[2],'夢林玄解 · '+sym.m[0]):'';
+ return '<div class="doc subdoc">'+
+  '<div class="dhead"><span class="ic">🔗</span><h3>보조 상징 · '+sym.e+' '+sym.n+'</h3><span class="ttl">문장에서 함께 읽힘<br>'+hanReading(sym.m[0])+'</span></div>'+
+  zq+mq+
+ '</div>';
+}
+function organDocHTML(r){
+ const o=ORG[r.primary];
+ const bogamQuote=o.bogam?quoteHTML(o.bogam,o.bogamKo,'東醫寶鑑 內景篇 卷二 · 魂魄爲夢'):'';
+ return '<div class="doc">'+
+  '<div class="dhead"><span class="ic">🩺</span><h3>『<span class="han">東醫寶鑑</span>』 · 『<span class="han">黃帝內經</span>』<span class="h3rd">동의보감 · 황제내경</span></h3><span class="ttl">내경편 권2 「몽」<br>영추 「음사발몽」</span></div>'+
+  '<div class="organline"><span class="pill">'+o.n+'('+o.han+')</span> 이 꿈의 결이 가장 짙은 자리</div>'+
+  '<p class="dbody">'+esc(ORGPLAIN[r.primary])+'</p>'+
+  quoteHTML(o.qi[0],o.qi[1],'黃帝內經 靈樞 · 淫邪發夢 (十二盛)')+
+  quoteHTML(o.xu[0],o.xu[1],'東醫寶鑑 內景篇 卷二 · 五藏虛實爲夢 (원문 內經)')+
+  quoteHTML(o.ke[0],o.ke[1],'靈樞 · 淫邪發夢 (厥氣客於五藏)')+
+  bogamQuote+
+  '<div class="chartwrap">'+radarSVG(r)+'<div class="bars">'+barsHTML(r)+'</div></div>'+
+ '</div>';
+}
+function mengyuanCardHTML(r){
+ return '<div class="doc">'+
+  '<div class="dhead"><span class="ic">📚</span><h3>『<span class="han">夢林玄解</span>』 「<span class="han">夢原</span>」<span class="h3rd">몽림현해 · 몽원</span></h3><span class="ttl">감변구단(感變九端)<br>34권 권29</span></div>'+
+  '<p class="dbody">「몽원(夢原)」은 꿈이 생기는 갈래를 아홉으로 나눴어요 — 기운이 넘침(氣盛) · 기운이 빔(氣虛) · 사기가 머묾(邪寓) · 몸이 굳음(體滯) · 감정이 넘침(情溢) · 그대로 맞음(直叶) · 비유(比象) · 뒤집힘(反極) · 얽힘(厲妖).</p>'+
+  '<p class="dbody">이번 꿈은 그 가운데 <strong style="color:#f4e3b8">'+GYL[r.gy]+'</strong>에 가까워요. '+esc(GYN[r.gy])+'</p>'+
+ '</div>';
+}
+function suggestHTML(a){
+ const out=[];
+ function add(id){if(out.indexOf(id)<0)out.push(id);}
+ if(a.acts.chase)add('chased');
+ if(a.acts.drown||a.acts.wash)add('water');
+ if(a.acts.fall||a.dir==='down')add('fall');
+ if(a.acts.fly||a.dir==='up')add('ascend');
+ if(a.acts.cry)add('cry');
+ if(a.acts.laugh)add('laugh');
+ if(a.acts.fight)add('fight');
+ if(a.emotion==='fear')add('chased');
+ if(a.emotion==='sad')add('grave');
+ if(a.place==='water')add('water');
+ ['water','turtle','snake','money','toothfall'].forEach(add);
+ const list=out.slice(0,4).map(function(id){return S.filter(function(s){return s.i===id;})[0];}).filter(Boolean);
+ const btns=list.map(function(s){return '<button class="sug" type="button" data-sym="'+s.i+'"><span class="em">'+s.e+'</span><span>'+s.n+'</span></button>';}).join('');
+ return '<div class="card">'+
+  '<div class="stephead"><span class="num">+</span><h2>가까운 상징 추가 선택</h2><span class="sub">누르면 조항이 붙어요</span></div>'+
+  '<p class="dbody" style="font-size:14px;color:#ccd2de;margin-top:0">문장에서 읽은 결에 가까운 상징을 골라 두었어요. 하나를 고르면 그 상징의 조항까지 함께 풀어 드립니다.</p>'+
+  '<div class="sugg">'+btns+'</div>'+
+ '</div>';
+}
+function dateHTML(){
+ const day=dayBranch(new Date()), dd=DAYD[day.br];
+ return '<div class="card">'+
+  '<div class="stephead"><span class="num">07</span><h2>날짜까지 본 조항</h2><span class="sub">十二支日得夢章</span></div>'+
+  '<p style="font-size:14.5px;color:#dee3ed;margin:0 0 2px">꿈에서 깬 날은 <b style="color:#f0dcaa">'+krS(day.stem+day.br)+'일</b>입니다. 참고로만 보세요.</p>'+
+  quoteHTML(dd[0],dd[1],'新集周公解夢書 · 十二支日得夢章')+
+ '</div>';
+}
+function guardHTML(r){
+ const modeLine=r.mode==='text'?
+  '문장에서 읽은 상징과 감정·몸 상태를 「음사발몽(淫邪發夢)」의 조항에 견주어 골랐습니다.':
+  '고른 상징을 「음사발몽(淫邪發夢)」의 조항과 이 꿈의 감정·몸 상태에 견주어 골랐습니다.';
+ return '<div class="actions"><button class="btn ghost" type="button" id="againBtn">조건 바꿔 보기</button><button class="btn" type="button" id="otherBtn">다른 꿈 풀기</button></div>'+
+  '<div class="guard">'+modeLine+' 꿈은 진단이 아니에요. 여기 적힌 건 고전이 상징을 묶어 둔 방식이고, 몸의 이상은 병원에서 확인하셔야 해요. 이 풀이는 앞일을 단정하지 않습니다.</div>';
+}
+function cardHTML(){
+ return '<div class="card">'+
+  '<div class="stephead"><span class="num">06</span><h2>결과 카드</h2><span class="sub">브라우저 안에서만 만듭니다</span></div>'+
+  '<div class="canvasbox"><canvas id="cardCanvas" width="1080" height="1350" aria-label="공유 카드"></canvas></div>'+
+  '<div class="sharebtns"><button class="btn small" type="button" id="dlBtn">이미지 저장</button><button class="btn small ghost" type="button" id="shBtn">공유하기</button></div>'+
+ '</div>';
+}
+
+/* ==== 결과 조립 ==== */
+function renderResultD(r){
+ r.mode=r.mode||'pick';
+ if(!r.syms)r.syms=r.sym?[r.sym]:[];
+ r.ctx={light:r.a?r.a.light:state.light,outcome:r.a?r.a.outcome:state.outcome,
+  place:r.a?r.a.place:state.place,emotion:r.a?r.a.emotion:state.emotion,body:r.a?r.a.body:state.body};
+ if(!r.reads)r.reads=[];
+ const parts=[];
+ parts.push(mgseoHTML(r));
+ const classic=[];
+ classic.push(edictHTML(r));
+ const ev=[];
+ if(r.mode==='text'&&!r.none&&r.a)ev.push(readingCardHTML(r.a));
+ if(!r.none){
+  ev.push(zhouCardHTML(r.sym,r));
+  ev.push(menglinCardHTML(r.sym,r));
+  for(let i=1;i<r.syms.length;i++)ev.push(secondaryCardHTML(r.syms[i],r));
+  ev.push(organDocHTML(r));
+ }else{
+  ev.push(organDocHTML(r));
+  ev.push(mengyuanCardHTML(r));
+ }
+ classic.push('<details class="evi card"><summary>📜 05 · 고전 문헌 근거 자세히 보기</summary><div class="evibody">'+ev.join('')+'</div></details>');
+ classic.push(dateHTML());
+ const easy=[];
+ easy.push(easyHTML(r));
+ easy.push(reasonHTML(r));
+ easy.push(fourHTML(r));
+ easy.push(timingHTML(r));
+ easy.push(rxHTML(r));
+ if(r.none)easy.push(suggestHTML(r.a));
+ if(!r.none)easy.push(cardHTML());
+ parts.push(tabsHTML(classic,easy));
+ parts.push(guardHTML(r));
+ const box=$('#result');
+ box.innerHTML=parts.join('');
+ if(!r.none){
+  drawCard(r);
+  const dl=$('#dlBtn'), sh=$('#shBtn');
+  if(dl)dl.addEventListener('click',downloadCard);
+  if(sh)sh.addEventListener('click',shareCard);
+ }
+ wireTabs(box);
+ const again=$('#againBtn'), other=$('#otherBtn');
+ if(again)again.addEventListener('click',function(){back(false);});
+ if(other)other.addEventListener('click',function(){back(true);});
+ $$('.sug',box).forEach(function(b){b.addEventListener('click',function(){suggestSym(b.dataset.sym);});});
+}
+function wireTabs(box){
+ const tabs=$$('.rtab',box);
+ const pe=$('#panelEasy'), pc=$('#panelClassic');
+ if(!tabs.length||!pe||!pc)return;
+ function pick(which){
+  tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.panel===which?'true':'false');});
+  pe.hidden=which!=='easy';
+  pc.hidden=which!=='classic';
+  const bar=box.querySelector('.rtabs');
+  if(bar&&bar.getBoundingClientRect().top<0){
+   const y=window.scrollY+bar.getBoundingClientRect().top-10;
+   try{window.scrollTo({top:y,behavior:'smooth'});}catch(e){window.scrollTo(0,y);}
+  }
+ }
+ tabs.forEach(function(t){
+  t.addEventListener('click',function(){pick(t.dataset.panel);});
+  t.addEventListener('keydown',function(e){
+   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    const i=tabs.indexOf(t), n=tabs[(i+1)%tabs.length];
+    n.focus();pick(n.dataset.panel);
+   }
+  });
+ });
+}
+window.renderResult=renderResultD;
+
+/* ---------- 공유 카드 ---------- */
+function drawCard(r){
+ const c=document.getElementById('cardCanvas');
+ if(!c)return;
+ const x=c.getContext('2d'),W=1080,H=1350;
+ const g=x.createLinearGradient(0,0,W*0.7,H);
+ g.addColorStop(0,'#0b1226');g.addColorStop(.55,'#111a33');g.addColorStop(1,'#080c18');
+ x.fillStyle=g;x.fillRect(0,0,W,H);
+ const rg=x.createRadialGradient(W*0.84,-60,10,W*0.84,-60,720);
+ rg.addColorStop(0,'rgba(240,220,170,0.26)');rg.addColorStop(1,'rgba(240,220,170,0)');
+ x.fillStyle=rg;x.fillRect(0,0,W,H);
+ for(let i=0;i<110;i++){
+  const sd=h32(r.seed+'s'+i);
+  const sx=(sd%1000)/1000*W, sy=(Math.floor(sd/1000)%1000)/1000*H, rr=(Math.floor(sd/1000000)%10)/10*1.7+.4;
+  x.fillStyle='rgba(255,255,255,'+(0.10+(Math.floor(sd/97)%35)/100)+')';
+  x.beginPath();x.arc(sx,sy,rr,0,7);x.fill();
+ }
+ x.strokeStyle='rgba(214,180,118,0.34)';x.lineWidth=2;x.strokeRect(48,48,W-96,H-96);
+
+ x.textAlign='left';
+ x.fillStyle='#e8cf9a';x.font='700 32px "NanumSquare",sans-serif';
+ x.fillText('몽림당 · ',96,158);
+ const bw=x.measureText('몽림당 · ').width;
+ x.font='400 32px "NanumMyeongjo",serif';
+ x.fillText('夢林堂',96+bw,158);
+ x.fillStyle='#bcc3d1';x.font='400 22px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ x.fillText('쉬운 말 꿈해몽',96,196);
+ x.textAlign='right';
+ x.fillStyle='rgba(214,180,118,0.9)';x.font='600 23px "NanumMyeongjo","Noto Serif KR",serif';
+ x.fillText('夢占鑑定書',W-96,196);
+ x.textAlign='left';
+
+ const p=r.sym, secs=r.syms.slice(1), pl=plainOf(r);
+ x.textAlign='center';
+ x.font='150px "Apple Color Emoji","Noto Color Emoji",sans-serif';
+ x.fillText(p.e,W/2,428);
+ x.fillStyle='#fdf6e6';x.font='700 64px "NanumMyeongjo","AppleMyeongjo",serif';
+ x.fillText(p.n+(secs.length?' + '+secs[0].n:''),W/2,556);
+ x.strokeStyle='rgba(214,180,118,0.55)';x.lineWidth=2;
+ x.beginPath();x.moveTo(W/2-96,640);x.lineTo(W/2+96,640);x.stroke();
+
+ const cs=cert(r);
+ const vc={dae:'#f6e2b0',sang:'#efd9b2',pyeong:'#dfe4ef',sinjung:'#c9d6ef'}[cs.g];
+ x.fillStyle=vc;x.font='700 42px "NanumMyeongjo","Noto Serif KR","NanumGothic",serif';
+ x.fillText(cs.label+' ('+cs.han+')',W/2,692);
+ x.fillStyle='#e3cfa4';x.font='600 26px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ x.fillText('꿈 지수 '+cs.idx+'점   ·   '+cs.when,W/2,736);
+
+ /* 가운데 큰 요약 — 좌우 여백을 넉넉히 (어절 단위 균형 줄바꿈 · 최대 3줄 / 넘치면 자동 축소) */
+ const smaxW=650;
+ let sfs=34,sLines=[];
+ [34,32,30].forEach(function(fs){
+  if(sLines.length)return;
+  x.font='700 '+fs+'px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  const ls=wrapWordsBalanced(x,pl.easy,smaxW);
+  if(ls.length<=3){sLines=ls;sfs=fs;}
+ });
+ if(!sLines.length){x.font='700 30px "NanumSquare","Apple SD Gothic Neo",sans-serif';sLines=wrapText(x,pl.easy,smaxW).slice(0,3);sfs=30;}
+ if(sLines.some(function(ln){return x.measureText(ln).width>smaxW+2;})){
+  x.font='700 '+sfs+'px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  sLines=wrapText(x,pl.easy,smaxW).slice(0,3);
+ }
+ x.fillStyle='#f5f7fc';x.font='700 '+sfs+'px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ sLines.forEach(function(ln,i){x.fillText(ln,W/2,796+i*52);});
+
+ /* 이번 주 핵심 처방 한 줄 */
+ const keepTxt=String(pl.keep||'');
+ const bx=120,bxw=W-bx*2,by=936,bh=140;
+ roundRectPath(x,bx,by,bxw,bh,20);
+ x.fillStyle='rgba(143,211,176,0.06)';x.fill();
+ x.strokeStyle='rgba(143,211,176,0.30)';x.lineWidth=1.5;x.stroke();
+ x.fillStyle='#9cc4ad';x.font='700 22px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ fillSpaced(x,'이번 주 핵심',W/2,by+38,6);
+ let kfs=27,kLines=[];
+ [27,25,23].forEach(function(fs){
+  if(kLines.length)return;
+  x.font='700 '+fs+'px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+  const ls=wrapWordsBalanced(x,keepTxt,bxw-110);
+  if(ls.length<=2){kLines=ls;kfs=fs;}
+ });
+ if(!kLines.length){x.font='700 23px "NanumSquare","Apple SD Gothic Neo",sans-serif';kLines=wrapText(x,keepTxt,bxw-110).slice(0,2);kfs=23;}
+ x.fillStyle='#f6ecd6';x.font='700 '+kfs+'px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ const klh=kfs+12, kcy=by+91;
+ kLines.forEach(function(ln,i){x.fillText(ln,W/2,kcy-(kLines.length-1)*klh/2+i*klh+9);});
+
+ /* 묵직한 한 줄 도장 */
+ x.font='600 22px "NanumMyeongjo","Noto Serif KR",serif';
+ const sTxt='고전 몽서·한의학 문헌 대조 감정서';
+ const sW=spacedWidth(x,sTxt,3.2)+76, sH=52, sX=W/2-sW/2, sY=1095;
+ roundRectPath(x,sX,sY,sW,sH,9);
+ x.fillStyle='rgba(214,180,118,0.07)';x.fill();
+ x.strokeStyle='rgba(214,180,118,0.55)';x.lineWidth=2;x.stroke();
+ roundRectPath(x,sX+5,sY+5,sW-10,sH-10,6);
+ x.strokeStyle='rgba(214,180,118,0.28)';x.lineWidth=1;x.stroke();
+ x.fillStyle='#dcc492';
+ fillSpaced(x,sTxt,W/2,sY+34,3.2);
+
+ x.strokeStyle='rgba(214,180,118,0.30)';x.lineWidth=1.5;
+ x.beginPath();x.moveTo(150,1172);x.lineTo(W-150,1172);x.stroke();
+
+ /* 도장 아래 브랜드 줄은 위 헤더(몽림당·夢林堂)와 겹쳐 2026-12-13 삭제 — 여백만 남기고 두 줄을 위로 */
+ x.fillStyle='#b6bdca';x.font='400 19px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ x.fillText('같은 꿈이면 같은 풀이 · 서버 저장 없음',W/2,1220);
+ x.fillStyle='#9aa2b1';x.font='400 16px "NanumSquare","Apple SD Gothic Neo",sans-serif';
+ x.fillText('꿈은 앞일을 정하지 않습니다 · 7초 연구소',W/2,1260);
+}
+function roundRectPath(x,px,py,pw,ph,rad){
+ x.beginPath();
+ x.moveTo(px+rad,py);
+ x.lineTo(px+pw-rad,py);x.quadraticCurveTo(px+pw,py,px+pw,py+rad);
+ x.lineTo(px+pw,py+ph-rad);x.quadraticCurveTo(px+pw,py+ph,px+pw-rad,py+ph);
+ x.lineTo(px+rad,py+ph);x.quadraticCurveTo(px,py+ph,px,py+ph-rad);
+ x.lineTo(px,py+rad);x.quadraticCurveTo(px,py,px+rad,py);
+ x.closePath();
+}
+function wrapWordsBalanced(x,text,maxW){
+ const words=String(text||'').split(/\s+/).filter(Boolean);
+ if(!words.length)return [];
+ const L=words.length;
+ const widthOf=function(a,b){return x.measureText(words.slice(a,b).join(' ')).width;};
+ const fits=function(a,b){return b<=L&&b>a&&widthOf(a,b)<=maxW;};
+ const greedy=[];let cur='';
+ words.forEach(function(w){
+  const t=cur?cur+' '+w:w;
+  if(cur&&x.measureText(t).width>maxW){greedy.push(cur);cur=w;}else cur=t;
+ });
+ if(cur)greedy.push(cur);
+ const n=Math.min(3,greedy.length);
+ if(n<2)return greedy;
+ const unit=L/n;
+ const lineScore=function(a,b){
+  let s=Math.abs((b-a)-unit)*1.5;
+  const w=words[b-1];
+  if(/[.!?]$/.test(w))s-=3.5;
+  else if(/[,·\u2026]$/.test(w))s-=1.0;
+  return s;
+ };
+ let best=null,bestScore=Infinity;
+ if(n===2){
+  for(let i=L-1;i>=1;i--){
+   if(!fits(0,i)||!fits(i,L))continue;
+   const sc=lineScore(0,i)+lineScore(i,L);
+   if(sc<bestScore){bestScore=sc;best=[i];}
+  }
+ }else{
+  for(let i=L-1;i>=1;i--){
+   if(!fits(0,i))continue;
+   for(let j=L-1;j>i;j--){
+    if(!fits(i,j)||!fits(j,L))continue;
+    const sc=lineScore(0,i)+lineScore(i,j)+lineScore(j,L);
+    if(sc<bestScore){bestScore=sc;best=[i,j];}
+   }
+  }
+ }
+ if(!best)return greedy;
+ const out=[];let prev=0;
+ best.concat([L]).forEach(function(k){out.push(words.slice(prev,k).join(' '));prev=k;});
+ return out;
+}
+function spacedWidth(x,text,sp){
+ let w=0;for(const ch of text)w+=x.measureText(ch).width+sp;return Math.max(0,w-sp);
+}
+function fillSpaced(x,text,cx,base,sp){
+ let px=cx-spacedWidth(x,text,sp)/2, align=x.textAlign;
+ x.textAlign='left';
+ for(const ch of text){x.fillText(ch,px,base);px+=x.measureText(ch).width+sp;}
+ x.textAlign=align;
+}
+window.drawCard=drawCard;
+
+/* ---------- 시작 ---------- */
+(function(){
+ $('#exChips').innerHTML=EX.map(function(e,i){
+  const m=e.label.match(/^(\S+)\s+(.*)$/);
+  return '<button class="ex" type="button" data-i="'+i+'">'+m[1]+' <b>'+m[2]+'</b></button>';
+ }).join('');
+ $$('#exChips .ex').forEach(function(b){
+  b.addEventListener('click',function(){
+   const e=EX[+b.dataset.i];
+   const ta=$('#dreamText');
+   ta.value=e.text;
+   setMode('text');
+   renderLive();
+   ta.focus();
+   try{ta.setSelectionRange(e.text.length,e.text.length);}catch(err){}
+  });
+ });
+ $('#dreamText').addEventListener('input',renderLive);
+ $$('.mode').forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.mode);});});
+ setMode('text');
+})();
+
+</script>
+</body>
+</html>
